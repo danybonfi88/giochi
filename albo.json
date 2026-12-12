@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797087067131,
+ "aggiornato": 1797087073179,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -84,7 +84,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 32,
+   "emoteTot": 33,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -215,7 +215,8 @@
    "possiede": [],
    "indossa": {},
    "serie": 0,
-   "serieMax": 0
+   "serieMax": 0,
+   "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38"
   }
  },
  "serate": [
@@ -1147,14 +1148,14 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797087068178,
+   "ultima": 1797087075443,
    "partite": [],
    "emote": {
-    "Pf3v4oed8": 1
+    "Pf3v4oed8": 2
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 1
+     "speciale": 2
     }
    },
    "fusioni": []

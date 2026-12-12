@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797085798697,
+ "aggiornato": 1797085829110,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -66,13 +66,14 @@
     "t-veterano",
     "t-medagliere",
     "f-infinito",
-    "n-infinito"
+    "n-infinito",
+    "p-arcobalenoreale"
    ],
    "indossa": {
     "cornice": "f-infinito",
     "nome": "n-infinito",
     "mossa": "m-trono",
-    "podio": "p-supernova",
+    "podio": "p-arcobalenoreale",
     "tema": "h-reale",
     "titolo": "t-goat"
    },

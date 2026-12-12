@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797083290695,
+ "aggiornato": 1797083342277,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,9 +8,9 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 10,
+   "partite": 11,
    "vittorie": 5,
-   "podi": 10,
+   "podi": 11,
    "ultimi": 0,
    "punti": 91,
    "medaglie": {
@@ -20,7 +20,7 @@
     "Capitano": 1,
     "Fiuto": 1
    },
-   "monete": 137,
+   "monete": 162,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -124,22 +124,22 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 5,
+   "partite": 6,
    "vittorie": 4,
-   "podi": 5,
+   "podi": 6,
    "ultimi": 0,
    "punti": 54,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1
    },
-   "monete": 127,
+   "monete": 152,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile"
    ],
    "indossa": {},
-   "serie": 4,
+   "serie": 0,
    "serieMax": 4,
    "emoteTot": 41,
    "vintePer": {
@@ -158,16 +158,16 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 5,
+   "partite": 6,
    "vittorie": 3,
-   "podi": 5,
+   "podi": 6,
    "ultimi": 2,
    "punti": 33,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 111,
+   "monete": 136,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -533,7 +533,7 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797083285694,
+   "ultima": 1797083342277,
    "partite": [
     {
      "id": "party",
@@ -813,6 +813,53 @@
       "Pwzyuro3n": 30,
       "Pf3v4oed8": 22,
       "Pnhgtmkmu": 13
+     }
+    },
+    {
+     "id": "sarabanda",
+     "nome": "Sarabanda",
+     "icona": "🎵",
+     "quando": 1797083342277,
+     "classifica": [
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "base"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "performativo"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      }
+     ],
+     "medaglie": [],
+     "monete": {
+      "Pf3v4oed8": 25,
+      "Pwzyuro3n": 25,
+      "Pnhgtmkmu": 25
      }
     }
    ],

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080250149,
+ "aggiornato": 1797080258657,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -78,7 +78,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "2468"
+    "skin": "loki"
    },
    "partite": 4,
    "vittorie": 0,
@@ -98,7 +98,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 23
+   "emoteTot": 24
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -473,16 +473,16 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080253656,
+   "ultima": 1797080261587,
    "partite": [],
    "emote": {
-    "P8w9njxts": 23,
+    "P8w9njxts": 24,
     "Pwzyuro3n": 12,
     "Pf3v4oed8": 6
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 6,
+     "speciale": 7,
      "balla": 5,
      "arrabbiato": 5,
      "triste": 3,

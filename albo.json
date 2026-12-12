@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797110641647,
+ "aggiornato": 1797110655163,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 225,
+   "emoteTot": 226,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -1944,7 +1944,7 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797110636645,
+   "ultima": 1797110650161,
    "partite": [
     {
      "id": "caso-chiuso",
@@ -2065,7 +2065,7 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 72,
+    "Pf3v4oed8": 73,
     "Pwzyuro3n": 164,
     "P8w9njxts": 338,
     "Pnhgtmkmu": 8,
@@ -2073,7 +2073,7 @@
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 39,
+     "speciale": 40,
      "esulta": 3,
      "balla": 17,
      "scorreggia": 1,

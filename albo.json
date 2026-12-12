@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106767795,
+ "aggiornato": 1797106792129,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -252,9 +252,13 @@
    "medaglie": {
     "Spadaccino": 1
    },
-   "monete": 104,
-   "possiede": [],
-   "indossa": {},
+   "monete": 14,
+   "possiede": [
+    "n-astronauta"
+   ],
+   "indossa": {
+    "nome": "n-astronauta"
+   },
    "serie": 0,
    "serieMax": 0,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",

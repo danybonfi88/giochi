@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105914608,
+ "aggiornato": 1797105925128,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -206,14 +206,17 @@
     "Enciclopedia": 1,
     "Famiglia vincente": 1
    },
-   "monete": 307,
+   "monete": 157,
    "possiede": [
     "f-acciaio",
     "t-capitano",
     "m-inarrestabile",
-    "t-veterano"
+    "t-veterano",
+    "h-arcobaleno"
    ],
-   "indossa": {},
+   "indossa": {
+    "tema": "h-arcobaleno"
+   },
    "serie": 0,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",

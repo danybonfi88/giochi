@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797109659009,
+ "aggiornato": 1797109775458,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -101,8 +101,8 @@
   "juj": {
    "nome": "juj",
    "avatar": {
-    "pg": "giulia",
-    "skin": "2468"
+    "pg": "marco",
+    "skin": "peperoncino"
    },
    "partite": 12,
    "vittorie": 1,
@@ -135,7 +135,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 725,
+   "emoteTot": 883,
    "vintePer": {
     "party": 1
    }
@@ -178,7 +178,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 463,
+   "emoteTot": 489,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -236,13 +236,13 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 169
+   "emoteTot": 170
   },
   "chiara": {
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "spidey"
+    "skin": "tennis"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
@@ -266,7 +266,7 @@
    "serie": 0,
    "serieMax": 0,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 26
+   "emoteTot": 39
   }
  },
  "serate": [
@@ -1926,13 +1926,14 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797109654008,
+   "ultima": 1797109770456,
    "partite": [],
    "emote": {
     "Pf3v4oed8": 8,
-    "Pwzyuro3n": 6,
-    "P8w9njxts": 47,
-    "Pnhgtmkmu": 7
+    "Pwzyuro3n": 32,
+    "P8w9njxts": 205,
+    "Pnhgtmkmu": 8,
+    "Pb78xx7n1": 13
    },
    "emotePreferite": {
     "Pf3v4oed8": {
@@ -1941,16 +1942,33 @@
      "balla": 4
     },
     "Pwzyuro3n": {
-     "speciale": 6
+     "speciale": 17,
+     "balla": 7,
+     "esulta": 5,
+     "sorpreso": 2,
+     "fuoco": 1
     },
     "P8w9njxts": {
-     "speciale": 44,
-     "esulta": 1,
-     "sorpreso": 2
+     "speciale": 46,
+     "esulta": 22,
+     "sorpreso": 8,
+     "applausi": 67,
+     "fuoco": 4,
+     "arrabbiato": 2,
+     "triste": 19,
+     "balla": 37
     },
     "Pnhgtmkmu": {
      "speciale": 5,
-     "esulta": 2
+     "esulta": 2,
+     "balla": 1
+    },
+    "Pb78xx7n1": {
+     "balla": 5,
+     "esulta": 2,
+     "sorpreso": 3,
+     "arrabbiato": 2,
+     "speciale": 1
     }
    },
    "fusioni": []

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797086281903,
+ "aggiornato": 1797087067131,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -84,7 +84,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 31,
+   "emoteTot": 32,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -194,6 +194,28 @@
     "fuga": 2
    },
    "emoteTot": 7
+  },
+  "chiara": {
+   "nome": "chiara",
+   "avatar": {
+    "pg": "chiara",
+    "skin": "base"
+   },
+   "pid": "Pb78xx7n1",
+   "telefoni": [
+    "Pb78xx7n1"
+   ],
+   "partite": 0,
+   "vittorie": 0,
+   "podi": 0,
+   "ultimi": 0,
+   "punti": 0,
+   "medaglie": {},
+   "monete": 0,
+   "possiede": [],
+   "indossa": {},
+   "serie": 0,
+   "serieMax": 0
   }
  },
  "serate": [
@@ -1121,6 +1143,21 @@
    },
    "fusioni": [],
    "chiusa": true
+  },
+  {
+   "id": "2026-12-12-4ok0",
+   "inizio": 1797087068178,
+   "ultima": 1797087068178,
+   "partite": [],
+   "emote": {
+    "Pf3v4oed8": 1
+   },
+   "emotePreferite": {
+    "Pf3v4oed8": {
+     "speciale": 1
+    }
+   },
+   "fusioni": []
   }
  ],
  "record": {

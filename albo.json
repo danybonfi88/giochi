@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797088545040,
+ "aggiornato": 1797088568465,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -85,7 +85,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 38,
+   "emoteTot": 41,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -123,7 +123,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 67,
+   "emoteTot": 70,
    "vintePer": {
     "party": 1
    }
@@ -1156,7 +1156,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797088545038,
+   "ultima": 1797088570521,
    "partite": [
     {
      "id": "party",
@@ -1242,16 +1242,16 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 7,
+    "Pf3v4oed8": 10,
     "Pwzyuro3n": 5,
-    "P8w9njxts": 8,
+    "P8w9njxts": 11,
     "Pnhgtmkmu": 11
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 5,
+     "speciale": 7,
      "scorreggia": 1,
-     "balla": 1
+     "balla": 2
     },
     "Pwzyuro3n": {
      "speciale": 1,
@@ -1259,7 +1259,7 @@
      "applausi": 1
     },
     "P8w9njxts": {
-     "speciale": 5,
+     "speciale": 8,
      "triste": 1,
      "esulta": 2
     },
@@ -1272,6 +1272,15 @@
     }
    },
    "fusioni": [
+    {
+     "id": "sogno-americano",
+     "nome": "Sogno americano",
+     "emoji": "🗽",
+     "chi": [
+      "Pwzyuro3n",
+      "P8w9njxts"
+     ]
+    },
     {
      "id": "sogno-americano",
      "nome": "Sogno americano",

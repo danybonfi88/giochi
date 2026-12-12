@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797110591230,
+ "aggiornato": 1797110641647,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 161,
+   "emoteTot": 225,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -142,7 +142,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 883,
+   "emoteTot": 1016,
    "vintePer": {
     "party": 1,
     "caso-chiuso": 1
@@ -188,7 +188,7 @@
    "indossa": {},
    "serie": 2,
    "serieMax": 4,
-   "emoteTot": 514,
+   "emoteTot": 621,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -1944,7 +1944,7 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797110595103,
+   "ultima": 1797110636645,
    "partite": [
     {
      "id": "caso-chiuso",
@@ -2065,35 +2065,45 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 8,
-    "Pwzyuro3n": 57,
-    "P8w9njxts": 205,
+    "Pf3v4oed8": 72,
+    "Pwzyuro3n": 164,
+    "P8w9njxts": 338,
     "Pnhgtmkmu": 8,
     "Pb78xx7n1": 13
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 3,
-     "esulta": 1,
-     "balla": 4
+     "speciale": 39,
+     "esulta": 3,
+     "balla": 17,
+     "scorreggia": 1,
+     "triste": 1,
+     "fuoco": 1,
+     "ride": 3,
+     "sorpreso": 6,
+     "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 29,
-     "balla": 11,
-     "esulta": 9,
-     "sorpreso": 5,
-     "fuoco": 1,
-     "ride": 2
+     "speciale": 32,
+     "balla": 65,
+     "esulta": 30,
+     "sorpreso": 26,
+     "fuoco": 5,
+     "ride": 4,
+     "triste": 1,
+     "applausi": 1
     },
     "P8w9njxts": {
-     "speciale": 46,
-     "esulta": 22,
-     "sorpreso": 8,
-     "applausi": 67,
-     "fuoco": 4,
-     "arrabbiato": 2,
-     "triste": 19,
-     "balla": 37
+     "speciale": 48,
+     "esulta": 79,
+     "sorpreso": 19,
+     "applausi": 78,
+     "fuoco": 9,
+     "arrabbiato": 5,
+     "triste": 26,
+     "balla": 56,
+     "ride": 16,
+     "scorreggia": 2
     },
     "Pnhgtmkmu": {
      "speciale": 5,

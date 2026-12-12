@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797032197038,
+ "aggiornato": 1797080122890,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -77,7 +77,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "loki"
+    "skin": "bobbymalen"
    },
    "partite": 4,
    "vittorie": 0,
@@ -96,7 +96,8 @@
    "telefoni": [
     "P8w9njxts"
    ],
-   "pid": "P8w9njxts"
+   "pid": "P8w9njxts",
+   "emoteTot": 1
   }
  },
  "serate": [
@@ -444,6 +445,21 @@
    },
    "fusioni": [],
    "chiusa": true
+  },
+  {
+   "id": "2026-12-12-usnc",
+   "inizio": 1797080117891,
+   "ultima": 1797080117891,
+   "partite": [],
+   "emote": {
+    "P8w9njxts": 1
+   },
+   "emotePreferite": {
+    "P8w9njxts": {
+     "speciale": 1
+    }
+   },
+   "fusioni": []
   }
  ],
  "record": {

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797104654695,
+ "aggiornato": 1797104711773,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -85,7 +85,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 50,
+   "emoteTot": 74,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -126,7 +126,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 155,
+   "emoteTot": 173,
    "vintePer": {
     "party": 1
    }
@@ -169,7 +169,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 283,
+   "emoteTot": 367,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -183,7 +183,7 @@
    "nome": "Luca",
    "avatar": {
     "pg": "gaia",
-    "skin": "sherlock"
+    "skin": "wanda"
    },
    "pid": "Pnhgtmkmu",
    "telefoni": [
@@ -217,7 +217,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 59
+   "emoteTot": 66
   },
   "chiara": {
    "nome": "chiara",
@@ -1173,7 +1173,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797104658616,
+   "ultima": 1797104706770,
    "partite": [
     {
      "id": "party",
@@ -1569,33 +1569,34 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 19,
-    "Pwzyuro3n": 242,
-    "P8w9njxts": 96,
-    "Pnhgtmkmu": 52,
+    "Pf3v4oed8": 43,
+    "Pwzyuro3n": 326,
+    "P8w9njxts": 114,
+    "Pnhgtmkmu": 59,
     "Pb78xx7n1": 12
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 11,
-     "scorreggia": 3,
-     "balla": 4,
-     "fuoco": 1
+     "speciale": 16,
+     "scorreggia": 9,
+     "balla": 6,
+     "fuoco": 8,
+     "esulta": 4
     },
     "Pwzyuro3n": {
      "speciale": 6,
-     "esulta": 114,
-     "applausi": 18,
+     "esulta": 123,
+     "applausi": 19,
      "ride": 7,
-     "sorpreso": 22,
-     "balla": 65,
+     "sorpreso": 34,
+     "balla": 81,
      "triste": 2,
-     "scorreggia": 3,
-     "fuoco": 2,
-     "arrabbiato": 3
+     "scorreggia": 5,
+     "fuoco": 45,
+     "arrabbiato": 4
     },
     "P8w9njxts": {
-     "speciale": 37,
+     "speciale": 55,
      "triste": 3,
      "esulta": 7,
      "balla": 2,
@@ -1610,9 +1611,11 @@
      "esulta": 7,
      "applausi": 2,
      "ride": 2,
-     "triste": 1,
+     "triste": 2,
      "arrabbiato": 2,
-     "speciale": 5
+     "speciale": 5,
+     "balla": 5,
+     "sorpreso": 1
     },
     "Pb78xx7n1": {
      "speciale": 2,

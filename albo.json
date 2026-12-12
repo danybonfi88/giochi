@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797108508769,
+ "aggiornato": 1797108677878,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -1917,7 +1917,8 @@
       "P8w9njxts"
      ]
     }
-   ]
+   ],
+   "chiusa": true
   }
  ],
  "record": {

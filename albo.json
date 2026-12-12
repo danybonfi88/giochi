@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797092962937,
+ "aggiornato": 1797104570822,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -135,7 +135,7 @@
    "nome": "tecnicocarne",
    "avatar": {
     "pg": "fabio",
-    "skin": "lemmeborrow20"
+    "skin": "comodo"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -169,7 +169,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 269,
+   "emoteTot": 274,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -223,7 +223,7 @@
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "demoni"
+    "skin": "bucky"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
@@ -1173,7 +1173,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797091905688,
+   "ultima": 1797104574031,
    "partite": [
     {
      "id": "party",
@@ -1570,7 +1570,7 @@
    ],
    "emote": {
     "Pf3v4oed8": 18,
-    "Pwzyuro3n": 228,
+    "Pwzyuro3n": 233,
     "P8w9njxts": 78,
     "Pnhgtmkmu": 52,
     "Pb78xx7n1": 12
@@ -1584,11 +1584,11 @@
     },
     "Pwzyuro3n": {
      "speciale": 4,
-     "esulta": 111,
+     "esulta": 113,
      "applausi": 17,
-     "ride": 5,
-     "sorpreso": 20,
-     "balla": 62,
+     "ride": 6,
+     "sorpreso": 21,
+     "balla": 63,
      "triste": 2,
      "scorreggia": 2,
      "fuoco": 2,

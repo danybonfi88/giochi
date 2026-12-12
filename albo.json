@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105968779,
+ "aggiornato": 1797105975437,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -253,7 +253,7 @@
    "serie": 0,
    "serieMax": 0,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 25
+   "emoteTot": 26
   }
  },
  "serate": [
@@ -1185,7 +1185,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105970436,
+   "ultima": 1797105979166,
    "partite": [
     {
      "id": "party",
@@ -1672,7 +1672,7 @@
     "Pwzyuro3n": 394,
     "P8w9njxts": 528,
     "Pnhgtmkmu": 71,
-    "Pb78xx7n1": 25
+    "Pb78xx7n1": 26
    },
    "emotePreferite": {
     "Pf3v4oed8": {
@@ -1719,7 +1719,7 @@
      "sorpreso": 1
     },
     "Pb78xx7n1": {
-     "speciale": 5,
+     "speciale": 6,
      "scorreggia": 16,
      "triste": 1,
      "esulta": 1,

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106792129,
+ "aggiornato": 1797106800538,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -220,7 +220,7 @@
     "m-chiacchierone"
    ],
    "indossa": {
-    "tema": "h-polo",
+    "tema": "h-arcobaleno",
     "mossa": "m-inarrestabile"
    },
    "serie": 0,

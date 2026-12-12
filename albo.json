@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797110006214,
+ "aggiornato": 1797110591230,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 21,
-   "vittorie": 9,
-   "podi": 20,
+   "partite": 22,
+   "vittorie": 10,
+   "podi": 21,
    "ultimi": 2,
-   "punti": 218,
+   "punti": 222,
    "medaglie": {
     "Primo al traguardo": 3,
     "Re dei minigiochi": 3,
@@ -23,9 +23,11 @@
     "Juke-box umano": 2,
     "Stonato": 2,
     "Re del Pavimento": 1,
-    "Spadaccino": 1
+    "Spadaccino": 1,
+    "Sherlock": 1,
+    "Archivista": 1
    },
-   "monete": 406,
+   "monete": 441,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -72,7 +74,9 @@
     "p-arcobalenoreale",
     "h-olimpo",
     "m-chiacchierone",
-    "h-trofei"
+    "h-trofei",
+    "n-campione",
+    "h-festaiolo"
    ],
    "indossa": {
     "cornice": "f-infinito",
@@ -82,7 +86,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -95,7 +99,8 @@
     "bomba": 1,
     "fuga": 2,
     "sarabanda": 2,
-    "pavimento": 1
+    "pavimento": 1,
+    "caso-chiuso": 1
    }
   },
   "juj": {
@@ -104,18 +109,20 @@
     "pg": "marco",
     "skin": "peperoncino"
    },
-   "partite": 12,
-   "vittorie": 1,
-   "podi": 11,
+   "partite": 13,
+   "vittorie": 2,
+   "podi": 12,
    "ultimi": 5,
-   "punti": 228,
+   "punti": 232,
    "medaglie": {
     "Orecchio bionico": 1,
     "Panico totale": 2,
     "Primo al traguardo": 1,
-    "Re dei minigiochi": 1
+    "Re dei minigiochi": 1,
+    "Sherlock": 1,
+    "Archivista": 1
    },
-   "monete": 5,
+   "monete": 40,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -129,7 +136,7 @@
     "titolo": "t-patatina",
     "nome": "n-oro"
    },
-   "serie": 0,
+   "serie": 1,
    "serieMax": 1,
    "telefoni": [
     "P8w9njxts"
@@ -137,7 +144,8 @@
    "pid": "P8w9njxts",
    "emoteTot": 883,
    "vintePer": {
-    "party": 1
+    "party": 1,
+    "caso-chiuso": 1
    }
   },
   "tecnicocarne": {
@@ -150,11 +158,11 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 17,
-   "vittorie": 8,
-   "podi": 15,
+   "partite": 18,
+   "vittorie": 9,
+   "podi": 16,
    "ultimi": 3,
-   "punti": 274,
+   "punti": 278,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -165,9 +173,11 @@
     "Enciclopedia": 1,
     "Campione della sfida": 1,
     "Sangue freddo": 1,
-    "Famiglia vincente": 1
+    "Famiglia vincente": 1,
+    "Sherlock": 1,
+    "Archivista": 1
    },
-   "monete": 401,
+   "monete": 436,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -176,9 +186,9 @@
     "t-medagliere"
    ],
    "indossa": {},
-   "serie": 1,
+   "serie": 2,
    "serieMax": 4,
-   "emoteTot": 490,
+   "emoteTot": 514,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -186,7 +196,8 @@
     "sarabanda": 1,
     "passaparola": 1,
     "family-feud": 1,
-    "prezzo": 1
+    "prezzo": 1,
+    "caso-chiuso": 1
    }
   },
   "luca": {
@@ -199,19 +210,21 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 17,
-   "vittorie": 5,
-   "podi": 17,
+   "partite": 18,
+   "vittorie": 6,
+   "podi": 18,
    "ultimi": 7,
-   "punti": 262,
+   "punti": 266,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1,
     "Enciclopedia": 1,
     "Famiglia vincente": 1,
-    "Re dei minigiochi": 1
+    "Re dei minigiochi": 1,
+    "Sherlock": 1,
+    "Archivista": 1
    },
-   "monete": 22,
+   "monete": 57,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -227,14 +240,15 @@
     "mossa": "m-inarrestabile",
     "titolo": "t-scienziato"
    },
-   "serie": 0,
+   "serie": 1,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
     "passaparola": 1,
-    "family-feud": 1
+    "family-feud": 1,
+    "caso-chiuso": 1
    },
    "emoteTot": 170
   },
@@ -248,25 +262,29 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 8,
-   "vittorie": 0,
-   "podi": 6,
+   "partite": 9,
+   "vittorie": 1,
+   "podi": 7,
    "ultimi": 4,
-   "punti": 182,
+   "punti": 186,
    "medaglie": {
-    "Spadaccino": 1
+    "Spadaccino": 1,
+    "Archivista": 1
    },
-   "monete": 31,
+   "monete": 61,
    "possiede": [
     "n-astronauta"
    ],
    "indossa": {
     "nome": "n-astronauta"
    },
-   "serie": 0,
-   "serieMax": 0,
+   "serie": 1,
+   "serieMax": 1,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 39
+   "emoteTot": 39,
+   "vintePer": {
+    "caso-chiuso": 1
+   }
   }
  },
  "serate": [
@@ -1926,11 +1944,129 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797110001211,
-   "partite": [],
+   "ultima": 1797110595103,
+   "partite": [
+    {
+     "id": "caso-chiuso",
+     "nome": "Caso Chiuso",
+     "icona": "🔍",
+     "quando": 1797110591226,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "antoniomispiego",
+        "skin": "manduriacalcio"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "tennis"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "marco",
+        "skin": "peperoncino"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🔎",
+       "nome": "Sherlock"
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "📂",
+       "nome": "Archivista"
+      },
+      {
+       "pid": "P8w9njxts",
+       "emoji": "🔎",
+       "nome": "Sherlock"
+      },
+      {
+       "pid": "P8w9njxts",
+       "emoji": "📂",
+       "nome": "Archivista"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🔎",
+       "nome": "Sherlock"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "📂",
+       "nome": "Archivista"
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🔎",
+       "nome": "Sherlock"
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "📂",
+       "nome": "Archivista"
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "📂",
+       "nome": "Archivista"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 35,
+      "Pnhgtmkmu": 35,
+      "Pb78xx7n1": 30,
+      "P8w9njxts": 35,
+      "Pf3v4oed8": 35
+     }
+    }
+   ],
    "emote": {
     "Pf3v4oed8": 8,
-    "Pwzyuro3n": 33,
+    "Pwzyuro3n": 57,
     "P8w9njxts": 205,
     "Pnhgtmkmu": 8,
     "Pb78xx7n1": 13
@@ -1942,11 +2078,12 @@
      "balla": 4
     },
     "Pwzyuro3n": {
-     "speciale": 18,
-     "balla": 7,
-     "esulta": 5,
-     "sorpreso": 2,
-     "fuoco": 1
+     "speciale": 29,
+     "balla": 11,
+     "esulta": 9,
+     "sorpreso": 5,
+     "fuoco": 1,
+     "ride": 2
     },
     "P8w9njxts": {
      "speciale": 46,
@@ -2092,6 +2229,18 @@
    "gioco": "Il Prezzo è Giusto",
    "icona": "💸",
    "quando": 1797107642450
+  },
+  "punti:caso-chiuso": {
+   "valore": 4,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "giulia",
+    "skin": "bobbymalen"
+   },
+   "gioco": "Caso Chiuso",
+   "icona": "🔍",
+   "quando": 1797110591226
   }
  }
 }

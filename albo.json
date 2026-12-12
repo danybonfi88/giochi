@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797088056887,
+ "aggiornato": 1797088545040,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 14,
+   "partite": 15,
    "vittorie": 7,
-   "podi": 14,
+   "podi": 15,
    "ultimi": 0,
-   "punti": 107,
+   "punti": 151,
    "medaglie": {
     "Primo al traguardo": 2,
     "Re dei minigiochi": 2,
@@ -23,7 +23,7 @@
     "Juke-box umano": 2,
     "Stonato": 2
    },
-   "monete": 259,
+   "monete": 272,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -78,7 +78,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 1,
+   "serie": 0,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -99,29 +99,34 @@
     "pg": "giulia",
     "skin": "2468"
    },
-   "partite": 4,
-   "vittorie": 0,
-   "podi": 4,
+   "partite": 5,
+   "vittorie": 1,
+   "podi": 5,
    "ultimi": 0,
-   "punti": 39,
+   "punti": 94,
    "medaglie": {
     "Orecchio bionico": 1,
-    "Panico totale": 2
+    "Panico totale": 2,
+    "Primo al traguardo": 1,
+    "Re dei minigiochi": 1
    },
-   "monete": 37,
+   "monete": 72,
    "possiede": [
     "f-pizza"
    ],
    "indossa": {
     "cornice": "f-pizza"
    },
-   "serie": 0,
-   "serieMax": 0,
+   "serie": 1,
+   "serieMax": 1,
    "telefoni": [
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 67
+   "emoteTot": 67,
+   "vintePer": {
+    "party": 1
+   }
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -133,11 +138,11 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 9,
+   "partite": 10,
    "vittorie": 5,
    "podi": 9,
-   "ultimi": 0,
-   "punti": 63,
+   "ultimi": 1,
+   "punti": 102,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -145,10 +150,11 @@
     "Orecchio bionico": 1,
     "Juke-box umano": 1
    },
-   "monete": 236,
+   "monete": 241,
    "possiede": [
     "f-acciaio",
-    "m-inarrestabile"
+    "m-inarrestabile",
+    "t-veterano"
    ],
    "indossa": {},
    "serie": 0,
@@ -171,20 +177,21 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 9,
+   "partite": 10,
    "vittorie": 3,
-   "podi": 9,
+   "podi": 10,
    "ultimi": 5,
-   "punti": 34,
+   "punti": 85,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 175,
+   "monete": 192,
    "possiede": [
     "f-acciaio",
     "t-capitano",
-    "m-inarrestabile"
+    "m-inarrestabile",
+    "t-veterano"
    ],
    "indossa": {},
    "serie": 0,
@@ -200,19 +207,19 @@
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "base"
+    "skin": "bucky"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 0,
+   "partite": 1,
    "vittorie": 0,
    "podi": 0,
    "ultimi": 0,
-   "punti": 0,
+   "punti": 43,
    "medaglie": {},
-   "monete": 0,
+   "monete": 5,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1149,8 +1156,91 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797087823935,
-   "partite": [],
+   "ultima": 1797088545038,
+   "partite": [
+    {
+     "id": "party",
+     "nome": "Caciara Party",
+     "icona": "🎲",
+     "quando": 1797088545038,
+     "classifica": [
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "2468"
+       },
+       "punti": 55,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "gaia",
+        "skin": "sherlock"
+       },
+       "punti": 51,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 44,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "bucky"
+       },
+       "punti": 43,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "lemmeborrow20"
+       },
+       "punti": 39,
+       "pos": 5,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "P8w9njxts",
+       "emoji": "🏁",
+       "nome": "Primo al traguardo"
+      },
+      {
+       "pid": "P8w9njxts",
+       "emoji": "🎮",
+       "nome": "Re dei minigiochi"
+      }
+     ],
+     "monete": {
+      "P8w9njxts": 35,
+      "Pnhgtmkmu": 17,
+      "Pf3v4oed8": 13,
+      "Pb78xx7n1": 5,
+      "Pwzyuro3n": 5
+     }
+    }
+   ],
    "emote": {
     "Pf3v4oed8": 7,
     "Pwzyuro3n": 5,
@@ -1196,16 +1286,16 @@
  ],
  "record": {
   "punti:party": {
-   "valore": 40,
-   "pid": "Pf3v4oed8",
-   "nome": "bomber",
+   "valore": 55,
+   "pid": "P8w9njxts",
+   "nome": "juj",
    "avatar": {
-    "pg": "marco",
-    "skin": "marinabeach"
+    "pg": "giulia",
+    "skin": "2468"
    },
    "gioco": "Caciara Party",
    "icona": "🎲",
-   "quando": 1797000365039
+   "quando": 1797088545038
   },
   "punti:bomba": {
    "valore": 6,

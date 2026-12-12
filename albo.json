@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797087788038,
+ "aggiornato": 1797087823936,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -84,7 +84,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 34,
+   "emoteTot": 38,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -96,7 +96,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbymalen"
+    "skin": "2468"
    },
    "partite": 4,
    "vittorie": 0,
@@ -120,7 +120,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 59
+   "emoteTot": 67
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -152,7 +152,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 42,
+   "emoteTot": 46,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -193,7 +193,7 @@
     "bomba": 1,
     "fuga": 2
    },
-   "emoteTot": 7
+   "emoteTot": 18
   },
   "chiara": {
    "nome": "chiara",
@@ -1148,21 +1148,49 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797087783036,
+   "ultima": 1797087823935,
    "partite": [],
    "emote": {
-    "Pf3v4oed8": 3,
-    "Pwzyuro3n": 1
+    "Pf3v4oed8": 7,
+    "Pwzyuro3n": 5,
+    "P8w9njxts": 8,
+    "Pnhgtmkmu": 11
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 3
+     "speciale": 5,
+     "scorreggia": 1,
+     "balla": 1
     },
     "Pwzyuro3n": {
-     "speciale": 1
+     "speciale": 1,
+     "esulta": 3,
+     "applausi": 1
+    },
+    "P8w9njxts": {
+     "speciale": 5,
+     "triste": 1,
+     "esulta": 2
+    },
+    "Pnhgtmkmu": {
+     "scorreggia": 3,
+     "fuoco": 3,
+     "esulta": 1,
+     "applausi": 2,
+     "ride": 2
     }
    },
-   "fusioni": []
+   "fusioni": [
+    {
+     "id": "sogno-americano",
+     "nome": "Sogno americano",
+     "emoji": "🗽",
+     "chi": [
+      "Pwzyuro3n",
+      "P8w9njxts"
+     ]
+    }
+   ]
   }
  ],
  "record": {

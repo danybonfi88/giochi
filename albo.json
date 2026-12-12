@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797108692907,
+ "aggiornato": 1797108715521,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -222,7 +222,8 @@
    ],
    "indossa": {
     "tema": "h-arcobaleno",
-    "mossa": "m-inarrestabile"
+    "mossa": "m-inarrestabile",
+    "titolo": "t-veterano"
    },
    "serie": 0,
    "serieMax": 3,

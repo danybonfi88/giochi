@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797105991779,
+ "aggiornato": 1797106031195,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "ottini",
-    "skin": "ludopatico"
+    "pg": "luca",
+    "skin": "vampirobollito"
    },
    "partite": 19,
    "vittorie": 8,
@@ -70,7 +70,8 @@
     "f-infinito",
     "n-infinito",
     "p-arcobalenoreale",
-    "h-olimpo"
+    "h-olimpo",
+    "m-chiacchierone"
    ],
    "indossa": {
     "cornice": "f-infinito",
@@ -87,7 +88,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 85,
+   "emoteTot": 101,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -100,7 +101,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "2468"
+    "skin": "bobbemalle"
    },
    "partite": 10,
    "vittorie": 1,
@@ -132,7 +133,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 587,
+   "emoteTot": 653,
    "vintePer": {
     "party": 1
    }
@@ -140,8 +141,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "antoniomispiego",
-    "skin": "absolutemispiego"
+    "pg": "giulia",
+    "skin": "bobbymalen"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -175,7 +176,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 436,
+   "emoteTot": 438,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -188,8 +189,8 @@
   "luca": {
    "nome": "Luca",
    "avatar": {
-    "pg": "luca",
-    "skin": "visinobianco"
+    "pg": "antoniomispiego",
+    "skin": "base"
    },
    "pid": "Pnhgtmkmu",
    "telefoni": [
@@ -227,7 +228,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 78
+   "emoteTot": 81
   },
   "chiara": {
    "nome": "chiara",
@@ -1185,7 +1186,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105986778,
+   "ultima": 1797106034224,
    "partite": [
     {
      "id": "party",
@@ -1668,23 +1669,23 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 54,
-    "Pwzyuro3n": 395,
-    "P8w9njxts": 528,
-    "Pnhgtmkmu": 71,
+    "Pf3v4oed8": 70,
+    "Pwzyuro3n": 397,
+    "P8w9njxts": 594,
+    "Pnhgtmkmu": 74,
     "Pb78xx7n1": 26
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 22,
-     "scorreggia": 11,
-     "balla": 7,
+     "speciale": 25,
+     "scorreggia": 22,
+     "balla": 9,
      "fuoco": 8,
      "esulta": 5,
      "triste": 1
     },
     "Pwzyuro3n": {
-     "speciale": 24,
+     "speciale": 26,
      "esulta": 136,
      "applausi": 21,
      "ride": 11,
@@ -1696,9 +1697,9 @@
      "arrabbiato": 5
     },
     "P8w9njxts": {
-     "speciale": 354,
+     "speciale": 414,
      "triste": 12,
-     "esulta": 21,
+     "esulta": 27,
      "balla": 23,
      "arrabbiato": 5,
      "sorpreso": 54,
@@ -1707,14 +1708,14 @@
      "fuoco": 4
     },
     "Pnhgtmkmu": {
-     "scorreggia": 5,
+     "scorreggia": 6,
      "fuoco": 28,
      "esulta": 8,
      "applausi": 2,
      "ride": 2,
      "triste": 2,
      "arrabbiato": 2,
-     "speciale": 12,
+     "speciale": 14,
      "balla": 9,
      "sorpreso": 1
     },

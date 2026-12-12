@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106623237,
+ "aggiornato": 1797106714484,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,14 +8,14 @@
     "pg": "marco",
     "skin": "pilota"
    },
-   "partite": 19,
-   "vittorie": 8,
-   "podi": 19,
+   "partite": 20,
+   "vittorie": 9,
+   "podi": 20,
    "ultimi": 2,
-   "punti": 156,
+   "punti": 211,
    "medaglie": {
-    "Primo al traguardo": 2,
-    "Re dei minigiochi": 2,
+    "Primo al traguardo": 3,
+    "Re dei minigiochi": 3,
     "Panico totale": 1,
     "Capitano": 1,
     "Fiuto": 1,
@@ -25,7 +25,7 @@
     "Re del Pavimento": 1,
     "Spadaccino": 1
    },
-   "monete": 366,
+   "monete": 401,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -71,7 +71,8 @@
     "n-infinito",
     "p-arcobalenoreale",
     "h-olimpo",
-    "m-chiacchierone"
+    "m-chiacchierone",
+    "h-trofei"
    ],
    "indossa": {
     "cornice": "f-infinito",
@@ -81,7 +82,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 1,
+   "serie": 2,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -90,7 +91,7 @@
    "pid": "Pf3v4oed8",
    "emoteTot": 153,
    "vintePer": {
-    "party": 1,
+    "party": 2,
     "bomba": 1,
     "fuga": 2,
     "sarabanda": 2,
@@ -103,18 +104,18 @@
     "pg": "giulia",
     "skin": "bobbemalle"
    },
-   "partite": 10,
+   "partite": 11,
    "vittorie": 1,
-   "podi": 10,
+   "podi": 11,
    "ultimi": 4,
-   "punti": 184,
+   "punti": 228,
    "medaglie": {
     "Orecchio bionico": 1,
     "Panico totale": 2,
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 17,
+   "monete": 30,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -148,11 +149,11 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 15,
+   "partite": 16,
    "vittorie": 7,
    "podi": 14,
    "ultimi": 3,
-   "punti": 222,
+   "punti": 260,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -165,7 +166,7 @@
     "Sangue freddo": 1,
     "Famiglia vincente": 1
    },
-   "monete": 371,
+   "monete": 376,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -196,18 +197,19 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 15,
+   "partite": 16,
    "vittorie": 5,
-   "podi": 15,
+   "podi": 16,
    "ultimi": 7,
-   "punti": 203,
+   "punti": 253,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1,
     "Enciclopedia": 1,
-    "Famiglia vincente": 1
+    "Famiglia vincente": 1,
+    "Re dei minigiochi": 1
    },
-   "monete": 67,
+   "monete": 89,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -241,15 +243,15 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 6,
+   "partite": 7,
    "vittorie": 0,
    "podi": 5,
-   "ultimi": 3,
-   "punti": 135,
+   "ultimi": 4,
+   "punti": 172,
    "medaglie": {
     "Spadaccino": 1
    },
-   "monete": 99,
+   "monete": 104,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1187,7 +1189,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797106618236,
+   "ultima": 1797106714482,
    "partite": [
     {
      "id": "party",
@@ -1666,6 +1668,93 @@
       "Pwzyuro3n": 13,
       "Pnhgtmkmu": 13,
       "P8w9njxts": 13
+     }
+    },
+    {
+     "id": "party",
+     "nome": "Caciara Party",
+     "icona": "🎲",
+     "quando": 1797106714482,
+     "classifica": [
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "pilota"
+       },
+       "punti": 55,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "bollito"
+       },
+       "punti": 50,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbemalle"
+       },
+       "punti": 44,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 38,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "piastrifan"
+       },
+       "punti": 37,
+       "pos": 5,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🏁",
+       "nome": "Primo al traguardo"
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🎮",
+       "nome": "Re dei minigiochi"
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🎮",
+       "nome": "Re dei minigiochi"
+      }
+     ],
+     "monete": {
+      "Pf3v4oed8": 35,
+      "Pnhgtmkmu": 22,
+      "P8w9njxts": 13,
+      "Pwzyuro3n": 5,
+      "Pb78xx7n1": 5
      }
     }
    ],

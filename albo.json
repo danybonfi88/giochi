@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797108875256,
+ "aggiornato": 1797108894381,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -135,7 +135,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 678,
+   "emoteTot": 680,
    "vintePer": {
     "party": 1
    }
@@ -1926,11 +1926,12 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797108870254,
+   "ultima": 1797108897979,
    "partite": [],
    "emote": {
     "Pf3v4oed8": 1,
-    "Pwzyuro3n": 2
+    "Pwzyuro3n": 2,
+    "P8w9njxts": 2
    },
    "emotePreferite": {
     "Pf3v4oed8": {
@@ -1938,6 +1939,10 @@
     },
     "Pwzyuro3n": {
      "speciale": 2
+    },
+    "P8w9njxts": {
+     "speciale": 1,
+     "esulta": 1
     }
    },
    "fusioni": []

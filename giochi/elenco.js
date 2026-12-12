@@ -21,4 +21,5 @@ export default [
   'fuga',
   'montagna',
   'prezzo',
+  'pavimento',
 ];

@@ -1,0 +1,2452 @@
+{
+ "_nota": "Ogni voce: r = risposta (MAIUSCOLO), w = titolo di Wikipedia inglese (la foto è quella della voce), f = codice bandiera flagcdn, alt = altre risposte accettate. Le voci senza foto vengono saltate da sole.",
+ "categorie": [
+  {
+   "id": "bandiere",
+   "nome": "Bandiere",
+   "emoji": "🏳️",
+   "tipo": "flag",
+   "voci": [
+    {
+     "r": "ITALIA",
+     "f": "it"
+    },
+    {
+     "r": "FRANCIA",
+     "f": "fr"
+    },
+    {
+     "r": "GERMANIA",
+     "f": "de"
+    },
+    {
+     "r": "SPAGNA",
+     "f": "es"
+    },
+    {
+     "r": "PORTOGALLO",
+     "f": "pt"
+    },
+    {
+     "r": "REGNO UNITO",
+     "f": "gb",
+     "alt": [
+      "INGHILTERRA"
+     ]
+    },
+    {
+     "r": "IRLANDA",
+     "f": "ie"
+    },
+    {
+     "r": "BELGIO",
+     "f": "be"
+    },
+    {
+     "r": "PAESI BASSI",
+     "f": "nl",
+     "alt": [
+      "OLANDA"
+     ]
+    },
+    {
+     "r": "SVIZZERA",
+     "f": "ch"
+    },
+    {
+     "r": "AUSTRIA",
+     "f": "at"
+    },
+    {
+     "r": "GRECIA",
+     "f": "gr"
+    },
+    {
+     "r": "SVEZIA",
+     "f": "se"
+    },
+    {
+     "r": "NORVEGIA",
+     "f": "no"
+    },
+    {
+     "r": "FINLANDIA",
+     "f": "fi"
+    },
+    {
+     "r": "DANIMARCA",
+     "f": "dk"
+    },
+    {
+     "r": "POLONIA",
+     "f": "pl"
+    },
+    {
+     "r": "CROAZIA",
+     "f": "hr"
+    },
+    {
+     "r": "UCRAINA",
+     "f": "ua"
+    },
+    {
+     "r": "RUSSIA",
+     "f": "ru"
+    },
+    {
+     "r": "TURCHIA",
+     "f": "tr"
+    },
+    {
+     "r": "STATI UNITI",
+     "f": "us",
+     "alt": [
+      "AMERICA",
+      "USA"
+     ]
+    },
+    {
+     "r": "CANADA",
+     "f": "ca"
+    },
+    {
+     "r": "MESSICO",
+     "f": "mx"
+    },
+    {
+     "r": "BRASILE",
+     "f": "br"
+    },
+    {
+     "r": "ARGENTINA",
+     "f": "ar"
+    },
+    {
+     "r": "CILE",
+     "f": "cl"
+    },
+    {
+     "r": "COLOMBIA",
+     "f": "co"
+    },
+    {
+     "r": "GIAPPONE",
+     "f": "jp"
+    },
+    {
+     "r": "CINA",
+     "f": "cn"
+    },
+    {
+     "r": "COREA DEL SUD",
+     "f": "kr"
+    },
+    {
+     "r": "INDIA",
+     "f": "in"
+    },
+    {
+     "r": "AUSTRALIA",
+     "f": "au"
+    },
+    {
+     "r": "NUOVA ZELANDA",
+     "f": "nz"
+    },
+    {
+     "r": "SUDAFRICA",
+     "f": "za"
+    },
+    {
+     "r": "EGITTO",
+     "f": "eg"
+    },
+    {
+     "r": "MAROCCO",
+     "f": "ma"
+    },
+    {
+     "r": "NIGERIA",
+     "f": "ng"
+    },
+    {
+     "r": "KENYA",
+     "f": "ke"
+    },
+    {
+     "r": "GIAMAICA",
+     "f": "jm"
+    },
+    {
+     "r": "CUBA",
+     "f": "cu"
+    },
+    {
+     "r": "ISRAELE",
+     "f": "il"
+    },
+    {
+     "r": "ARABIA SAUDITA",
+     "f": "sa"
+    },
+    {
+     "r": "UNGHERIA",
+     "f": "hu"
+    },
+    {
+     "r": "ROMANIA",
+     "f": "ro"
+    },
+    {
+     "r": "ALBANIA",
+     "f": "al"
+    },
+    {
+     "r": "ISLANDA",
+     "f": "is"
+    },
+    {
+     "r": "SCOZIA",
+     "f": "gb-sct"
+    },
+    {
+     "r": "GALLES",
+     "f": "gb-wls"
+    },
+    {
+     "r": "VIETNAM",
+     "f": "vn"
+    },
+    {
+     "r": "THAILANDIA",
+     "f": "th"
+    },
+    {
+     "r": "PERÙ",
+     "f": "pe"
+    },
+    {
+     "r": "URUGUAY",
+     "f": "uy"
+    },
+    {
+     "r": "SENEGAL",
+     "f": "sn"
+    },
+    {
+     "r": "GHANA",
+     "f": "gh"
+    }
+   ]
+  },
+  {
+   "id": "monumenti",
+   "nome": "Monumenti",
+   "emoji": "🏛️",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "COLOSSEO",
+     "w": "Colosseum"
+    },
+    {
+     "r": "TORRE EIFFEL",
+     "w": "Eiffel Tower"
+    },
+    {
+     "r": "STATUA DELLA LIBERTÀ",
+     "w": "Statue of Liberty"
+    },
+    {
+     "r": "BIG BEN",
+     "w": "Big Ben"
+    },
+    {
+     "r": "TORRE DI PISA",
+     "w": "Leaning Tower of Pisa",
+     "alt": [
+      "TORRE PENDENTE"
+     ]
+    },
+    {
+     "r": "TAJ MAHAL",
+     "w": "Taj Mahal"
+    },
+    {
+     "r": "GRANDE MURAGLIA",
+     "w": "Great Wall of China",
+     "alt": [
+      "MURAGLIA CINESE"
+     ]
+    },
+    {
+     "r": "PIRAMIDI DI GIZA",
+     "w": "Giza pyramid complex",
+     "alt": [
+      "PIRAMIDI"
+     ]
+    },
+    {
+     "r": "SFINGE",
+     "w": "Great Sphinx of Giza"
+    },
+    {
+     "r": "MACHU PICCHU",
+     "w": "Machu Picchu"
+    },
+    {
+     "r": "CRISTO REDENTORE",
+     "w": "Christ the Redeemer (statue)"
+    },
+    {
+     "r": "SAGRADA FAMÍLIA",
+     "w": "Sagrada Família"
+    },
+    {
+     "r": "OPERA DI SYDNEY",
+     "w": "Sydney Opera House"
+    },
+    {
+     "r": "GOLDEN GATE",
+     "w": "Golden Gate Bridge"
+    },
+    {
+     "r": "PARTENONE",
+     "w": "Parthenon"
+    },
+    {
+     "r": "STONEHENGE",
+     "w": "Stonehenge"
+    },
+    {
+     "r": "ARCO DI TRIONFO",
+     "w": "Arc de Triomphe"
+    },
+    {
+     "r": "BURJ KHALIFA",
+     "w": "Burj Khalifa"
+    },
+    {
+     "r": "EMPIRE STATE BUILDING",
+     "w": "Empire State Building"
+    },
+    {
+     "r": "PETRA",
+     "w": "Petra"
+    },
+    {
+     "r": "CHICHÉN ITZÁ",
+     "w": "Chichen Itza"
+    },
+    {
+     "r": "ANGKOR WAT",
+     "w": "Angkor Wat"
+    },
+    {
+     "r": "TOWER BRIDGE",
+     "w": "Tower Bridge"
+    },
+    {
+     "r": "DUOMO DI MILANO",
+     "w": "Milan Cathedral"
+    },
+    {
+     "r": "BASILICA DI SAN PIETRO",
+     "w": "St. Peter's Basilica",
+     "alt": [
+      "SAN PIETRO"
+     ]
+    },
+    {
+     "r": "FONTANA DI TREVI",
+     "w": "Trevi Fountain"
+    },
+    {
+     "r": "PONTE VECCHIO",
+     "w": "Ponte Vecchio"
+    },
+    {
+     "r": "NOTRE-DAME",
+     "w": "Notre-Dame de Paris"
+    },
+    {
+     "r": "CREMLINO",
+     "w": "Moscow Kremlin"
+    },
+    {
+     "r": "MOAI",
+     "w": "Moai",
+     "alt": [
+      "ISOLA DI PASQUA"
+     ]
+    },
+    {
+     "r": "PORTA DI BRANDEBURGO",
+     "w": "Brandenburg Gate"
+    },
+    {
+     "r": "ATOMIUM",
+     "w": "Atomium"
+    },
+    {
+     "r": "ALHAMBRA",
+     "w": "Alhambra"
+    },
+    {
+     "r": "MONT-SAINT-MICHEL",
+     "w": "Mont-Saint-Michel"
+    },
+    {
+     "r": "CASTELLO DI NEUSCHWANSTEIN",
+     "w": "Neuschwanstein Castle"
+    },
+    {
+     "r": "SPACE NEEDLE",
+     "w": "Space Needle"
+    },
+    {
+     "r": "CN TOWER",
+     "w": "CN Tower"
+    },
+    {
+     "r": "MOLE ANTONELLIANA",
+     "w": "Mole Antonelliana"
+    },
+    {
+     "r": "PANTHEON",
+     "w": "Pantheon, Rome"
+    },
+    {
+     "r": "ARENA DI VERONA",
+     "w": "Verona Arena"
+    }
+   ]
+  },
+  {
+   "id": "animali",
+   "nome": "Animali",
+   "emoji": "🦁",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "LEONE",
+     "w": "Lion"
+    },
+    {
+     "r": "TIGRE",
+     "w": "Tiger"
+    },
+    {
+     "r": "ELEFANTE",
+     "w": "Elephant"
+    },
+    {
+     "r": "GIRAFFA",
+     "w": "Giraffe"
+    },
+    {
+     "r": "ZEBRA",
+     "w": "Zebra"
+    },
+    {
+     "r": "IPPOPOTAMO",
+     "w": "Hippopotamus"
+    },
+    {
+     "r": "RINOCERONTE",
+     "w": "Rhinoceros"
+    },
+    {
+     "r": "GORILLA",
+     "w": "Gorilla"
+    },
+    {
+     "r": "CANGURO",
+     "w": "Kangaroo"
+    },
+    {
+     "r": "KOALA",
+     "w": "Koala"
+    },
+    {
+     "r": "PANDA",
+     "w": "Giant panda"
+    },
+    {
+     "r": "ORSO POLARE",
+     "w": "Polar bear"
+    },
+    {
+     "r": "PINGUINO",
+     "w": "Penguin"
+    },
+    {
+     "r": "DELFINO",
+     "w": "Dolphin"
+    },
+    {
+     "r": "SQUALO",
+     "w": "Shark"
+    },
+    {
+     "r": "POLPO",
+     "w": "Octopus"
+    },
+    {
+     "r": "TARTARUGA",
+     "w": "Turtle"
+    },
+    {
+     "r": "COCCODRILLO",
+     "w": "Crocodile"
+    },
+    {
+     "r": "CAMALEONTE",
+     "w": "Chameleon"
+    },
+    {
+     "r": "FENICOTTERO",
+     "w": "Flamingo"
+    },
+    {
+     "r": "GUFO",
+     "w": "Owl",
+     "alt": [
+      "CIVETTA"
+     ]
+    },
+    {
+     "r": "AQUILA",
+     "w": "Eagle"
+    },
+    {
+     "r": "PAVONE",
+     "w": "Peafowl"
+    },
+    {
+     "r": "PAPPAGALLO",
+     "w": "Parrot"
+    },
+    {
+     "r": "LUPO",
+     "w": "Wolf"
+    },
+    {
+     "r": "VOLPE",
+     "w": "Fox"
+    },
+    {
+     "r": "RICCIO",
+     "w": "Hedgehog"
+    },
+    {
+     "r": "SCOIATTOLO",
+     "w": "Squirrel"
+    },
+    {
+     "r": "CASTORO",
+     "w": "Beaver"
+    },
+    {
+     "r": "PROCIONE",
+     "w": "Raccoon"
+    },
+    {
+     "r": "LAMA",
+     "w": "Llama",
+     "alt": [
+      "ALPACA"
+     ]
+    },
+    {
+     "r": "CAMMELLO",
+     "w": "Camel",
+     "alt": [
+      "DROMEDARIO"
+     ]
+    },
+    {
+     "r": "GHEPARDO",
+     "w": "Cheetah"
+    },
+    {
+     "r": "BRADIPO",
+     "w": "Sloth"
+    },
+    {
+     "r": "LONTRA",
+     "w": "Otter"
+    },
+    {
+     "r": "MEDUSA",
+     "w": "Jellyfish"
+    },
+    {
+     "r": "CAVALLUCCIO MARINO",
+     "w": "Seahorse"
+    },
+    {
+     "r": "TUCANO",
+     "w": "Toucan"
+    },
+    {
+     "r": "SURICATO",
+     "w": "Meerkat"
+    }
+   ]
+  },
+  {
+   "id": "frutta",
+   "nome": "Frutta e verdura",
+   "emoji": "🍎",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "MELA",
+     "w": "Apple"
+    },
+    {
+     "r": "BANANA",
+     "w": "Banana"
+    },
+    {
+     "r": "ARANCIA",
+     "w": "Orange (fruit)"
+    },
+    {
+     "r": "LIMONE",
+     "w": "Lemon"
+    },
+    {
+     "r": "FRAGOLA",
+     "w": "Strawberry"
+    },
+    {
+     "r": "CILIEGIA",
+     "w": "Cherry"
+    },
+    {
+     "r": "ANGURIA",
+     "w": "Watermelon",
+     "alt": [
+      "COCOMERO"
+     ]
+    },
+    {
+     "r": "MELONE",
+     "w": "Melon"
+    },
+    {
+     "r": "ANANAS",
+     "w": "Pineapple"
+    },
+    {
+     "r": "KIWI",
+     "w": "Kiwifruit"
+    },
+    {
+     "r": "MANGO",
+     "w": "Mango"
+    },
+    {
+     "r": "UVA",
+     "w": "Grape"
+    },
+    {
+     "r": "PERA",
+     "w": "Pear"
+    },
+    {
+     "r": "PESCA",
+     "w": "Peach"
+    },
+    {
+     "r": "ALBICOCCA",
+     "w": "Apricot"
+    },
+    {
+     "r": "FICO",
+     "w": "Common fig"
+    },
+    {
+     "r": "MELOGRANO",
+     "w": "Pomegranate"
+    },
+    {
+     "r": "MIRTILLO",
+     "w": "Blueberry"
+    },
+    {
+     "r": "LAMPONE",
+     "w": "Raspberry"
+    },
+    {
+     "r": "COCCO",
+     "w": "Coconut",
+     "alt": [
+      "NOCE DI COCCO"
+     ]
+    },
+    {
+     "r": "AVOCADO",
+     "w": "Avocado"
+    },
+    {
+     "r": "POMODORO",
+     "w": "Tomato"
+    },
+    {
+     "r": "CAROTA",
+     "w": "Carrot"
+    },
+    {
+     "r": "PATATA",
+     "w": "Potato"
+    },
+    {
+     "r": "MELANZANA",
+     "w": "Eggplant"
+    },
+    {
+     "r": "ZUCCHINA",
+     "w": "Zucchini"
+    },
+    {
+     "r": "PEPERONE",
+     "w": "Bell pepper"
+    },
+    {
+     "r": "BROCCOLI",
+     "w": "Broccoli"
+    },
+    {
+     "r": "CAVOLFIORE",
+     "w": "Cauliflower"
+    },
+    {
+     "r": "CARCIOFO",
+     "w": "Artichoke"
+    },
+    {
+     "r": "ASPARAGO",
+     "w": "Asparagus"
+    },
+    {
+     "r": "CIPOLLA",
+     "w": "Onion"
+    },
+    {
+     "r": "AGLIO",
+     "w": "Garlic"
+    },
+    {
+     "r": "ZUCCA",
+     "w": "Pumpkin"
+    },
+    {
+     "r": "MAIS",
+     "w": "Maize",
+     "alt": [
+      "PANNOCCHIA"
+     ]
+    },
+    {
+     "r": "FUNGHI",
+     "w": "Edible mushroom",
+     "alt": [
+      "FUNGO"
+     ]
+    },
+    {
+     "r": "CETRIOLO",
+     "w": "Cucumber"
+    },
+    {
+     "r": "LATTUGA",
+     "w": "Lettuce",
+     "alt": [
+      "INSALATA"
+     ]
+    },
+    {
+     "r": "RAVANELLO",
+     "w": "Radish"
+    },
+    {
+     "r": "PAPAYA",
+     "w": "Papaya"
+    }
+   ]
+  },
+  {
+   "id": "piatti",
+   "nome": "Piatti italiani",
+   "emoji": "🍝",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "PIZZA",
+     "w": "Pizza"
+    },
+    {
+     "r": "LASAGNE",
+     "w": "Lasagna"
+    },
+    {
+     "r": "CARBONARA",
+     "w": "Carbonara"
+    },
+    {
+     "r": "TIRAMISÙ",
+     "w": "Tiramisu"
+    },
+    {
+     "r": "RISOTTO",
+     "w": "Risotto"
+    },
+    {
+     "r": "ARANCINI",
+     "w": "Arancini",
+     "alt": [
+      "ARANCINE"
+     ]
+    },
+    {
+     "r": "CANNOLI",
+     "w": "Cannoli",
+     "alt": [
+      "CANNOLO"
+     ]
+    },
+    {
+     "r": "GELATO",
+     "w": "Gelato"
+    },
+    {
+     "r": "PESTO",
+     "w": "Pesto"
+    },
+    {
+     "r": "BRUSCHETTA",
+     "w": "Bruschetta"
+    },
+    {
+     "r": "FOCACCIA",
+     "w": "Focaccia"
+    },
+    {
+     "r": "PANETTONE",
+     "w": "Panettone"
+    },
+    {
+     "r": "GNOCCHI",
+     "w": "Gnocchi"
+    },
+    {
+     "r": "OSSOBUCO",
+     "w": "Ossobuco"
+    },
+    {
+     "r": "PARMIGIANA",
+     "w": "Parmigiana"
+    },
+    {
+     "r": "POLENTA",
+     "w": "Polenta"
+    },
+    {
+     "r": "PIADINA",
+     "w": "Piadina"
+    },
+    {
+     "r": "SUPPLÌ",
+     "w": "Supplì"
+    },
+    {
+     "r": "CAPRESE",
+     "w": "Caprese salad"
+    },
+    {
+     "r": "RAVIOLI",
+     "w": "Ravioli"
+    },
+    {
+     "r": "TORTELLINI",
+     "w": "Tortellini"
+    },
+    {
+     "r": "PROSCIUTTO",
+     "w": "Prosciutto"
+    },
+    {
+     "r": "MOZZARELLA",
+     "w": "Mozzarella"
+    },
+    {
+     "r": "BURRATA",
+     "w": "Burrata"
+    },
+    {
+     "r": "PANNA COTTA",
+     "w": "Panna cotta"
+    },
+    {
+     "r": "MARITOZZO",
+     "w": "Maritozzo"
+    },
+    {
+     "r": "SFOGLIATELLA",
+     "w": "Sfogliatella"
+    },
+    {
+     "r": "BABÀ",
+     "w": "Rum baba"
+    },
+    {
+     "r": "CANTUCCI",
+     "w": "Biscotti",
+     "alt": [
+      "BISCOTTI DI PRATO"
+     ]
+    },
+    {
+     "r": "AMATRICIANA",
+     "w": "Amatriciana sauce"
+    },
+    {
+     "r": "CACIO E PEPE",
+     "w": "Cacio e pepe"
+    },
+    {
+     "r": "MINESTRONE",
+     "w": "Minestrone"
+    },
+    {
+     "r": "ESPRESSO",
+     "w": "Espresso",
+     "alt": [
+      "CAFFÈ"
+     ]
+    },
+    {
+     "r": "CAPPUCCINO",
+     "w": "Cappuccino"
+    },
+    {
+     "r": "PANDORO",
+     "w": "Pandoro"
+    },
+    {
+     "r": "CALZONE",
+     "w": "Calzone"
+    },
+    {
+     "r": "CASSATA",
+     "w": "Cassata"
+    },
+    {
+     "r": "ZABAIONE",
+     "w": "Zabaglione"
+    },
+    {
+     "r": "PARMIGIANO",
+     "w": "Parmigiano Reggiano"
+    },
+    {
+     "r": "SPAGHETTI",
+     "w": "Spaghetti"
+    }
+   ]
+  },
+  {
+   "id": "strumenti",
+   "nome": "Strumenti musicali",
+   "emoji": "🎸",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "CHITARRA",
+     "w": "Guitar"
+    },
+    {
+     "r": "CHITARRA ELETTRICA",
+     "w": "Electric guitar"
+    },
+    {
+     "r": "PIANOFORTE",
+     "w": "Piano"
+    },
+    {
+     "r": "VIOLINO",
+     "w": "Violin"
+    },
+    {
+     "r": "VIOLONCELLO",
+     "w": "Cello"
+    },
+    {
+     "r": "CONTRABBASSO",
+     "w": "Double bass"
+    },
+    {
+     "r": "ARPA",
+     "w": "Harp"
+    },
+    {
+     "r": "BATTERIA",
+     "w": "Drum kit"
+    },
+    {
+     "r": "TROMBA",
+     "w": "Trumpet"
+    },
+    {
+     "r": "TROMBONE",
+     "w": "Trombone"
+    },
+    {
+     "r": "SASSOFONO",
+     "w": "Saxophone",
+     "alt": [
+      "SAX"
+     ]
+    },
+    {
+     "r": "CLARINETTO",
+     "w": "Clarinet"
+    },
+    {
+     "r": "FLAUTO TRAVERSO",
+     "w": "Western concert flute",
+     "alt": [
+      "FLAUTO"
+     ]
+    },
+    {
+     "r": "OBOE",
+     "w": "Oboe"
+    },
+    {
+     "r": "FAGOTTO",
+     "w": "Bassoon"
+    },
+    {
+     "r": "FISARMONICA",
+     "w": "Accordion"
+    },
+    {
+     "r": "ARMONICA",
+     "w": "Harmonica",
+     "alt": [
+      "ARMONICA A BOCCA"
+     ]
+    },
+    {
+     "r": "UKULELE",
+     "w": "Ukulele"
+    },
+    {
+     "r": "BANJO",
+     "w": "Banjo"
+    },
+    {
+     "r": "MANDOLINO",
+     "w": "Mandolin"
+    },
+    {
+     "r": "ORGANO",
+     "w": "Pipe organ"
+    },
+    {
+     "r": "XILOFONO",
+     "w": "Xylophone"
+    },
+    {
+     "r": "TAMBURELLO",
+     "w": "Tambourine"
+    },
+    {
+     "r": "MARACAS",
+     "w": "Maracas"
+    },
+    {
+     "r": "TRIANGOLO",
+     "w": "Triangle (musical instrument)"
+    },
+    {
+     "r": "CORNAMUSA",
+     "w": "Bagpipes"
+    },
+    {
+     "r": "TUBA",
+     "w": "Tuba"
+    },
+    {
+     "r": "CORNO",
+     "w": "French horn"
+    },
+    {
+     "r": "SITAR",
+     "w": "Sitar"
+    },
+    {
+     "r": "DIDGERIDOO",
+     "w": "Didgeridoo"
+    },
+    {
+     "r": "BONGO",
+     "w": "Bongo drum",
+     "alt": [
+      "BONGHI"
+     ]
+    },
+    {
+     "r": "TIMPANO",
+     "w": "Timpani",
+     "alt": [
+      "TIMPANI"
+     ]
+    },
+    {
+     "r": "CAMPANE TUBOLARI",
+     "w": "Tubular bells"
+    },
+    {
+     "r": "THEREMIN",
+     "w": "Theremin"
+    },
+    {
+     "r": "SINTETIZZATORE",
+     "w": "Synthesizer"
+    },
+    {
+     "r": "NACCHERE",
+     "w": "Castanets"
+    }
+   ]
+  },
+  {
+   "id": "trasporti",
+   "nome": "Mezzi di trasporto",
+   "emoji": "🚂",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "BICICLETTA",
+     "w": "Bicycle",
+     "alt": [
+      "BICI"
+     ]
+    },
+    {
+     "r": "MONOPATTINO",
+     "w": "Kick scooter"
+    },
+    {
+     "r": "MOTOCICLETTA",
+     "w": "Motorcycle",
+     "alt": [
+      "MOTO"
+     ]
+    },
+    {
+     "r": "SCOOTER",
+     "w": "Scooter (motorcycle)",
+     "alt": [
+      "VESPA"
+     ]
+    },
+    {
+     "r": "AUTOBUS",
+     "w": "Bus",
+     "alt": [
+      "PULLMAN"
+     ]
+    },
+    {
+     "r": "TRAM",
+     "w": "Tram"
+    },
+    {
+     "r": "TRENO",
+     "w": "Train"
+    },
+    {
+     "r": "METROPOLITANA",
+     "w": "Rapid transit",
+     "alt": [
+      "METRO"
+     ]
+    },
+    {
+     "r": "AEREO",
+     "w": "Airplane"
+    },
+    {
+     "r": "ELICOTTERO",
+     "w": "Helicopter"
+    },
+    {
+     "r": "MONGOLFIERA",
+     "w": "Hot air balloon"
+    },
+    {
+     "r": "DIRIGIBILE",
+     "w": "Airship",
+     "alt": [
+      "ZEPPELIN"
+     ]
+    },
+    {
+     "r": "NAVE DA CROCIERA",
+     "w": "Cruise ship",
+     "alt": [
+      "NAVE"
+     ]
+    },
+    {
+     "r": "BARCA A VELA",
+     "w": "Sailboat",
+     "alt": [
+      "VELIERO"
+     ]
+    },
+    {
+     "r": "GONDOLA",
+     "w": "Gondola"
+    },
+    {
+     "r": "SOTTOMARINO",
+     "w": "Submarine"
+    },
+    {
+     "r": "CANOA",
+     "w": "Canoe",
+     "alt": [
+      "KAYAK"
+     ]
+    },
+    {
+     "r": "TRATTORE",
+     "w": "Tractor"
+    },
+    {
+     "r": "RUSPA",
+     "w": "Excavator",
+     "alt": [
+      "ESCAVATORE"
+     ]
+    },
+    {
+     "r": "CAMION",
+     "w": "Truck"
+    },
+    {
+     "r": "AMBULANZA",
+     "w": "Ambulance"
+    },
+    {
+     "r": "CAMPER",
+     "w": "Recreational vehicle"
+    },
+    {
+     "r": "FUNIVIA",
+     "w": "Aerial lift",
+     "alt": [
+      "CABINOVIA"
+     ]
+    },
+    {
+     "r": "RISCIÒ",
+     "w": "Rickshaw"
+    },
+    {
+     "r": "SEGWAY",
+     "w": "Segway"
+    },
+    {
+     "r": "HOVERCRAFT",
+     "w": "Hovercraft"
+    },
+    {
+     "r": "RAZZO",
+     "w": "Rocket"
+    },
+    {
+     "r": "SPACE SHUTTLE",
+     "w": "Space Shuttle",
+     "alt": [
+      "NAVETTA SPAZIALE"
+     ]
+    },
+    {
+     "r": "TAXI",
+     "w": "Taxicab"
+    },
+    {
+     "r": "LIMOUSINE",
+     "w": "Limousine"
+    },
+    {
+     "r": "GO-KART",
+     "w": "Kart racing",
+     "alt": [
+      "KART"
+     ]
+    },
+    {
+     "r": "SLITTA",
+     "w": "Sled"
+    },
+    {
+     "r": "SKATEBOARD",
+     "w": "Skateboard"
+    },
+    {
+     "r": "PATTINI A ROTELLE",
+     "w": "Roller skates"
+    },
+    {
+     "r": "CARROZZA",
+     "w": "Carriage"
+    },
+    {
+     "r": "JET SKI",
+     "w": "Personal water craft",
+     "alt": [
+      "MOTO D'ACQUA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spazio",
+   "nome": "Spazio",
+   "emoji": "🪐",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "LUNA",
+     "w": "Moon"
+    },
+    {
+     "r": "SOLE",
+     "w": "Sun"
+    },
+    {
+     "r": "MERCURIO",
+     "w": "Mercury (planet)"
+    },
+    {
+     "r": "VENERE",
+     "w": "Venus"
+    },
+    {
+     "r": "TERRA",
+     "w": "Earth"
+    },
+    {
+     "r": "MARTE",
+     "w": "Mars"
+    },
+    {
+     "r": "GIOVE",
+     "w": "Jupiter"
+    },
+    {
+     "r": "SATURNO",
+     "w": "Saturn"
+    },
+    {
+     "r": "URANO",
+     "w": "Uranus"
+    },
+    {
+     "r": "NETTUNO",
+     "w": "Neptune"
+    },
+    {
+     "r": "PLUTONE",
+     "w": "Pluto"
+    },
+    {
+     "r": "COMETA",
+     "w": "Comet"
+    },
+    {
+     "r": "ASTEROIDE",
+     "w": "Asteroid"
+    },
+    {
+     "r": "GALASSIA",
+     "w": "Galaxy"
+    },
+    {
+     "r": "VIA LATTEA",
+     "w": "Milky Way"
+    },
+    {
+     "r": "NEBULOSA",
+     "w": "Nebula"
+    },
+    {
+     "r": "BUCO NERO",
+     "w": "Black hole"
+    },
+    {
+     "r": "STAZIONE SPAZIALE",
+     "w": "International Space Station",
+     "alt": [
+      "ISS"
+     ]
+    },
+    {
+     "r": "TELESCOPIO HUBBLE",
+     "w": "Hubble Space Telescope",
+     "alt": [
+      "HUBBLE"
+     ]
+    },
+    {
+     "r": "AURORA BOREALE",
+     "w": "Aurora",
+     "alt": [
+      "AURORA"
+     ]
+    },
+    {
+     "r": "ECLISSI SOLARE",
+     "w": "Solar eclipse",
+     "alt": [
+      "ECLISSI"
+     ]
+    },
+    {
+     "r": "METEORITE",
+     "w": "Meteorite"
+    },
+    {
+     "r": "ASTRONAUTA",
+     "w": "Astronaut"
+    },
+    {
+     "r": "RAZZO SATURN V",
+     "w": "Saturn V",
+     "alt": [
+      "SATURN V"
+     ]
+    },
+    {
+     "r": "ROVER SU MARTE",
+     "w": "Curiosity (rover)",
+     "alt": [
+      "CURIOSITY"
+     ]
+    },
+    {
+     "r": "SATELLITE",
+     "w": "Satellite"
+    },
+    {
+     "r": "COSTELLAZIONE DI ORIONE",
+     "w": "Orion (constellation)",
+     "alt": [
+      "ORIONE"
+     ]
+    },
+    {
+     "r": "STELLA CADENTE",
+     "w": "Meteoroid",
+     "alt": [
+      "METEORA"
+     ]
+    },
+    {
+     "r": "CRATERE",
+     "w": "Impact crater"
+    },
+    {
+     "r": "ANELLI DI SATURNO",
+     "w": "Rings of Saturn"
+    }
+   ]
+  },
+  {
+   "id": "cani",
+   "nome": "Razze di cani",
+   "emoji": "🐕",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "LABRADOR",
+     "w": "Labrador Retriever"
+    },
+    {
+     "r": "GOLDEN RETRIEVER",
+     "w": "Golden Retriever"
+    },
+    {
+     "r": "PASTORE TEDESCO",
+     "w": "German Shepherd"
+    },
+    {
+     "r": "BULLDOG",
+     "w": "Bulldog",
+     "alt": [
+      "BULLDOG INGLESE"
+     ]
+    },
+    {
+     "r": "BULLDOG FRANCESE",
+     "w": "French Bulldog"
+    },
+    {
+     "r": "BARBONCINO",
+     "w": "Poodle"
+    },
+    {
+     "r": "BEAGLE",
+     "w": "Beagle"
+    },
+    {
+     "r": "CHIHUAHUA",
+     "w": "Chihuahua (dog)"
+    },
+    {
+     "r": "CARLINO",
+     "w": "Pug"
+    },
+    {
+     "r": "BASSOTTO",
+     "w": "Dachshund"
+    },
+    {
+     "r": "HUSKY",
+     "w": "Siberian Husky"
+    },
+    {
+     "r": "DALMATA",
+     "w": "Dalmatian dog"
+    },
+    {
+     "r": "BORDER COLLIE",
+     "w": "Border Collie"
+    },
+    {
+     "r": "BOXER",
+     "w": "Boxer (dog)"
+    },
+    {
+     "r": "DOBERMANN",
+     "w": "Dobermann"
+    },
+    {
+     "r": "ROTTWEILER",
+     "w": "Rottweiler"
+    },
+    {
+     "r": "ALANO",
+     "w": "Great Dane"
+    },
+    {
+     "r": "SAN BERNARDO",
+     "w": "St. Bernard (dog)"
+    },
+    {
+     "r": "CHOW CHOW",
+     "w": "Chow Chow"
+    },
+    {
+     "r": "SHIH TZU",
+     "w": "Shih Tzu"
+    },
+    {
+     "r": "YORKSHIRE",
+     "w": "Yorkshire Terrier"
+    },
+    {
+     "r": "JACK RUSSELL",
+     "w": "Jack Russell Terrier"
+    },
+    {
+     "r": "CORGI",
+     "w": "Pembroke Welsh Corgi"
+    },
+    {
+     "r": "LEVRIERO",
+     "w": "Greyhound"
+    },
+    {
+     "r": "SHIBA",
+     "w": "Shiba Inu"
+    },
+    {
+     "r": "AKITA",
+     "w": "Akita (dog)"
+    },
+    {
+     "r": "MALTESE",
+     "w": "Maltese dog"
+    },
+    {
+     "r": "COCKER",
+     "w": "English Cocker Spaniel"
+    },
+    {
+     "r": "BOVARO DEL BERNESE",
+     "w": "Bernese Mountain Dog"
+    },
+    {
+     "r": "PASTORE AUSTRALIANO",
+     "w": "Australian Shepherd"
+    },
+    {
+     "r": "SAMOIEDO",
+     "w": "Samoyed dog"
+    },
+    {
+     "r": "VOLPINO DI POMERANIA",
+     "w": "Pomeranian dog",
+     "alt": [
+      "POMERANIA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiori",
+   "nome": "Fiori e piante",
+   "emoji": "🌻",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "GIRASOLE",
+     "w": "Common sunflower"
+    },
+    {
+     "r": "ROSA",
+     "w": "Rose"
+    },
+    {
+     "r": "TULIPANO",
+     "w": "Tulip"
+    },
+    {
+     "r": "MARGHERITA",
+     "w": "Bellis perennis"
+    },
+    {
+     "r": "ORCHIDEA",
+     "w": "Orchid"
+    },
+    {
+     "r": "LAVANDA",
+     "w": "Lavandula"
+    },
+    {
+     "r": "PAPAVERO",
+     "w": "Papaver rhoeas"
+    },
+    {
+     "r": "GIGLIO",
+     "w": "Lilium"
+    },
+    {
+     "r": "ORTENSIA",
+     "w": "Hydrangea"
+    },
+    {
+     "r": "CACTUS",
+     "w": "Cactus"
+    },
+    {
+     "r": "CILIEGIO IN FIORE",
+     "w": "Cherry blossom",
+     "alt": [
+      "SAKURA"
+     ]
+    },
+    {
+     "r": "NINFEA",
+     "w": "Nymphaeaceae"
+    },
+    {
+     "r": "LOTO",
+     "w": "Nelumbo nucifera"
+    },
+    {
+     "r": "DENTE DI LEONE",
+     "w": "Taraxacum",
+     "alt": [
+      "TARASSACO",
+      "SOFFIONE"
+     ]
+    },
+    {
+     "r": "STELLA DI NATALE",
+     "w": "Poinsettia"
+    },
+    {
+     "r": "BONSAI",
+     "w": "Bonsai"
+    },
+    {
+     "r": "PALMA",
+     "w": "Arecaceae"
+    },
+    {
+     "r": "QUERCIA",
+     "w": "Oak"
+    },
+    {
+     "r": "ABETE",
+     "w": "Fir"
+    },
+    {
+     "r": "BAMBÙ",
+     "w": "Bamboo"
+    },
+    {
+     "r": "FELCE",
+     "w": "Fern"
+    },
+    {
+     "r": "EDERA",
+     "w": "Hedera"
+    },
+    {
+     "r": "ALOE",
+     "w": "Aloe vera"
+    },
+    {
+     "r": "VENERE ACCHIAPPAMOSCHE",
+     "w": "Venus flytrap",
+     "alt": [
+      "DIONEA"
+     ]
+    },
+    {
+     "r": "GLICINE",
+     "w": "Wisteria"
+    },
+    {
+     "r": "NARCISO",
+     "w": "Narcissus (plant)"
+    },
+    {
+     "r": "IRIS",
+     "w": "Iris (plant)"
+    },
+    {
+     "r": "PEONIA",
+     "w": "Peony"
+    },
+    {
+     "r": "CAMELIA",
+     "w": "Camellia"
+    },
+    {
+     "r": "BAOBAB",
+     "w": "Adansonia"
+    },
+    {
+     "r": "OLIVO",
+     "w": "Olive",
+     "alt": [
+      "ULIVO"
+     ]
+    },
+    {
+     "r": "MIMOSA",
+     "w": "Acacia dealbata"
+    }
+   ]
+  },
+  {
+   "id": "dinosauri",
+   "nome": "Dinosauri e preistoria",
+   "emoji": "🦖",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "TIRANNOSAURO",
+     "w": "Tyrannosaurus",
+     "alt": [
+      "T-REX"
+     ]
+    },
+    {
+     "r": "TRICERATOPO",
+     "w": "Triceratops"
+    },
+    {
+     "r": "STEGOSAURO",
+     "w": "Stegosaurus"
+    },
+    {
+     "r": "VELOCIRAPTOR",
+     "w": "Velociraptor"
+    },
+    {
+     "r": "BRACHIOSAURO",
+     "w": "Brachiosaurus"
+    },
+    {
+     "r": "DIPLODOCO",
+     "w": "Diplodocus"
+    },
+    {
+     "r": "PTERODATTILO",
+     "w": "Pterodactylus",
+     "alt": [
+      "PTERANODONTE"
+     ]
+    },
+    {
+     "r": "ANCHILOSAURO",
+     "w": "Ankylosaurus"
+    },
+    {
+     "r": "SPINOSAURO",
+     "w": "Spinosaurus"
+    },
+    {
+     "r": "PARASAUROLOFO",
+     "w": "Parasaurolophus"
+    },
+    {
+     "r": "MAMMUT",
+     "w": "Woolly mammoth"
+    },
+    {
+     "r": "TIGRE DAI DENTI A SCIABOLA",
+     "w": "Smilodon",
+     "alt": [
+      "SMILODONTE"
+     ]
+    },
+    {
+     "r": "AMMONITE",
+     "w": "Ammonoidea"
+    },
+    {
+     "r": "TRILOBITE",
+     "w": "Trilobite"
+    },
+    {
+     "r": "ARCHAEOPTERYX",
+     "w": "Archaeopteryx"
+    },
+    {
+     "r": "PLESIOSAURO",
+     "w": "Plesiosauria"
+    },
+    {
+     "r": "ALLOSAURO",
+     "w": "Allosaurus"
+    },
+    {
+     "r": "IGUANODONTE",
+     "w": "Iguanodon"
+    },
+    {
+     "r": "PACHICEFALOSAURO",
+     "w": "Pachycephalosaurus"
+    },
+    {
+     "r": "DIMETRODONTE",
+     "w": "Dimetrodon"
+    },
+    {
+     "r": "MEGALODONTE",
+     "w": "Megalodon"
+    },
+    {
+     "r": "ITTIOSAURO",
+     "w": "Ichthyosaurus"
+    },
+    {
+     "r": "MOSASAURO",
+     "w": "Mosasaurus"
+    },
+    {
+     "r": "CARNOTAURO",
+     "w": "Carnotaurus"
+    },
+    {
+     "r": "DODO",
+     "w": "Dodo"
+    }
+   ]
+  },
+  {
+   "id": "citta",
+   "nome": "Città italiane",
+   "emoji": "🇮🇹",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "ROMA",
+     "w": "Rome"
+    },
+    {
+     "r": "MILANO",
+     "w": "Milan"
+    },
+    {
+     "r": "NAPOLI",
+     "w": "Naples"
+    },
+    {
+     "r": "VENEZIA",
+     "w": "Venice"
+    },
+    {
+     "r": "FIRENZE",
+     "w": "Florence"
+    },
+    {
+     "r": "TORINO",
+     "w": "Turin"
+    },
+    {
+     "r": "BOLOGNA",
+     "w": "Bologna"
+    },
+    {
+     "r": "GENOVA",
+     "w": "Genoa"
+    },
+    {
+     "r": "PALERMO",
+     "w": "Palermo"
+    },
+    {
+     "r": "PISA",
+     "w": "Pisa"
+    },
+    {
+     "r": "VERONA",
+     "w": "Verona"
+    },
+    {
+     "r": "SIENA",
+     "w": "Siena"
+    },
+    {
+     "r": "BARI",
+     "w": "Bari"
+    },
+    {
+     "r": "MATERA",
+     "w": "Matera"
+    },
+    {
+     "r": "CATANIA",
+     "w": "Catania"
+    },
+    {
+     "r": "TRIESTE",
+     "w": "Trieste"
+    },
+    {
+     "r": "COMO",
+     "w": "Como"
+    },
+    {
+     "r": "BERGAMO",
+     "w": "Bergamo"
+    },
+    {
+     "r": "ASSISI",
+     "w": "Assisi"
+    },
+    {
+     "r": "CAGLIARI",
+     "w": "Cagliari"
+    },
+    {
+     "r": "LECCE",
+     "w": "Lecce"
+    },
+    {
+     "r": "PERUGIA",
+     "w": "Perugia"
+    },
+    {
+     "r": "POSITANO",
+     "w": "Positano"
+    },
+    {
+     "r": "PORTOFINO",
+     "w": "Portofino"
+    },
+    {
+     "r": "TAORMINA",
+     "w": "Taormina"
+    },
+    {
+     "r": "ALBEROBELLO",
+     "w": "Alberobello"
+    },
+    {
+     "r": "CINQUE TERRE",
+     "w": "Cinque Terre"
+    },
+    {
+     "r": "SAN GIMIGNANO",
+     "w": "San Gimignano"
+    },
+    {
+     "r": "AMALFI",
+     "w": "Amalfi"
+    },
+    {
+     "r": "CAPRI",
+     "w": "Capri"
+    },
+    {
+     "r": "POMPEI",
+     "w": "Pompeii"
+    },
+    {
+     "r": "PADOVA",
+     "w": "Padua"
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "nome": "Oggetti di casa",
+   "emoji": "🏠",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "FRIGORIFERO",
+     "w": "Refrigerator",
+     "alt": [
+      "FRIGO"
+     ]
+    },
+    {
+     "r": "LAVATRICE",
+     "w": "Washing machine"
+    },
+    {
+     "r": "TOSTAPANE",
+     "w": "Toaster"
+    },
+    {
+     "r": "FORNO A MICROONDE",
+     "w": "Microwave oven",
+     "alt": [
+      "MICROONDE"
+     ]
+    },
+    {
+     "r": "FRULLATORE",
+     "w": "Blender"
+    },
+    {
+     "r": "MOKA",
+     "w": "Moka pot",
+     "alt": [
+      "CAFFETTIERA"
+     ]
+    },
+    {
+     "r": "BOLLITORE",
+     "w": "Kettle"
+    },
+    {
+     "r": "FERRO DA STIRO",
+     "w": "Clothes iron"
+    },
+    {
+     "r": "ASPIRAPOLVERE",
+     "w": "Vacuum cleaner"
+    },
+    {
+     "r": "PHON",
+     "w": "Hair dryer",
+     "alt": [
+      "ASCIUGACAPELLI"
+     ]
+    },
+    {
+     "r": "LAVASTOVIGLIE",
+     "w": "Dishwasher"
+    },
+    {
+     "r": "DIVANO",
+     "w": "Couch"
+    },
+    {
+     "r": "SEDIA A DONDOLO",
+     "w": "Rocking chair"
+    },
+    {
+     "r": "LAMPADINA",
+     "w": "Incandescent light bulb"
+    },
+    {
+     "r": "OMBRELLO",
+     "w": "Umbrella"
+    },
+    {
+     "r": "FORBICI",
+     "w": "Scissors"
+    },
+    {
+     "r": "GRATTUGIA",
+     "w": "Grater"
+    },
+    {
+     "r": "MESTOLO",
+     "w": "Ladle (spoon)"
+    },
+    {
+     "r": "CAVATAPPI",
+     "w": "Corkscrew"
+    },
+    {
+     "r": "APRISCATOLE",
+     "w": "Can opener"
+    },
+    {
+     "r": "TAGLIERE",
+     "w": "Cutting board"
+    },
+    {
+     "r": "MATTARELLO",
+     "w": "Rolling pin"
+    },
+    {
+     "r": "SCOPA",
+     "w": "Broom"
+    },
+    {
+     "r": "SECCHIO",
+     "w": "Bucket"
+    },
+    {
+     "r": "APPENDIABITI",
+     "w": "Clothes hanger",
+     "alt": [
+      "GRUCCIA"
+     ]
+    },
+    {
+     "r": "SVEGLIA",
+     "w": "Alarm clock"
+    },
+    {
+     "r": "TERMOMETRO",
+     "w": "Thermometer"
+    },
+    {
+     "r": "CHIAVE INGLESE",
+     "w": "Wrench"
+    },
+    {
+     "r": "MARTELLO",
+     "w": "Hammer"
+    },
+    {
+     "r": "CACCIAVITE",
+     "w": "Screwdriver"
+    },
+    {
+     "r": "LUCCHETTO",
+     "w": "Padlock"
+    },
+    {
+     "r": "CANDELA",
+     "w": "Candle"
+    },
+    {
+     "r": "CLESSIDRA",
+     "w": "Hourglass"
+    },
+    {
+     "r": "SPECCHIO",
+     "w": "Mirror"
+    },
+    {
+     "r": "SPAZZOLINO",
+     "w": "Toothbrush"
+    },
+    {
+     "r": "VENTILATORE",
+     "w": "Mechanical fan"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "nome": "Attrezzi sportivi",
+   "emoji": "⚽",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "PALLONE DA CALCIO",
+     "w": "Ball (association football)"
+    },
+    {
+     "r": "PALLONE DA BASKET",
+     "w": "Basketball (ball)"
+    },
+    {
+     "r": "PALLINA DA TENNIS",
+     "w": "Tennis ball"
+    },
+    {
+     "r": "RACCHETTA DA TENNIS",
+     "w": "Racket (sports equipment)",
+     "alt": [
+      "RACCHETTA"
+     ]
+    },
+    {
+     "r": "MAZZA DA BASEBALL",
+     "w": "Baseball bat"
+    },
+    {
+     "r": "MAZZA DA GOLF",
+     "w": "Golf club"
+    },
+    {
+     "r": "PALLINA DA GOLF",
+     "w": "Golf ball"
+    },
+    {
+     "r": "VOLANO",
+     "w": "Shuttlecock"
+    },
+    {
+     "r": "BILANCIERE",
+     "w": "Barbell"
+    },
+    {
+     "r": "MANUBRIO",
+     "w": "Dumbbell",
+     "alt": [
+      "PESI"
+     ]
+    },
+    {
+     "r": "GUANTONI DA BOXE",
+     "w": "Boxing glove"
+    },
+    {
+     "r": "SCI",
+     "w": "Ski"
+    },
+    {
+     "r": "SNOWBOARD",
+     "w": "Snowboard"
+    },
+    {
+     "r": "TAVOLA DA SURF",
+     "w": "Surfboard"
+    },
+    {
+     "r": "PATTINI DA GHIACCIO",
+     "w": "Ice skate"
+    },
+    {
+     "r": "DISCO DA HOCKEY",
+     "w": "Hockey puck"
+    },
+    {
+     "r": "MAZZA DA HOCKEY",
+     "w": "Ice hockey stick"
+    },
+    {
+     "r": "FRECCETTE",
+     "w": "Darts"
+    },
+    {
+     "r": "ARCO",
+     "w": "Bow and arrow"
+    },
+    {
+     "r": "SCACCHIERA",
+     "w": "Chessboard",
+     "alt": [
+      "SCACCHI"
+     ]
+    },
+    {
+     "r": "BILIARDO",
+     "w": "Pool (cue sports)"
+    },
+    {
+     "r": "PING PONG",
+     "w": "Table tennis"
+    },
+    {
+     "r": "CANESTRO",
+     "w": "Backboard (basketball)"
+    },
+    {
+     "r": "PORTA DA CALCIO",
+     "w": "Goal (sport)"
+    },
+    {
+     "r": "KETTLEBELL",
+     "w": "Kettlebell"
+    },
+    {
+     "r": "FIORETTO",
+     "w": "Foil (fencing)",
+     "alt": [
+      "SCHERMA"
+     ]
+    },
+    {
+     "r": "PALLONE DA RUGBY",
+     "w": "Rugby ball"
+    },
+    {
+     "r": "BOCCE",
+     "w": "Bocce"
+    },
+    {
+     "r": "FRISBEE",
+     "w": "Frisbee"
+    },
+    {
+     "r": "TRAMPOLINO",
+     "w": "Trampoline"
+    }
+   ]
+  },
+  {
+   "id": "insetti",
+   "nome": "Insetti e animaletti",
+   "emoji": "🐞",
+   "tipo": "wiki",
+   "voci": [
+    {
+     "r": "COCCINELLA",
+     "w": "Coccinellidae"
+    },
+    {
+     "r": "APE",
+     "w": "Honey bee"
+    },
+    {
+     "r": "VESPA",
+     "w": "Wasp"
+    },
+    {
+     "r": "FARFALLA",
+     "w": "Butterfly"
+    },
+    {
+     "r": "FORMICA",
+     "w": "Ant"
+    },
+    {
+     "r": "LIBELLULA",
+     "w": "Dragonfly"
+    },
+    {
+     "r": "MANTIDE RELIGIOSA",
+     "w": "Mantis religiosa",
+     "alt": [
+      "MANTIDE"
+     ]
+    },
+    {
+     "r": "CAVALLETTA",
+     "w": "Grasshopper"
+    },
+    {
+     "r": "SCARABEO",
+     "w": "Beetle"
+    },
+    {
+     "r": "LUCCIOLA",
+     "w": "Firefly"
+    },
+    {
+     "r": "RAGNO",
+     "w": "Spider"
+    },
+    {
+     "r": "SCORPIONE",
+     "w": "Scorpion"
+    },
+    {
+     "r": "LUMACA",
+     "w": "Snail",
+     "alt": [
+      "CHIOCCIOLA"
+     ]
+    },
+    {
+     "r": "LOMBRICO",
+     "w": "Earthworm"
+    },
+    {
+     "r": "ZANZARA",
+     "w": "Mosquito"
+    },
+    {
+     "r": "MOSCA",
+     "w": "Housefly"
+    },
+    {
+     "r": "SCARAFAGGIO",
+     "w": "Cockroach"
+    },
+    {
+     "r": "BRUCO",
+     "w": "Caterpillar"
+    },
+    {
+     "r": "MILLEPIEDI",
+     "w": "Millipede"
+    },
+    {
+     "r": "CICALA",
+     "w": "Cicada"
+    },
+    {
+     "r": "GRANCHIO",
+     "w": "Crab"
+    },
+    {
+     "r": "STELLA MARINA",
+     "w": "Starfish"
+    },
+    {
+     "r": "RICCIO DI MARE",
+     "w": "Sea urchin"
+    },
+    {
+     "r": "RANA",
+     "w": "Frog"
+    },
+    {
+     "r": "GECO",
+     "w": "Gecko"
+    },
+    {
+     "r": "PIPISTRELLO",
+     "w": "Bat"
+    },
+    {
+     "r": "CRICETO",
+     "w": "Hamster"
+    },
+    {
+     "r": "TALPA",
+     "w": "Mole (animal)"
+    }
+   ]
+  }
+ ]
+}

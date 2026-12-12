@@ -1,0 +1,96 @@
+/* ============ IL PAVIMENTO — TV (.pv-) ============ */
+#stage > .pv { position: absolute; inset: 0; padding: 26px 44px 130px; display: flex; flex-direction: column; align-items: center; color: #fff; }
+.pv-setup { margin: auto; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.pv-big { font-size: 110px; line-height: 1.2; animation: pv-gira 3s ease-in-out infinite; }
+@keyframes pv-gira { 50% { transform: rotate(-6deg) scale(1.08); } }
+.pv-logo { font-family: var(--font-title); font-size: 80px; margin: 0; line-height: 1.1; color: #8FD1FF; text-shadow: 0 6px 0 #1F5FAF; }
+.pv-sub { font-size: 24px; margin: 0; opacity: .9; max-width: 1100px; }
+.pv-row { display: flex; gap: 16px; }
+.pv-box { background: rgba(255,255,255,.08); border-radius: 24px; padding: 14px 20px; }
+.pv-box h3 { margin: 0 0 10px; font-size: 22px; }
+.pv-n { margin: 0; font-family: var(--font-title); font-size: 34px; }
+.pv-seg { display: flex; gap: 8px; }
+.pv-seg button { border: 0; border-radius: 16px; padding: 12px 18px; font: 800 19px var(--font, Nunito); background: rgba(255,255,255,.12); color: #fff; cursor: pointer; }
+.pv-seg button.on { background: #4FA8FF; color: #fff; box-shadow: 0 4px 0 #1F5FAF; }
+.pv-cats { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 1250px; }
+.pv-cats span { font-size: 17px; font-weight: 800; padding: 6px 12px; border-radius: 99px; background: rgba(79,168,255,.18); }
+.pv-nota { font-size: 17px; opacity: .7; margin: 0; }
+
+/* mappa */
+.pv-titolo { font-family: var(--font-title); font-size: 40px; margin: 6px 0 18px; text-align: center; animation: pop-in .5s both; }
+.pv-titolo b { text-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.pv-mappa { display: grid; grid-template-columns: repeat(var(--cols), var(--lato)); grid-auto-rows: var(--lato); gap: var(--g); margin: auto 0; }
+.pv-cella { position: relative; border-radius: 22px; background: var(--col); box-shadow: inset 0 -8px 0 rgba(0,0,0,.2), 0 8px 20px rgba(0,0,0,.3); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center; padding: 8px; color: #fff; transition: background .6s, transform .4s, opacity .4s; animation: pop-in .5s both; overflow: hidden; }
+.pv-cella::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(255,255,255,.25), transparent 50%); pointer-events: none; }
+.pv-cella b { font-size: clamp(16px, calc(var(--lato) * .13), 30px); text-shadow: 0 2px 0 rgba(0,0,0,.35); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-cella span { font-size: clamp(13px, calc(var(--lato) * .09), 22px); font-weight: 800; background: rgba(0,0,0,.25); padding: 2px 10px; border-radius: 99px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-cb { line-height: 0; }
+.pv-cella.sfida { box-shadow: 0 0 0 8px #FFD23C, 0 0 40px rgba(255,210,60,.8); animation: pop-in .5s both, pv-pulsa 1.2s ease-in-out .5s infinite; z-index: 2; }
+.pv-cella.bersaglio { box-shadow: 0 0 0 5px #fff, 0 0 26px rgba(255,255,255,.6); }
+.pv-mappa:has(.sfida) .pv-cella:not(.sfida):not(.bersaglio) { opacity: .45; }
+.pv-cella.presa { box-shadow: 0 0 0 7px #fff, 0 0 40px var(--col); animation: pop-in .5s both, pv-pulsa 1s ease-in-out .5s 3; }
+@keyframes pv-pulsa { 50% { transform: scale(1.05); } }
+
+/* caricamento */
+.pv-carico { margin: auto; text-align: center; }
+.pv-vs { display: flex; align-items: center; justify-content: center; gap: 40px; }
+.pv-vs b { font-family: var(--font-title); font-size: 90px; color: #FFD23C; text-shadow: 0 6px 0 #A8740A; }
+.pv-carico h2 { font-family: var(--font-title); font-size: 52px; margin: 16px 0 6px; }
+.pv-carico p { font-size: 34px; margin: 0; }
+.pv-carico small { display: block; margin-top: 20px; font-size: 22px; opacity: .7; animation: pv-gira 1.4s ease-in-out infinite; }
+
+/* duello */
+#stage > .pv-duello { display: grid; grid-template-columns: 300px 1fr 300px; grid-template-rows: auto 1fr; gap: 14px 24px; align-items: center; }
+.pv-cat { grid-column: 1 / -1; justify-self: center; font-family: var(--font-title); font-size: 38px; padding: 6px 30px; border-radius: 99px; background: rgba(79,168,255,.25); box-shadow: inset 0 0 0 3px rgba(143,209,255,.6); }
+.pv-foto { position: relative; height: 100%; max-height: 640px; border-radius: 30px; background: #fff; box-shadow: 0 0 0 8px rgba(255,255,255,.15), 0 26px 50px rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.pv-foto img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.pv-foto img.entra { animation: pv-foto .35s cubic-bezier(.2,1.3,.4,1) both; }
+@keyframes pv-foto { from { transform: scale(.85); opacity: 0; } }
+.pv-risp { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 20px; font-family: var(--font-title); font-size: 46px; text-align: center; color: #fff; transform: translateY(100%); transition: transform .2s; }
+.pv-risp.giusta { background: #2FB36B; transform: none; }
+.pv-risp.passo { background: #E58A1F; transform: none; }
+.pv-risp.fine { background: #C9342F; transform: none; font-size: 50px; }
+.pv-lato { display: flex; flex-direction: column; align-items: center; gap: 8px; opacity: .55; transition: opacity .3s, transform .3s; }
+.pv-lato.attivo { opacity: 1; transform: scale(1.04); }
+.pv-nome { font-family: var(--font-title); font-size: 34px; color: var(--col); text-shadow: 0 3px 0 rgba(0,0,0,.35); max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pv-orologio { min-width: 200px; text-align: center; padding: 6px 24px; border-radius: 26px; background: rgba(0,0,0,.35); box-shadow: inset 0 0 0 4px var(--col); }
+.pv-orologio span { font-family: var(--font-title); font-size: 76px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.pv-lato.attivo .pv-orologio { background: var(--col); box-shadow: 0 0 30px var(--col); }
+.pv-lato.poco.attivo .pv-orologio { background: #C9342F; animation: pv-pulsa .5s ease-in-out infinite; }
+.pv-tocca { font-style: normal; font-weight: 900; font-size: 20px; padding: 4px 14px; border-radius: 99px; background: #FFD23C; color: #3A2A00; visibility: hidden; }
+.pv-lato.attivo .pv-tocca { visibility: visible; animation: pv-pulsa 1s ease-in-out infinite; }
+.pv-lato.perso { opacity: .35; filter: grayscale(1); transform: scale(.92); }
+.pv-lato.vinto { opacity: 1; transform: scale(1.1); }
+.pv-lato.vinto .pv-tocca { visibility: visible; background: #2FB36B; color: #fff; }
+.pv-lato.vinto .pv-tocca::before { content: '🏆 '; }
+
+/* ============ TELEFONO (.pvp-) ============ */
+.pvp { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; padding: 8px 4px 20px; }
+.pvp h2 { margin: 0; font-family: var(--font-title); font-size: 1.8em; }
+.pvp p { margin: 0; }
+.pvp-riv { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.pvp-riv button { border: 0; border-radius: 20px; padding: 14px; background: var(--col); color: #fff; font: 800 1.1em var(--font); box-shadow: 0 5px 0 rgba(0,0,0,.2); display: flex; flex-direction: column; gap: 4px; }
+.pvp-riv button b { font-family: var(--font-title); font-size: 1.4em; text-shadow: 0 2px 0 rgba(0,0,0,.25); }
+.pvp-riv button span { background: rgba(0,0,0,.2); border-radius: 99px; padding: 2px 10px; align-self: center; }
+.pvp-riv button:disabled, .pvp-caso:disabled { opacity: .5; }
+.pvp-cat { font-weight: 900; font-size: 1.1em; padding: 4px 14px; border-radius: 99px; background: #E3F0FF; color: #1F5FAF; }
+.pvp-tu { display: flex; flex-direction: column; align-items: center; font-size: 3.4em; line-height: 1.2; }
+.pvp-tu b { font-family: var(--font-title); font-size: .7em; color: #1F5FAF; }
+.pvp-tu small { font-size: .3em; font-weight: 800; opacity: .7; }
+.pvp-passo { width: 100%; border: 0; border-radius: 28px; padding: 26px 10px; background: #FFB347; color: #3A2200; font: 900 2em var(--font-title); box-shadow: 0 8px 0 #C77A1A; display: flex; flex-direction: column; align-items: center; }
+.pvp-passo small { font: 800 .45em var(--font); opacity: .75; }
+.pvp-passo:active { transform: translateY(4px); box-shadow: 0 4px 0 #C77A1A; }
+.pvp-passo:disabled, .pvp-giusto:disabled { opacity: .45; }
+.pvp-chi { font-size: 1.2em; }
+.pvp-risp { width: 100%; padding: 14px; border-radius: 22px; background: #fff; box-shadow: 0 4px 0 #EADBC6; display: flex; flex-direction: column; gap: 2px; }
+.pvp-risp small { font-weight: 800; opacity: .6; }
+.pvp-risp b { font-family: var(--font-title); font-size: 1.9em; line-height: 1.1; color: #1F5FAF; }
+.pvp-risp i { font-size: .85em; opacity: .7; }
+.pvp-giusto { width: 100%; border: 0; border-radius: 28px; padding: 28px 10px; background: #2FB36B; color: #fff; font: 900 2em var(--font-title); box-shadow: 0 8px 0 #1E7A48; }
+.pvp-giusto:active { transform: translateY(4px); box-shadow: 0 4px 0 #1E7A48; }
+.pvp-nota { font-size: .85em; opacity: .6; }
+.pvp-guarda { display: flex; flex-direction: column; font-size: 3em; line-height: 1.3; }
+.pvp-guarda b { font-size: .45em; }
+.pvp-or { display: flex; gap: 10px; width: 100%; }
+.pvp-or span { flex: 1; padding: 8px; border-radius: 16px; background: rgba(0,0,0,.05); font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pvp-or b { font-family: var(--font-title); font-size: 1.3em; }

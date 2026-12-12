@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080628192,
+ "aggiornato": 1797080729041,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -78,7 +78,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbemalle"
+    "skin": "bobbymalen"
    },
    "partite": 4,
    "vittorie": 0,
@@ -89,9 +89,13 @@
     "Orecchio bionico": 1,
     "Panico totale": 2
    },
-   "monete": 107,
-   "possiede": [],
-   "indossa": {},
+   "monete": 37,
+   "possiede": [
+    "f-pizza"
+   ],
+   "indossa": {
+    "cornice": "f-pizza"
+   },
    "serie": 0,
    "serieMax": 0,
    "telefoni": [

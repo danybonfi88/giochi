@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106233372,
+ "aggiornato": 1797106365945,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -88,7 +88,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 116,
+   "emoteTot": 140,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -133,7 +133,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 674,
+   "emoteTot": 678,
    "vintePer": {
     "party": 1
    }
@@ -176,7 +176,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 446,
+   "emoteTot": 449,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -229,7 +229,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 157
+   "emoteTot": 160
   },
   "chiara": {
    "nome": "chiara",
@@ -1187,7 +1187,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797106228371,
+   "ultima": 1797106360944,
    "partite": [
     {
      "id": "party",
@@ -1670,23 +1670,27 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 85,
-    "Pwzyuro3n": 405,
-    "P8w9njxts": 615,
-    "Pnhgtmkmu": 150,
+    "Pf3v4oed8": 109,
+    "Pwzyuro3n": 408,
+    "P8w9njxts": 619,
+    "Pnhgtmkmu": 153,
     "Pb78xx7n1": 26
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 30,
-     "scorreggia": 26,
-     "balla": 15,
-     "fuoco": 8,
-     "esulta": 5,
-     "triste": 1
+     "speciale": 33,
+     "scorreggia": 28,
+     "balla": 24,
+     "fuoco": 9,
+     "esulta": 8,
+     "triste": 2,
+     "ride": 2,
+     "sorpreso": 1,
+     "applausi": 1,
+     "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 34,
+     "speciale": 37,
      "esulta": 136,
      "applausi": 21,
      "ride": 11,
@@ -1698,7 +1702,7 @@
      "arrabbiato": 5
     },
     "P8w9njxts": {
-     "speciale": 429,
+     "speciale": 433,
      "triste": 12,
      "esulta": 29,
      "balla": 27,
@@ -1716,7 +1720,7 @@
      "ride": 2,
      "triste": 2,
      "arrabbiato": 2,
-     "speciale": 75,
+     "speciale": 78,
      "balla": 10,
      "sorpreso": 1
     },

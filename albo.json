@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105268144,
+ "aggiornato": 1797105302964,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -140,8 +140,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "fabio",
-    "skin": "banditomillanista"
+    "pg": "giulia",
+    "skin": "bobbemalle"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -175,7 +175,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 386,
+   "emoteTot": 388,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -229,7 +229,7 @@
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "base"
+    "skin": "piastrifan"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
@@ -249,7 +249,7 @@
    "serie": 0,
    "serieMax": 0,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 24
+   "emoteTot": 25
   }
  },
  "serate": [
@@ -1181,7 +1181,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105263306,
+   "ultima": 1797105305876,
    "partite": [
     {
      "id": "party",
@@ -1665,10 +1665,10 @@
    ],
    "emote": {
     "Pf3v4oed8": 45,
-    "Pwzyuro3n": 345,
+    "Pwzyuro3n": 347,
     "P8w9njxts": 321,
     "Pnhgtmkmu": 67,
-    "Pb78xx7n1": 24
+    "Pb78xx7n1": 25
    },
    "emotePreferite": {
     "Pf3v4oed8": {
@@ -1679,7 +1679,7 @@
      "esulta": 4
     },
     "Pwzyuro3n": {
-     "speciale": 7,
+     "speciale": 9,
      "esulta": 125,
      "applausi": 19,
      "ride": 7,
@@ -1713,7 +1713,7 @@
      "sorpreso": 1
     },
     "Pb78xx7n1": {
-     "speciale": 4,
+     "speciale": 5,
      "scorreggia": 16,
      "triste": 1,
      "esulta": 1,

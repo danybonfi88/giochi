@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797088693365,
+ "aggiornato": 1797089146559,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,9 +8,9 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 15,
+   "partite": 16,
    "vittorie": 7,
-   "podi": 15,
+   "podi": 16,
    "ultimi": 0,
    "punti": 151,
    "medaglie": {
@@ -23,7 +23,7 @@
     "Juke-box umano": 2,
     "Stonato": 2
    },
-   "monete": 272,
+   "monete": 297,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -99,9 +99,9 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 5,
+   "partite": 6,
    "vittorie": 1,
-   "podi": 5,
+   "podi": 6,
    "ultimi": 0,
    "punti": 94,
    "medaglie": {
@@ -110,7 +110,7 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 12,
+   "monete": 37,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -120,7 +120,7 @@
     "cornice": "f-pizza",
     "titolo": "t-cavaliere"
    },
-   "serie": 1,
+   "serie": 0,
    "serieMax": 1,
    "telefoni": [
     "P8w9njxts"
@@ -141,9 +141,9 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 10,
+   "partite": 11,
    "vittorie": 5,
-   "podi": 9,
+   "podi": 10,
    "ultimi": 1,
    "punti": 102,
    "medaglie": {
@@ -153,7 +153,7 @@
     "Orecchio bionico": 1,
     "Juke-box umano": 1
    },
-   "monete": 241,
+   "monete": 266,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -181,16 +181,16 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 10,
+   "partite": 11,
    "vittorie": 3,
-   "podi": 10,
+   "podi": 11,
    "ultimi": 5,
    "punti": 85,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 192,
+   "monete": 217,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -217,13 +217,13 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 1,
+   "partite": 2,
    "vittorie": 0,
-   "podi": 0,
+   "podi": 1,
    "ultimi": 0,
    "punti": 43,
    "medaglie": {},
-   "monete": 5,
+   "monete": 30,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1160,7 +1160,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797088688364,
+   "ultima": 1797089146557,
    "partite": [
     {
      "id": "party",
@@ -1242,6 +1242,77 @@
       "Pf3v4oed8": 13,
       "Pb78xx7n1": 5,
       "Pwzyuro3n": 5
+     }
+    },
+    {
+     "id": "passaparola",
+     "nome": "Passaparola",
+     "icona": "🎡",
+     "quando": 1797089146557,
+     "classifica": [
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "lemmeborrow20"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "gaia",
+        "skin": "sherlock"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "bucky"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 0,
+       "pos": 1,
+       "lab": false
+      }
+     ],
+     "medaglie": [],
+     "monete": {
+      "Pf3v4oed8": 25,
+      "Pwzyuro3n": 25,
+      "Pnhgtmkmu": 25,
+      "Pb78xx7n1": 25,
+      "P8w9njxts": 25
      }
     }
    ],

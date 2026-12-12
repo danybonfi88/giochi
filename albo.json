@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797110759743,
+ "aggiornato": 1797111036977,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 22,
-   "vittorie": 10,
-   "podi": 21,
+   "partite": 23,
+   "vittorie": 11,
+   "podi": 22,
    "ultimi": 2,
-   "punti": 222,
+   "punti": 230,
    "medaglie": {
     "Primo al traguardo": 3,
     "Re dei minigiochi": 3,
@@ -27,7 +27,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 441,
+   "monete": 466,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -86,7 +86,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 1,
+   "serie": 2,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -97,7 +97,7 @@
    "vintePer": {
     "party": 2,
     "bomba": 1,
-    "fuga": 2,
+    "fuga": 3,
     "sarabanda": 2,
     "pavimento": 1,
     "caso-chiuso": 1
@@ -109,10 +109,10 @@
     "pg": "marco",
     "skin": "peperoncino"
    },
-   "partite": 13,
+   "partite": 14,
    "vittorie": 2,
    "podi": 12,
-   "ultimi": 5,
+   "ultimi": 6,
    "punti": 232,
    "medaglie": {
     "Orecchio bionico": 1,
@@ -122,7 +122,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 40,
+   "monete": 45,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -136,7 +136,7 @@
     "titolo": "t-patatina",
     "nome": "n-oro"
    },
-   "serie": 1,
+   "serie": 0,
    "serieMax": 1,
    "telefoni": [
     "P8w9njxts"
@@ -158,11 +158,11 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 18,
-   "vittorie": 9,
-   "podi": 16,
+   "partite": 19,
+   "vittorie": 10,
+   "podi": 17,
    "ultimi": 3,
-   "punti": 278,
+   "punti": 286,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -175,23 +175,26 @@
     "Sangue freddo": 1,
     "Famiglia vincente": 1,
     "Sherlock": 1,
-    "Archivista": 1
+    "Archivista": 1,
+    "Capitano": 1
    },
-   "monete": 436,
+   "monete": 466,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
     "t-veterano",
     "m-chiacchierone",
-    "t-medagliere"
+    "t-medagliere",
+    "n-campione",
+    "t-capitano"
    ],
    "indossa": {},
-   "serie": 2,
+   "serie": 3,
    "serieMax": 4,
    "emoteTot": 665,
    "vintePer": {
     "bomba": 1,
-    "fuga": 2,
+    "fuga": 3,
     "montagna": 1,
     "sarabanda": 1,
     "passaparola": 1,
@@ -210,21 +213,21 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 18,
-   "vittorie": 6,
-   "podi": 18,
+   "partite": 19,
+   "vittorie": 7,
+   "podi": 19,
    "ultimi": 7,
-   "punti": 266,
+   "punti": 274,
    "medaglie": {
     "Mani d'acciaio": 1,
-    "Capitano": 1,
+    "Capitano": 2,
     "Enciclopedia": 1,
     "Famiglia vincente": 1,
     "Re dei minigiochi": 1,
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 57,
+   "monete": 87,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -240,12 +243,12 @@
     "mossa": "m-inarrestabile",
     "titolo": "t-scienziato"
    },
-   "serie": 1,
+   "serie": 2,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
     "bomba": 1,
-    "fuga": 2,
+    "fuga": 3,
     "passaparola": 1,
     "family-feud": 1,
     "caso-chiuso": 1
@@ -262,23 +265,24 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 9,
+   "partite": 10,
    "vittorie": 1,
    "podi": 7,
-   "ultimi": 4,
+   "ultimi": 5,
    "punti": 186,
    "medaglie": {
     "Spadaccino": 1,
     "Archivista": 1
    },
-   "monete": 61,
+   "monete": 66,
    "possiede": [
-    "n-astronauta"
+    "n-astronauta",
+    "t-veterano"
    ],
    "indossa": {
     "nome": "n-astronauta"
    },
-   "serie": 1,
+   "serie": 0,
    "serieMax": 1,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
    "emoteTot": 39,
@@ -1944,7 +1948,7 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797110754741,
+   "ultima": 1797111036976,
    "partite": [
     {
      "id": "caso-chiuso",
@@ -2062,6 +2066,88 @@
       "P8w9njxts": 35,
       "Pf3v4oed8": 35
      }
+    },
+    {
+     "id": "fuga",
+     "nome": "Fuga dal Pianeta",
+     "icona": "🚀",
+     "quando": 1797111036976,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 8,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "antoniomispiego",
+        "skin": "manduriacalcio"
+       },
+       "punti": 8,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 8,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "tennis"
+       },
+       "punti": 0,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "marco",
+        "skin": "peperoncino"
+       },
+       "punti": 0,
+       "pos": 4,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🧑‍🚀",
+       "nome": "Capitano"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🧑‍🚀",
+       "nome": "Capitano"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 30,
+      "Pnhgtmkmu": 30,
+      "Pf3v4oed8": 25,
+      "Pb78xx7n1": 5,
+      "P8w9njxts": 5
+     }
     }
    ],
    "emote": {
@@ -2157,16 +2243,16 @@
    "quando": 1797082547025
   },
   "punti:fuga": {
-   "valore": 2,
-   "pid": "Pf3v4oed8",
-   "nome": "bomber",
+   "valore": 8,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
    "avatar": {
     "pg": "giulia",
     "skin": "bobbymalen"
    },
    "gioco": "Fuga dal Pianeta",
    "icona": "🚀",
-   "quando": 1797082367694
+   "quando": 1797111036976
   },
   "punti:montagna": {
    "valore": 6,

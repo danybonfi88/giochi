@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080330304,
+ "aggiornato": 1797080358615,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -98,7 +98,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 33
+   "emoteTot": 46
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -473,10 +473,10 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080331983,
+   "ultima": 1797080353614,
    "partite": [],
    "emote": {
-    "P8w9njxts": 33,
+    "P8w9njxts": 46,
     "Pwzyuro3n": 13,
     "Pf3v4oed8": 11
    },
@@ -484,10 +484,10 @@
     "P8w9njxts": {
      "speciale": 9,
      "balla": 6,
-     "arrabbiato": 5,
-     "triste": 3,
-     "scorreggia": 1,
-     "sorpreso": 5,
+     "arrabbiato": 7,
+     "triste": 6,
+     "scorreggia": 7,
+     "sorpreso": 7,
      "esulta": 3,
      "applausi": 1
     },

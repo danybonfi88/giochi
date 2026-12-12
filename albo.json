@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080944783,
+ "aggiornato": 1797081043188,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -72,7 +72,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 27
+   "emoteTot": 28
   },
   "juj": {
    "nome": "juj",
@@ -500,12 +500,12 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080939782,
+   "ultima": 1797081038186,
    "partite": [],
    "emote": {
     "P8w9njxts": 59,
     "Pwzyuro3n": 40,
-    "Pf3v4oed8": 27
+    "Pf3v4oed8": 28
    },
    "emotePreferite": {
     "P8w9njxts": {
@@ -532,7 +532,7 @@
      "scorreggia": 1
     },
     "Pf3v4oed8": {
-     "speciale": 14,
+     "speciale": 15,
      "scorreggia": 4,
      "balla": 3,
      "ride": 2,

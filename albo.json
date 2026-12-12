@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797091224233,
+ "aggiornato": 1797091905689,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -99,18 +99,18 @@
     "pg": "giulia",
     "skin": "bobbemalle"
    },
-   "partite": 8,
+   "partite": 9,
    "vittorie": 1,
-   "podi": 8,
-   "ultimi": 2,
-   "punti": 94,
+   "podi": 9,
+   "ultimi": 3,
+   "punti": 184,
    "medaglie": {
     "Orecchio bionico": 1,
     "Panico totale": 2,
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 71,
+   "monete": 84,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -141,11 +141,11 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 13,
-   "vittorie": 6,
-   "podi": 12,
+   "partite": 14,
+   "vittorie": 7,
+   "podi": 13,
    "ultimi": 2,
-   "punti": 123,
+   "punti": 222,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -155,9 +155,10 @@
     "Ruota perfetta": 1,
     "Enciclopedia": 1,
     "Campione della sfida": 1,
-    "Sangue freddo": 1
+    "Sangue freddo": 1,
+    "Famiglia vincente": 1
    },
-   "monete": 328,
+   "monete": 358,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -166,7 +167,7 @@
     "t-medagliere"
    ],
    "indossa": {},
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "emoteTot": 269,
    "vintePer": {
@@ -174,7 +175,8 @@
     "fuga": 2,
     "montagna": 1,
     "sarabanda": 1,
-    "passaparola": 1
+    "passaparola": 1,
+    "family-feud": 1
    }
   },
   "luca": {
@@ -187,17 +189,18 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 13,
-   "vittorie": 4,
-   "podi": 13,
+   "partite": 14,
+   "vittorie": 5,
+   "podi": 14,
    "ultimi": 6,
-   "punti": 104,
+   "punti": 203,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1,
-    "Enciclopedia": 1
+    "Enciclopedia": 1,
+    "Famiglia vincente": 1
    },
-   "monete": 264,
+   "monete": 294,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -205,13 +208,14 @@
     "t-veterano"
    ],
    "indossa": {},
-   "serie": 1,
+   "serie": 2,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
-    "passaparola": 1
+    "passaparola": 1,
+    "family-feud": 1
    },
    "emoteTot": 59
   },
@@ -225,13 +229,13 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 4,
+   "partite": 5,
    "vittorie": 0,
-   "podi": 3,
-   "ultimi": 2,
-   "punti": 43,
+   "podi": 4,
+   "ultimi": 3,
+   "punti": 133,
    "medaglie": {},
-   "monete": 64,
+   "monete": 77,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1169,7 +1173,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797091219231,
+   "ultima": 1797091905688,
    "partite": [
     {
      "id": "party",
@@ -1492,6 +1496,76 @@
       "Pb78xx7n1": 17,
       "P8w9njxts": 17
      }
+    },
+    {
+     "id": "family-feud",
+     "nome": "Family Feud",
+     "icona": "👨‍👩‍👧‍👦",
+     "quando": 1797091905688,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "lemmeborrow20"
+       },
+       "punti": 99,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "gaia",
+        "skin": "sherlock"
+       },
+       "punti": 99,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "demoni"
+       },
+       "punti": 90,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbemalle"
+       },
+       "punti": 90,
+       "pos": 3,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🔵",
+       "nome": "Famiglia vincente"
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🔵",
+       "nome": "Famiglia vincente"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 30,
+      "Pnhgtmkmu": 30,
+      "Pb78xx7n1": 13,
+      "P8w9njxts": 13
+     }
     }
    ],
    "emote": {
@@ -1650,6 +1724,18 @@
    "gioco": "Passaparola",
    "icona": "🎡",
    "quando": 1797089285747
+  },
+  "punti:family-feud": {
+   "valore": 99,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "fabio",
+    "skin": "lemmeborrow20"
+   },
+   "gioco": "Family Feud",
+   "icona": "👨‍👩‍👧‍👦",
+   "quando": 1797091905688
   }
  }
 }

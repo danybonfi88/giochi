@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797108911883,
+ "aggiornato": 1797109616943,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "marco",
-    "skin": "pilota"
+    "skin": "maranza"
    },
    "partite": 21,
    "vittorie": 9,
@@ -89,7 +89,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 154,
+   "emoteTot": 157,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -143,8 +143,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "ottini",
-    "skin": "marioroggiero"
+    "pg": "giulia",
+    "skin": "bobbemalle"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -178,7 +178,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 459,
+   "emoteTot": 461,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -192,8 +192,8 @@
   "luca": {
    "nome": "Luca",
    "avatar": {
-    "pg": "ottini",
-    "skin": "vannacci"
+    "pg": "anna",
+    "skin": "base"
    },
    "pid": "Pnhgtmkmu",
    "telefoni": [
@@ -236,7 +236,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 165
+   "emoteTot": 167
   },
   "chiara": {
    "nome": "chiara",
@@ -1926,20 +1926,21 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797108906881,
+   "ultima": 1797109620167,
    "partite": [],
    "emote": {
-    "Pf3v4oed8": 1,
-    "Pwzyuro3n": 2,
+    "Pf3v4oed8": 4,
+    "Pwzyuro3n": 4,
     "P8w9njxts": 4,
-    "Pnhgtmkmu": 3
+    "Pnhgtmkmu": 5
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 1
+     "speciale": 3,
+     "esulta": 1
     },
     "Pwzyuro3n": {
-     "speciale": 2
+     "speciale": 4
     },
     "P8w9njxts": {
      "speciale": 2,
@@ -1947,7 +1948,8 @@
      "sorpreso": 1
     },
     "Pnhgtmkmu": {
-     "speciale": 3
+     "speciale": 4,
+     "esulta": 1
     }
    },
    "fusioni": []

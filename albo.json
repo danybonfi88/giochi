@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797104594726,
+ "aggiornato": 1797104607953,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -97,7 +97,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbemalle"
+    "skin": "bigbabol"
    },
    "partite": 9,
    "vittorie": 1,
@@ -126,7 +126,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 139,
+   "emoteTot": 140,
    "vintePer": {
     "party": 1
    }
@@ -1173,7 +1173,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797104589725,
+   "ultima": 1797104602951,
    "partite": [
     {
      "id": "party",
@@ -1571,7 +1571,7 @@
    "emote": {
     "Pf3v4oed8": 18,
     "Pwzyuro3n": 240,
-    "P8w9njxts": 80,
+    "P8w9njxts": 81,
     "Pnhgtmkmu": 52,
     "Pb78xx7n1": 12
    },
@@ -1595,7 +1595,7 @@
      "arrabbiato": 3
     },
     "P8w9njxts": {
-     "speciale": 22,
+     "speciale": 23,
      "triste": 3,
      "esulta": 7,
      "balla": 1,

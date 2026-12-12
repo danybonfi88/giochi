@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797083216910,
+ "aggiornato": 1797083257997,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -180,7 +180,8 @@
    "vintePer": {
     "bomba": 1,
     "fuga": 2
-   }
+   },
+   "emoteTot": 2
   }
  },
  "serate": [
@@ -532,7 +533,7 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797083211909,
+   "ultima": 1797083258865,
    "partite": [
     {
      "id": "party",
@@ -818,7 +819,8 @@
    "emote": {
     "P8w9njxts": 59,
     "Pwzyuro3n": 41,
-    "Pf3v4oed8": 29
+    "Pf3v4oed8": 29,
+    "Pnhgtmkmu": 2
    },
    "emotePreferite": {
     "P8w9njxts": {
@@ -853,6 +855,10 @@
      "applausi": 1,
      "triste": 1,
      "fuoco": 1
+    },
+    "Pnhgtmkmu": {
+     "ride": 1,
+     "scorreggia": 1
     }
    },
    "fusioni": []

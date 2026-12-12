@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797109627582,
+ "aggiornato": 1797109650032,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -89,7 +89,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 157,
+   "emoteTot": 161,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -135,7 +135,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 683,
+   "emoteTot": 725,
    "vintePer": {
     "party": 1
    }
@@ -192,8 +192,8 @@
   "luca": {
    "nome": "Luca",
    "avatar": {
-    "pg": "anna",
-    "skin": "base"
+    "pg": "antoniomispiego",
+    "skin": "manduriacalcio"
    },
    "pid": "Pnhgtmkmu",
    "telefoni": [
@@ -236,7 +236,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 167
+   "emoteTot": 169
   },
   "chiara": {
    "nome": "chiara",
@@ -1926,30 +1926,31 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797109630940,
+   "ultima": 1797109654008,
    "partite": [],
    "emote": {
-    "Pf3v4oed8": 4,
+    "Pf3v4oed8": 8,
     "Pwzyuro3n": 6,
-    "P8w9njxts": 5,
-    "Pnhgtmkmu": 5
+    "P8w9njxts": 47,
+    "Pnhgtmkmu": 7
    },
    "emotePreferite": {
     "Pf3v4oed8": {
      "speciale": 3,
-     "esulta": 1
+     "esulta": 1,
+     "balla": 4
     },
     "Pwzyuro3n": {
      "speciale": 6
     },
     "P8w9njxts": {
-     "speciale": 3,
+     "speciale": 44,
      "esulta": 1,
-     "sorpreso": 1
+     "sorpreso": 2
     },
     "Pnhgtmkmu": {
-     "speciale": 4,
-     "esulta": 1
+     "speciale": 5,
+     "esulta": 2
     }
    },
    "fusioni": []

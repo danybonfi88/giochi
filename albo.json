@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797082128561,
+ "aggiornato": 1797082367694,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,17 +8,17 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 7,
-   "vittorie": 3,
-   "podi": 7,
+   "partite": 8,
+   "vittorie": 4,
+   "podi": 8,
    "ultimi": 0,
-   "punti": 86,
+   "punti": 88,
    "medaglie": {
     "Primo al traguardo": 2,
     "Re dei minigiochi": 2,
     "Panico totale": 1
    },
-   "monete": 60,
+   "monete": 85,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -55,7 +55,8 @@
     "n-cosmo",
     "m-carica",
     "m-meteora",
-    "m-ologramma"
+    "m-ologramma",
+    "m-inarrestabile"
    ],
    "indossa": {
     "cornice": "f-olimpo",
@@ -65,8 +66,8 @@
     "tema": "h-reale",
     "titolo": "t-goat"
    },
-   "serie": 2,
-   "serieMax": 2,
+   "serie": 3,
+   "serieMax": 3,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
     "Pf3v4oed8"
@@ -75,7 +76,8 @@
    "emoteTot": 29,
    "vintePer": {
     "party": 1,
-    "bomba": 1
+    "bomba": 1,
+    "fuga": 1
    }
   },
   "juj": {
@@ -118,24 +120,25 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 2,
-   "vittorie": 1,
-   "podi": 2,
+   "partite": 3,
+   "vittorie": 2,
+   "podi": 3,
    "ultimi": 0,
-   "punti": 44,
+   "punti": 46,
    "medaglie": {
     "Mani d'acciaio": 1
    },
-   "monete": 47,
+   "monete": 72,
    "possiede": [
     "f-acciaio"
    ],
    "indossa": {},
-   "serie": 1,
-   "serieMax": 1,
+   "serie": 2,
+   "serieMax": 2,
    "emoteTot": 40,
    "vintePer": {
-    "bomba": 1
+    "bomba": 1,
+    "fuga": 1
    }
   },
   "luca": {
@@ -148,24 +151,27 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 2,
-   "vittorie": 1,
-   "podi": 2,
+   "partite": 3,
+   "vittorie": 2,
+   "podi": 3,
    "ultimi": 1,
-   "punti": 29,
+   "punti": 31,
    "medaglie": {
-    "Mani d'acciaio": 1
+    "Mani d'acciaio": 1,
+    "Capitano": 1
    },
-   "monete": 43,
+   "monete": 73,
    "possiede": [
-    "f-acciaio"
+    "f-acciaio",
+    "t-capitano"
    ],
    "indossa": {},
-   "serie": 1,
-   "serieMax": 1,
+   "serie": 2,
+   "serieMax": 2,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
-    "bomba": 1
+    "bomba": 1,
+    "fuga": 1
    }
   }
  },
@@ -518,7 +524,7 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797082128559,
+   "ultima": 1797082367694,
    "partite": [
     {
      "id": "party",
@@ -635,6 +641,59 @@
       "Pwzyuro3n": 30,
       "Pnhgtmkmu": 30
      }
+    },
+    {
+     "id": "fuga",
+     "nome": "Fuga dal Pianeta",
+     "icona": "🚀",
+     "quando": 1797082367694,
+     "classifica": [
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 2,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "base"
+       },
+       "punti": 2,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "performativo"
+       },
+       "punti": 2,
+       "pos": 1,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🧑‍🚀",
+       "nome": "Capitano"
+      }
+     ],
+     "monete": {
+      "Pf3v4oed8": 25,
+      "Pwzyuro3n": 25,
+      "Pnhgtmkmu": 30
+     }
     }
    ],
    "emote": {
@@ -706,6 +765,16 @@
    "quando": 1797082128560
   },
   "serie": {
+   "valore": 3,
+   "pid": "Pf3v4oed8",
+   "nome": "bomber",
+   "avatar": {
+    "pg": "giulia",
+    "skin": "bobbymalen"
+   },
+   "quando": 1797082367694
+  },
+  "punti:fuga": {
    "valore": 2,
    "pid": "Pf3v4oed8",
    "nome": "bomber",
@@ -713,7 +782,9 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "quando": 1797082128561
+   "gioco": "Fuga dal Pianeta",
+   "icona": "🚀",
+   "quando": 1797082367694
   }
  }
 }

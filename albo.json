@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797104607953,
+ "aggiornato": 1797104639343,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -85,7 +85,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 49,
+   "emoteTot": 50,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -97,7 +97,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "bigbabol"
+    "skin": "2468"
    },
    "partite": 9,
    "vittorie": 1,
@@ -126,7 +126,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 140,
+   "emoteTot": 142,
    "vintePer": {
     "party": 1
    }
@@ -134,8 +134,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "fabio",
-    "skin": "comodo"
+    "pg": "antoniomispiego",
+    "skin": "villaecartone"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -169,7 +169,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 281,
+   "emoteTot": 283,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -223,7 +223,7 @@
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "bucky"
+    "skin": "demoni"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
@@ -1173,7 +1173,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797104602951,
+   "ultima": 1797104642844,
    "partite": [
     {
      "id": "party",
@@ -1569,33 +1569,33 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 18,
-    "Pwzyuro3n": 240,
-    "P8w9njxts": 81,
+    "Pf3v4oed8": 19,
+    "Pwzyuro3n": 242,
+    "P8w9njxts": 83,
     "Pnhgtmkmu": 52,
     "Pb78xx7n1": 12
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 10,
+     "speciale": 11,
      "scorreggia": 3,
      "balla": 4,
      "fuoco": 1
     },
     "Pwzyuro3n": {
-     "speciale": 5,
+     "speciale": 6,
      "esulta": 114,
      "applausi": 18,
      "ride": 7,
      "sorpreso": 22,
-     "balla": 64,
+     "balla": 65,
      "triste": 2,
      "scorreggia": 3,
      "fuoco": 2,
      "arrabbiato": 3
     },
     "P8w9njxts": {
-     "speciale": 23,
+     "speciale": 25,
      "triste": 3,
      "esulta": 7,
      "balla": 1,

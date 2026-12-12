@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105202414,
+ "aggiornato": 1797105207882,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -219,7 +219,7 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 71
+   "emoteTot": 72
   },
   "chiara": {
    "nome": "chiara",
@@ -1175,7 +1175,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105202880,
+   "ultima": 1797105211070,
    "partite": [
     {
      "id": "party",
@@ -1574,7 +1574,7 @@
     "Pf3v4oed8": 45,
     "Pwzyuro3n": 345,
     "P8w9njxts": 304,
-    "Pnhgtmkmu": 64,
+    "Pnhgtmkmu": 65,
     "Pb78xx7n1": 24
    },
    "emotePreferite": {
@@ -1616,7 +1616,7 @@
      "triste": 2,
      "arrabbiato": 2,
      "speciale": 9,
-     "balla": 5,
+     "balla": 6,
      "sorpreso": 1
     },
     "Pb78xx7n1": {

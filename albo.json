@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105705800,
+ "aggiornato": 1797105746233,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -132,7 +132,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 408,
+   "emoteTot": 542,
    "vintePer": {
     "party": 1
    }
@@ -175,7 +175,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 393,
+   "emoteTot": 423,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -1181,7 +1181,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105700798,
+   "ultima": 1797105741232,
    "partite": [
     {
      "id": "party",
@@ -1665,8 +1665,8 @@
    ],
    "emote": {
     "Pf3v4oed8": 53,
-    "Pwzyuro3n": 352,
-    "P8w9njxts": 349,
+    "Pwzyuro3n": 382,
+    "P8w9njxts": 483,
     "Pnhgtmkmu": 69,
     "Pb78xx7n1": 25
    },
@@ -1680,22 +1680,22 @@
      "triste": 1
     },
     "Pwzyuro3n": {
-     "speciale": 14,
-     "esulta": 125,
-     "applausi": 19,
-     "ride": 7,
-     "sorpreso": 35,
-     "balla": 96,
-     "triste": 2,
-     "scorreggia": 5,
-     "fuoco": 45,
-     "arrabbiato": 4
+     "speciale": 21,
+     "esulta": 131,
+     "applausi": 21,
+     "ride": 11,
+     "sorpreso": 37,
+     "balla": 101,
+     "triste": 3,
+     "scorreggia": 6,
+     "fuoco": 46,
+     "arrabbiato": 5
     },
     "P8w9njxts": {
-     "speciale": 219,
-     "triste": 10,
+     "speciale": 341,
+     "triste": 11,
      "esulta": 12,
-     "balla": 10,
+     "balla": 21,
      "arrabbiato": 3,
      "sorpreso": 38,
      "scorreggia": 52,

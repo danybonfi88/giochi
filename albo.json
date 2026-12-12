@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797080314576,
+ "aggiornato": 1797080330304,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "luca",
-    "skin": "bollito"
+    "skin": "vampirobollito"
    },
    "partite": 5,
    "vittorie": 1,
@@ -72,7 +72,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 9
+   "emoteTot": 11
   },
   "juj": {
    "nome": "juj",
@@ -98,7 +98,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 30
+   "emoteTot": 33
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -473,12 +473,12 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080317788,
+   "ultima": 1797080331983,
    "partite": [],
    "emote": {
-    "P8w9njxts": 30,
+    "P8w9njxts": 33,
     "Pwzyuro3n": 13,
-    "Pf3v4oed8": 9
+    "Pf3v4oed8": 11
    },
    "emotePreferite": {
     "P8w9njxts": {
@@ -487,15 +487,15 @@
      "arrabbiato": 5,
      "triste": 3,
      "scorreggia": 1,
-     "sorpreso": 4,
-     "esulta": 1,
+     "sorpreso": 5,
+     "esulta": 3,
      "applausi": 1
     },
     "Pwzyuro3n": {
      "speciale": 13
     },
     "Pf3v4oed8": {
-     "speciale": 6,
+     "speciale": 8,
      "scorreggia": 1,
      "balla": 2
     }

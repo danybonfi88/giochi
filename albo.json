@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105955534,
+ "aggiornato": 1797105968779,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -87,7 +87,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 84,
+   "emoteTot": 85,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -140,8 +140,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "ottini",
-    "skin": "bdsm"
+    "pg": "antoniomispiego",
+    "skin": "absolutemispiego"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -175,7 +175,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 434,
+   "emoteTot": 435,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -206,16 +206,17 @@
     "Enciclopedia": 1,
     "Famiglia vincente": 1
    },
-   "monete": 157,
+   "monete": 67,
    "possiede": [
     "f-acciaio",
     "t-capitano",
     "m-inarrestabile",
     "t-veterano",
-    "h-arcobaleno"
+    "h-arcobaleno",
+    "h-polo"
    ],
    "indossa": {
-    "tema": "h-arcobaleno"
+    "tema": "h-polo"
    },
    "serie": 0,
    "serieMax": 3,
@@ -1184,7 +1185,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105909608,
+   "ultima": 1797105970436,
    "partite": [
     {
      "id": "party",
@@ -1667,15 +1668,15 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 53,
-    "Pwzyuro3n": 393,
+    "Pf3v4oed8": 54,
+    "Pwzyuro3n": 394,
     "P8w9njxts": 528,
     "Pnhgtmkmu": 71,
     "Pb78xx7n1": 25
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 21,
+     "speciale": 22,
      "scorreggia": 11,
      "balla": 7,
      "fuoco": 8,
@@ -1683,7 +1684,7 @@
      "triste": 1
     },
     "Pwzyuro3n": {
-     "speciale": 23,
+     "speciale": 24,
      "esulta": 136,
      "applausi": 21,
      "ride": 11,

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106815162,
+ "aggiornato": 1797106834751,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -143,7 +143,7 @@
    "nome": "tecnicocarne",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbymalen"
+    "skin": "2468"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -177,7 +177,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 453,
+   "emoteTot": 455,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -1194,7 +1194,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797106810161,
+   "ultima": 1797106837084,
    "partite": [
     {
      "id": "party",
@@ -1765,7 +1765,7 @@
    ],
    "emote": {
     "Pf3v4oed8": 122,
-    "Pwzyuro3n": 412,
+    "Pwzyuro3n": 414,
     "P8w9njxts": 619,
     "Pnhgtmkmu": 154,
     "Pb78xx7n1": 26
@@ -1784,7 +1784,7 @@
      "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 41,
+     "speciale": 43,
      "esulta": 136,
      "applausi": 21,
      "ride": 11,

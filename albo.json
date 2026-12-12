@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797106031195,
+ "aggiornato": 1797106039225,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "luca",
-    "skin": "vampirobollito"
+    "skin": "bollito"
    },
    "partite": 19,
    "vittorie": 8,
@@ -88,7 +88,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 101,
+   "emoteTot": 102,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -1186,7 +1186,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797106034224,
+   "ultima": 1797106041752,
    "partite": [
     {
      "id": "party",
@@ -1669,7 +1669,7 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 70,
+    "Pf3v4oed8": 71,
     "Pwzyuro3n": 397,
     "P8w9njxts": 594,
     "Pnhgtmkmu": 74,
@@ -1677,7 +1677,7 @@
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 25,
+     "speciale": 26,
      "scorreggia": 22,
      "balla": 9,
      "fuoco": 8,

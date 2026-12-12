@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797082547025,
+ "aggiornato": 1797082810204,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,18 +8,19 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 9,
+   "partite": 10,
    "vittorie": 5,
-   "podi": 9,
+   "podi": 10,
    "ultimi": 0,
-   "punti": 90,
+   "punti": 91,
    "medaglie": {
     "Primo al traguardo": 2,
     "Re dei minigiochi": 2,
     "Panico totale": 1,
-    "Capitano": 1
+    "Capitano": 1,
+    "Fiuto": 1
    },
-   "monete": 115,
+   "monete": 137,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -58,7 +59,8 @@
     "m-meteora",
     "m-ologramma",
     "m-inarrestabile",
-    "t-capitano"
+    "t-capitano",
+    "t-veterano"
    ],
    "indossa": {
     "cornice": "f-olimpo",
@@ -68,7 +70,7 @@
     "tema": "h-reale",
     "titolo": "t-goat"
    },
-   "serie": 4,
+   "serie": 0,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -122,26 +124,28 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 4,
-   "vittorie": 3,
-   "podi": 4,
+   "partite": 5,
+   "vittorie": 4,
+   "podi": 5,
    "ultimi": 0,
-   "punti": 48,
+   "punti": 54,
    "medaglie": {
-    "Mani d'acciaio": 1
+    "Mani d'acciaio": 1,
+    "Serpe in seno": 1
    },
-   "monete": 97,
+   "monete": 127,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile"
    ],
    "indossa": {},
-   "serie": 3,
-   "serieMax": 3,
+   "serie": 4,
+   "serieMax": 4,
    "emoteTot": 40,
    "vintePer": {
     "bomba": 1,
-    "fuga": 2
+    "fuga": 2,
+    "montagna": 1
    }
   },
   "luca": {
@@ -154,23 +158,23 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 4,
+   "partite": 5,
    "vittorie": 3,
-   "podi": 4,
-   "ultimi": 1,
+   "podi": 5,
+   "ultimi": 2,
    "punti": 33,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 98,
+   "monete": 111,
    "possiede": [
     "f-acciaio",
     "t-capitano",
     "m-inarrestabile"
    ],
    "indossa": {},
-   "serie": 3,
+   "serie": 0,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
@@ -528,7 +532,7 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797082547024,
+   "ultima": 1797082810203,
    "partite": [
     {
      "id": "party",
@@ -751,6 +755,64 @@
       "Pwzyuro3n": 25,
       "Pnhgtmkmu": 25
      }
+    },
+    {
+     "id": "montagna",
+     "nome": "Sopravvivenza",
+     "icona": "🏔️",
+     "quando": 1797082810203,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "base"
+       },
+       "punti": 6,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 1,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "performativo"
+       },
+       "punti": 0,
+       "pos": 3,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🔎",
+       "nome": "Fiuto"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "😈",
+       "nome": "Serpe in seno"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 30,
+      "Pf3v4oed8": 22,
+      "Pnhgtmkmu": 13
+     }
     }
    ],
    "emote": {
@@ -842,6 +904,18 @@
    "gioco": "Fuga dal Pianeta",
    "icona": "🚀",
    "quando": 1797082367694
+  },
+  "punti:montagna": {
+   "valore": 6,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "fabio",
+    "skin": "base"
+   },
+   "gioco": "Sopravvivenza",
+   "icona": "🏔️",
+   "quando": 1797082810203
   }
  }
 }

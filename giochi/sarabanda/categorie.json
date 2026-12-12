@@ -21,6 +21,8 @@
   { "id": "disney", "nome": "Disney", "emoji": "🏰", "playlist": "PLMQKEWsO_AxRfiaBXdaFcHw2lOaKARlA-" },
   { "id": "inter", "nome": "Internazionali", "emoji": "🌍", "playlist": "PL2Qx2RHoSvx-GT--eIMV9YIeqCZAvG9pY" },
   { "id": "pop", "nome": "Pop internazionale", "emoji": "✨", "playlist": "PL8D4Iby0Bmm82811c1gtl65U1b5VxF9EN" },
-  { "id": "disco", "nome": "Disco", "emoji": "🪩", "playlist": "PL8D4Iby0Bmm82thC1HNCTFWJtPoz0fKl2" }
+  { "id": "disco", "nome": "Disco", "emoji": "🪩", "playlist": "PL8D4Iby0Bmm82thC1HNCTFWJtPoz0fKl2" },
+  { "id": "top", "nome": "Top mondiali", "emoji": "🌟", "playlist": "PL8D4Iby0Bmm94U_rwuJuocyC1xFoPTd5R" },
+  { "id": "academy", "nome": "Karaoke Italia", "emoji": "🎙️", "playlist": "PLT6kNxqud5iK-f5ouLVrMHpQHsoKEZ_94" }
  ]
 }

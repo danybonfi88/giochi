@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797108789322,
+ "aggiornato": 1797108851373,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -115,17 +115,18 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 35,
+   "monete": 5,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
     "t-cavaliere",
     "n-oro",
-    "t-veterano"
+    "t-veterano",
+    "t-patatina"
    ],
    "indossa": {
     "cornice": "f-pizza",
-    "titolo": "t-cavaliere",
+    "titolo": "t-patatina",
     "nome": "n-oro"
    },
    "serie": 0,

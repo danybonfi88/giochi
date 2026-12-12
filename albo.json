@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797080184576,
+ "aggiornato": 1797080190949,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "marco",
-    "skin": "marinabeach"
+    "skin": "maranza"
    },
    "partite": 5,
    "vittorie": 1,
@@ -97,7 +97,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 8
+   "emoteTot": 9
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -471,15 +471,15 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080185949,
+   "ultima": 1797080190961,
    "partite": [],
    "emote": {
-    "P8w9njxts": 8
+    "P8w9njxts": 9
    },
    "emotePreferite": {
     "P8w9njxts": {
      "speciale": 2,
-     "balla": 4,
+     "balla": 5,
      "arrabbiato": 1,
      "triste": 1
     }

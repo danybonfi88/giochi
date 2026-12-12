@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797084481988,
+ "aggiornato": 1797085189051,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 12,
+   "partite": 13,
    "vittorie": 6,
-   "podi": 12,
+   "podi": 13,
    "ultimi": 0,
-   "punti": 100,
+   "punti": 102,
    "medaglie": {
     "Primo al traguardo": 2,
     "Re dei minigiochi": 2,
@@ -23,7 +23,7 @@
     "Juke-box umano": 1,
     "Stonato": 1
    },
-   "monete": 202,
+   "monete": 219,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -74,7 +74,7 @@
     "tema": "h-reale",
     "titolo": "t-goat"
    },
-   "serie": 1,
+   "serie": 0,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -129,29 +129,32 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 7,
-   "vittorie": 4,
-   "podi": 7,
+   "partite": 8,
+   "vittorie": 5,
+   "podi": 8,
    "ultimi": 0,
-   "punti": 57,
+   "punti": 61,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
-    "Stonato": 1
+    "Stonato": 2,
+    "Orecchio bionico": 1,
+    "Juke-box umano": 1
    },
-   "monete": 174,
+   "monete": 214,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile"
    ],
    "indossa": {},
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "emoteTot": 41,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
-    "montagna": 1
+    "montagna": 1,
+    "sarabanda": 1
    }
   },
   "luca": {
@@ -164,16 +167,16 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 7,
+   "partite": 8,
    "vittorie": 3,
-   "podi": 7,
-   "ultimi": 3,
+   "podi": 8,
+   "ultimi": 4,
    "punti": 34,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 149,
+   "monete": 162,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -539,7 +542,7 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797084481987,
+   "ultima": 1797085189050,
    "partite": [
     {
      "id": "party",
@@ -933,6 +936,69 @@
      "monete": {
       "Pf3v4oed8": 40,
       "Pwzyuro3n": 22,
+      "Pnhgtmkmu": 13
+     }
+    },
+    {
+     "id": "sarabanda",
+     "nome": "Sarabanda",
+     "icona": "🎵",
+     "quando": 1797085189050,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "base"
+       },
+       "punti": 4,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 2,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "performativo"
+       },
+       "punti": 0,
+       "pos": 3,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "⚡",
+       "nome": "Orecchio bionico"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🎧",
+       "nome": "Juke-box umano"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🙉",
+       "nome": "Stonato"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 40,
+      "Pf3v4oed8": 17,
       "Pnhgtmkmu": 13
      }
     }

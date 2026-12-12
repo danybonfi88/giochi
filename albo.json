@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797108715521,
+ "aggiornato": 1797108779671,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -210,7 +210,7 @@
     "Famiglia vincente": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 102,
+   "monete": 22,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -218,12 +218,12 @@
     "t-veterano",
     "h-arcobaleno",
     "h-polo",
-    "m-chiacchierone"
+    "m-chiacchierone",
+    "t-scienziato"
    ],
    "indossa": {
     "tema": "h-arcobaleno",
-    "mossa": "m-inarrestabile",
-    "titolo": "t-veterano"
+    "mossa": "m-inarrestabile"
    },
    "serie": 0,
    "serieMax": 3,

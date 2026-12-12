@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080190949,
+ "aggiornato": 1797080220344,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -71,13 +71,14 @@
    "telefoni": [
     "Pf3v4oed8"
    ],
-   "pid": "Pf3v4oed8"
+   "pid": "Pf3v4oed8",
+   "emoteTot": 4
   },
   "juj": {
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbymalen"
+    "skin": "bigbabol"
    },
    "partite": 4,
    "vittorie": 0,
@@ -97,7 +98,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 9
+   "emoteTot": 21
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -119,7 +120,8 @@
    "possiede": [],
    "indossa": {},
    "serie": 0,
-   "serieMax": 0
+   "serieMax": 0,
+   "emoteTot": 8
   }
  },
  "serate": [
@@ -471,17 +473,30 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080190961,
+   "ultima": 1797080221250,
    "partite": [],
    "emote": {
-    "P8w9njxts": 9
+    "P8w9njxts": 21,
+    "Pwzyuro3n": 8,
+    "Pf3v4oed8": 4
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 2,
+     "speciale": 4,
      "balla": 5,
-     "arrabbiato": 1,
-     "triste": 1
+     "arrabbiato": 5,
+     "triste": 3,
+     "scorreggia": 1,
+     "sorpreso": 2,
+     "esulta": 1
+    },
+    "Pwzyuro3n": {
+     "speciale": 8
+    },
+    "Pf3v4oed8": {
+     "speciale": 1,
+     "scorreggia": 1,
+     "balla": 2
     }
    },
    "fusioni": []

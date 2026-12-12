@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797080258657,
+ "aggiornato": 1797080273178,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "marco",
-    "skin": "marinabeach"
+    "pg": "ottini",
+    "skin": "ludopatico"
    },
    "partite": 5,
    "vittorie": 1,
@@ -72,7 +72,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 6
+   "emoteTot": 7
   },
   "juj": {
    "nome": "juj",
@@ -98,13 +98,13 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 24
+   "emoteTot": 25
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
     "pg": "fabio",
-    "skin": "manduriacalcio"
+    "skin": "lemmeborrow20"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -121,7 +121,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 0,
-   "emoteTot": 12
+   "emoteTot": 13
   }
  },
  "serate": [
@@ -473,12 +473,12 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080261587,
+   "ultima": 1797080273313,
    "partite": [],
    "emote": {
-    "P8w9njxts": 24,
-    "Pwzyuro3n": 12,
-    "Pf3v4oed8": 6
+    "P8w9njxts": 25,
+    "Pwzyuro3n": 13,
+    "Pf3v4oed8": 7
    },
    "emotePreferite": {
     "P8w9njxts": {
@@ -487,14 +487,14 @@
      "arrabbiato": 5,
      "triste": 3,
      "scorreggia": 1,
-     "sorpreso": 2,
+     "sorpreso": 3,
      "esulta": 1
     },
     "Pwzyuro3n": {
-     "speciale": 12
+     "speciale": 13
     },
     "Pf3v4oed8": {
-     "speciale": 3,
+     "speciale": 4,
      "scorreggia": 1,
      "balla": 2
     }

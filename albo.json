@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797080149627,
+ "aggiornato": 1797080184576,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -97,7 +97,29 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 7
+   "emoteTot": 8
+  },
+  "tecnicocarne": {
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "fabio",
+    "skin": "base"
+   },
+   "pid": "Pwzyuro3n",
+   "telefoni": [
+    "Pwzyuro3n"
+   ],
+   "partite": 0,
+   "vittorie": 0,
+   "podi": 0,
+   "ultimi": 0,
+   "punti": 0,
+   "medaglie": {},
+   "monete": 0,
+   "possiede": [],
+   "indossa": {},
+   "serie": 0,
+   "serieMax": 0
   }
  },
  "serate": [
@@ -449,14 +471,14 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080153335,
+   "ultima": 1797080185949,
    "partite": [],
    "emote": {
-    "P8w9njxts": 7
+    "P8w9njxts": 8
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 1,
+     "speciale": 2,
      "balla": 4,
      "arrabbiato": 1,
      "triste": 1

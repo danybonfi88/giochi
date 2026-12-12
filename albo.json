@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797089146559,
+ "aggiornato": 1797089285748,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,10 +8,10 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 16,
+   "partite": 17,
    "vittorie": 7,
-   "podi": 16,
-   "ultimi": 0,
+   "podi": 17,
+   "ultimi": 1,
    "punti": 151,
    "medaglie": {
     "Primo al traguardo": 2,
@@ -23,7 +23,7 @@
     "Juke-box umano": 2,
     "Stonato": 2
    },
-   "monete": 297,
+   "monete": 314,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -99,10 +99,10 @@
     "pg": "giulia",
     "skin": "bobbymalen"
    },
-   "partite": 6,
+   "partite": 7,
    "vittorie": 1,
-   "podi": 6,
-   "ultimi": 0,
+   "podi": 7,
+   "ultimi": 1,
    "punti": 94,
    "medaglie": {
     "Orecchio bionico": 1,
@@ -110,7 +110,7 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 37,
+   "monete": 54,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -141,34 +141,40 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 11,
-   "vittorie": 5,
-   "podi": 10,
+   "partite": 12,
+   "vittorie": 6,
+   "podi": 11,
    "ultimi": 1,
-   "punti": 102,
+   "punti": 123,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
     "Stonato": 3,
     "Orecchio bionico": 1,
-    "Juke-box umano": 1
+    "Juke-box umano": 1,
+    "Ruota perfetta": 1,
+    "Enciclopedia": 1,
+    "Campione della sfida": 1,
+    "Sangue freddo": 1
    },
-   "monete": 266,
+   "monete": 311,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
     "t-veterano",
-    "m-chiacchierone"
+    "m-chiacchierone",
+    "t-medagliere"
    ],
    "indossa": {},
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "emoteTot": 265,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
     "montagna": 1,
-    "sarabanda": 1
+    "sarabanda": 1,
+    "passaparola": 1
    }
   },
   "luca": {
@@ -181,16 +187,16 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 11,
+   "partite": 12,
    "vittorie": 3,
-   "podi": 11,
-   "ultimi": 5,
+   "podi": 12,
+   "ultimi": 6,
    "punti": 85,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1
    },
-   "monete": 217,
+   "monete": 234,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -217,13 +223,13 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 2,
+   "partite": 3,
    "vittorie": 0,
-   "podi": 1,
-   "ultimi": 0,
+   "podi": 2,
+   "ultimi": 1,
    "punti": 43,
    "medaglie": {},
-   "monete": 30,
+   "monete": 47,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1160,7 +1166,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797089146557,
+   "ultima": 1797089285747,
    "partite": [
     {
      "id": "party",
@@ -1314,6 +1320,98 @@
       "Pb78xx7n1": 25,
       "P8w9njxts": 25
      }
+    },
+    {
+     "id": "passaparola",
+     "nome": "Passaparola",
+     "icona": "🎡",
+     "quando": 1797089285747,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "lemmeborrow20"
+       },
+       "punti": 21,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 0,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "gaia",
+        "skin": "sherlock"
+       },
+       "punti": 0,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "bucky"
+       },
+       "punti": 0,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbymalen"
+       },
+       "punti": 0,
+       "pos": 2,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "⭐",
+       "nome": "Ruota perfetta"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "📚",
+       "nome": "Enciclopedia"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "⚔️",
+       "nome": "Campione della sfida"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🧊",
+       "nome": "Sangue freddo"
+      }
+     ],
+     "monete": {
+      "Pwzyuro3n": 45,
+      "Pf3v4oed8": 17,
+      "Pnhgtmkmu": 17,
+      "Pb78xx7n1": 17,
+      "P8w9njxts": 17
+     }
     }
    ],
    "emote": {
@@ -1454,6 +1552,18 @@
    "gioco": "Sarabanda",
    "icona": "🎵",
    "quando": 1797084481987
+  },
+  "punti:passaparola": {
+   "valore": 21,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "fabio",
+    "skin": "lemmeborrow20"
+   },
+   "gioco": "Passaparola",
+   "icona": "🎡",
+   "quando": 1797089285747
   }
  }
 }

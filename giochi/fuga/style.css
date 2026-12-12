@@ -141,3 +141,28 @@
 .fup-sbox p { margin: 10px 0 0; font-weight: 800; opacity: .85; }
 .fup-sbar { height: 22px; border-radius: 99px; background: rgba(255,255,255,.15); overflow: hidden; }
 .fup-sbar i { display: block; height: 100%; background: linear-gradient(90deg, #FFD23C, #3DDC97); border-radius: 99px; transition: width .12s; }
+
+/* ---- dicembre 2026: danni spiegati, secondi sotto l'equipaggio, grafica più piena ---- */
+.fu-gioco .fu-equip { margin-top: auto; gap: 34px; padding: 14px 30px 10px; border-radius: 30px; background: rgba(10,16,36,.35); box-shadow: inset 0 0 0 2px rgba(79,195,255,.18); }
+.fu-p b { font-family: var(--font-title); font-size: 22px; }
+.fu-sec { font-style: normal; font-weight: 900; font-size: 20px; min-height: 26px; padding: 0 12px; border-radius: 99px; background: rgba(255,255,255,.1); font-variant-numeric: tabular-nums; }
+.fu-sec:empty { background: none; }
+.fu-p:has(.urgente) .fu-sec { background: #FF4D4D; color: #fff; animation: fu-lampo .5s steps(2) infinite; }
+.fu-p.colpito { animation: fu-guasto .2s linear 5; }
+.fu-p.colpito .fu-anello { box-shadow: 0 0 0 6px #FF4D4D, 0 0 40px #FF4D4D; }
+.fu-colpo { position: absolute; left: 50%; top: 300px; z-index: 8; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 1100px; padding: 14px 36px; border-radius: 28px; background: rgba(150,20,30,.95); box-shadow: 0 0 0 5px #FF4D4D, 0 0 70px rgba(255,77,77,.6); text-align: center; animation: fu-colpo-in 2.6s ease both; pointer-events: none; }
+.fu-colpo b { font-family: var(--font-title); font-size: 56px; line-height: 1.1; }
+.fu-colpo span { font-size: 24px; font-weight: 800; }
+@keyframes fu-colpo-in { 0% { opacity: 0; transform: translateX(-50%) scale(.6); } 10% { opacity: 1; transform: translateX(-50%) scale(1.08); } 18% { transform: translateX(-50%) scale(1); } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(-50%) translateY(-20px); } }
+.fu-diario { margin-top: 10px; }
+.fup-ordine.urgente { box-shadow: 0 0 0 4px #FF4D4D, 0 0 24px rgba(255,77,77,.6); animation: fup-urg .5s steps(2) infinite; }
+@keyframes fup-urg { 50% { box-shadow: 0 0 0 4px #FFD23C, 0 0 24px rgba(255,210,60,.6); } }
+/* lo #stage finisce già sopra la barra punti: niente doppio margine in basso, lo schermo di rotta riempie il centro */
+#stage > .fu.fu-gioco { padding-bottom: 14px; gap: 14px; }
+.fu-gioco .fu-schermo { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; background: radial-gradient(ellipse at 50% 120%, rgba(79,195,255,.18), transparent 60%), rgba(10,16,36,.45); }
+.fu-gioco .fu-nave span { font-size: 120px; }
+.fu-gioco .fu-conta { margin-top: 18px; font-size: 26px; }
+.fu-gioco .fu-conta b { font-size: 40px; }
+.fu-gioco .fu-equip { margin-top: 0; }
+.fu-gioco .fu-diario { width: 1300px; min-height: 0; }
+.fu-gioco .fu-diario:empty { display: none; }

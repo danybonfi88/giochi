@@ -50,7 +50,7 @@ function disturba(t) {
     const i = caso(lettere), a = [...w]; a[i] = caso([...SIMBOLI]); return a.join('');
   }).join(' ');
 }
-const SCOSSE = 8;   // scosse (o tocchi) a testa per schivare gli asteroidi
+const SCOSSE = 6;   // scosse (o tocchi) a testa per schivare gli asteroidi
 
 let ALL = null;      // telefono: stato dell'allarme scosse (contatore locale)
 
@@ -85,8 +85,10 @@ export default {
 
     const S = () => SETTORI[rotta[settore]];
     const k = () => settore / Math.max(1, rotta.length - 1);          // 0 → 1 lungo la rotta: la difficoltà cresce
-    const durOrdine = () => Math.round((13 - 5.5 * k()) * 1000);       // 13 s → 7,5 s
-    const danno = () => Math.round(8 + 6 * k());                       // 8 → 14
+    // dicembre 2026 (Marco: 'sembra impossibile'): ordini più lunghi (+1 s per ogni giocatore oltre 3), danni più bassi, riparazioni tra i settori
+    const durOrdine = () => Math.round((16 - 5 * k() + Math.max(0, giocanti.length - 3)) * 1000);   // 16 s → 11 s
+    const danno = () => Math.round(5 + 4 * k());                       // 5 → 9
+    const RIPARA = 15;
     const pulisci = () => clearInterval(tick);
     const ora = () => performance.now();
 
@@ -136,13 +138,15 @@ export default {
       nuoviPannelli();
       ordini = new Map(); evento = null; fatti = 0;
       obiettivo = 4 + 3 * giocanti.length + Math.round(3 * k());
+      const riparato = settore > 0 && scafo < 100 ? Math.min(RIPARA, 100 - scafo) : 0;
+      scafo += riparato;
       const s = S();
       for (const p of giocanti) ctx.phoneWait(p.id, { title: `${s.emoji} ${s.nome}`, text: 'Nuovo pannello in arrivo!', emoji: '🧑‍🚀' });
-      await ctx.intermezzo('round', { titolo: `${s.emoji} Settore ${settore + 1}/${rotta.length}: ${s.nome}`, sottotitolo: `${s.desc} · ${obiettivo} ordini · ${(durOrdine() / 1000).toFixed(1).replace('.0', '')} s a ordine`, durata: 3600 });
+      await ctx.intermezzo('round', { titolo: `${s.emoji} Settore ${settore + 1}/${rotta.length}: ${s.nome}`, sottotitolo: `${s.desc} · ${obiettivo} ordini · ${(durOrdine() / 1000).toFixed(1).replace('.0', '')} s a ordine${riparato ? ` · 🔧 scafo riparato +${riparato}%` : ''}`, durata: 3600 });
       if (fase !== 'intro') return;
       fase = 'gioco';
-      prossimoEvento = ora() + 9000 + Math.random() * 5000;
-      for (const p of giocanti) nuovoOrdine(p, 400 + Math.random() * 1500);
+      prossimoEvento = ora() + 14000 + Math.random() * 6000;
+      giocanti.forEach((p, i) => nuovoOrdine(p, 500 + i * 900 + Math.random() * 600));   // ordini sfalsati: non scadono tutti insieme
       disegna(); mandaTutti();
       pulisci();
       tick = setInterval(giro, 200);
@@ -160,8 +164,9 @@ export default {
       ordini.delete(p.id);
       setTimeout(() => {
         if (fase !== 'gioco' || ordini.has(p.id)) return;
+        if (!conTel(ctx.player(p.id))) return nuovoOrdine(p, 2000);       // telefono scollegato: niente ordini (e niente danni)
         const occupati = new Set([...ordini.values()].map(o => o.cid));
-        const tutti = [...controlli.values()].filter(c => !occupati.has(c.id));
+        const tutti = [...controlli.values()].filter(c => !occupati.has(c.id) && conTel(ctx.player(c.pid)));
         const altrui = tutti.filter(c => c.pid !== p.id);
         const c = caso(altrui.length && Math.random() < .8 ? altrui : tutti);
         if (!c) return;
@@ -178,8 +183,13 @@ export default {
     function giro() {
       if (fase !== 'gioco' || inPausa) return;
       const t = ora();
-      for (const [pid, o] of ordini) if (t > o.scade) {
-        colpo(danno(), `Ordine scaduto: <b>${esc(o.testo)}</b>`);
+      for (const [pid, o] of ordini) {
+        const c = controlli.get(o.cid);
+        if (!conTel(ctx.player(pid)) || (c && !conTel(ctx.player(c.pid)))) {   // qualcuno è caduto dalla rete: l'ordine si annulla, niente danni
+          ordini.delete(pid); const p = giocanti.find(x => x.id === pid); if (p) nuovoOrdine(p, 1500); continue;
+        }
+        if (t <= o.scade) continue;
+        colpo(danno(), `Ordine di <b>${esc(ctx.player(pid)?.name || '?')}</b> scaduto: ${esc(o.testo)}`, pid);
         if (fase !== 'gioco') return;
         const p = giocanti.find(x => x.id === pid);
         if (p) nuovoOrdine(p, 700);
@@ -188,10 +198,19 @@ export default {
       if (!evento && t > prossimoEvento) avviaEvento();
       aggiornaCerchi();
     }
-    function colpo(d, testo) {
+    function colpo(d, testo, pid) {
       scafo -= d; persiTot++;
       sfx.wrong?.();
       log('💥', testo);
+      // il motivo del danno, grande sulla TV (così non sembra 'a caso')
+      const box = ctx.stage.querySelector('.fu-gioco');
+      if (box) {
+        box.querySelector('.fu-colpo')?.remove();
+        const el = document.createElement('div'); el.className = 'fu-colpo';
+        el.innerHTML = `<b>💥 −${d}%</b><span>${testo}</span>`;
+        box.appendChild(el); setTimeout(() => el.remove(), 2600);
+      }
+      if (pid) { const a = ctx.stage.querySelector(`.fu-p[data-id="${pid}"]`); a?.classList.remove('colpito'); void a?.offsetWidth; a?.classList.add('colpito'); }
       const n = ctx.stage.querySelector('.fu-nave'); n?.classList.remove('colpita'); void n?.offsetWidth; n?.classList.add('colpita');
       ctx.stage.querySelector('.fu-schermo')?.classList.add('rosso'); setTimeout(() => ctx.stage.querySelector('.fu-schermo')?.classList.remove('rosso'), 450);
       if (scafo <= 0) return schianto();
@@ -201,12 +220,12 @@ export default {
     // ---- imprevisti
     function avviaEvento() {
       const tipi = S().eventi.filter(e => e !== 'disturbo');
-      prossimoEvento = ora() + 16000 + Math.random() * 8000 - 5000 * k();
+      prossimoEvento = ora() + 22000 + Math.random() * 8000 - 6000 * k();
       if (!tipi.length) return;
       const tipo = caso(tipi);
       if (tipo === 'guasto') return guasto();
       if (tipo === 'scuoti') {
-        evento = { tipo, testo: '☄️ ASTEROIDI! SCUOTETE TUTTI IL TELEFONO!', dur: 9000, scade: ora() + 9000, fatti: new Set() };
+        evento = { tipo, testo: '☄️ ASTEROIDI! SCUOTETE TUTTI IL TELEFONO!', dur: 11000, scade: ora() + 11000, fatti: new Set() };
         sfx.buzzer?.();
       } else {   // ordine dalla TV per tutta la squadra
         const ci = [...controlli.values()];
@@ -215,7 +234,7 @@ export default {
         if (ci.some(c => c.tipo === 'leva')) { const v = Math.floor(Math.random() * 4); scelte.push({ k: 'leva', v, testo: `Mettete TUTTE le vostre leve a ${v}!` }); }
         if (ci.some(c => c.tipo === 'bottone')) scelte.push({ k: 'bot', testo: 'Premete TUTTI un bottone del vostro pannello!' });
         const s = caso(scelte); if (!s) return;
-        evento = { tipo: 'tv', ...s, testo: '📺 ' + s.testo, dur: 13000 - 3000 * k(), scade: 0, fatti: new Set() };
+        evento = { tipo: 'tv', ...s, testo: '📺 ' + s.testo, dur: 15000 - 3000 * k(), scade: 0, fatti: new Set() };
         evento.scade = ora() + evento.dur;
         sfx.fanfare?.();
         controllaTv();
@@ -251,7 +270,8 @@ export default {
         if (fatti >= obiettivo) return settoreFatto();
         aggiornaHud(); disegna(); mandaTutti();
       } else {
-        colpo(Math.round(danno() * 1.5), e.tipo === 'scuoti' ? 'Gli asteroidi ci hanno preso!' : 'Ordine della TV non eseguito!');
+        const manca = giocanti.filter(q => !e.fatti.has(q.id) && conTel(ctx.player(q.id))).map(q => q.name).join(', ');
+        colpo(danno(), (e.tipo === 'scuoti' ? 'Gli asteroidi ci hanno preso!' : 'Ordine della TV non eseguito!') + (manca ? ` Mancava: <b>${esc(manca)}</b>` : ''));
         if (fase === 'gioco') { disegna(); mandaTutti(); }
       }
     }
@@ -317,7 +337,7 @@ export default {
           <div class="fu-conta"><b class="fu-f"></b> / ${obiettivo} ordini</div>
         </div>
         ${evento ? `<div class="fu-allarme ${evento.tipo}"><h2>${esc(evento.testo)}</h2><div class="fu-acerchio"><i></i></div>${evento.tipo === 'scuoti' ? '<p>Scuotete (o toccate) finché il telefono non dice OK!</p>' : '<p>Ognuno lo fa sul SUO pannello</p>'}</div>` : ''}
-        <div class="fu-equip">${giocanti.map(p => `<div class="fu-p ${evento?.fatti.has(p.id) ? 'scosso' : ''}" data-id="${p.id}"><div class="fu-anello">${renderBust(p.avatar, { size: 104 })}</div><b>${esc(p.name)}</b></div>`).join('')}</div>
+        <div class="fu-equip">${giocanti.map(p => `<div class="fu-p ${evento?.fatti.has(p.id) ? 'scosso' : ''}" data-id="${p.id}"><div class="fu-anello">${renderBust(p.avatar, { size: 120 })}</div><b>${esc(p.name)}</b><em class="fu-sec"></em></div>`).join('')}</div>
         <div class="fu-diario">${righe()}</div>
       </div>`;
       aggiornaHud(); aggiornaCerchi();
@@ -338,6 +358,7 @@ export default {
         if (!e) continue;
         const q = o ? Math.max(0, (o.scade - t) / o.dur) : 0;
         e.style.setProperty('--q', q.toFixed(3)); e.classList.toggle('urgente', !!o && q < .3);
+        const sec = e.parentElement.querySelector('.fu-sec'); if (sec) sec.textContent = o ? `⏱️ ${Math.ceil(Math.max(0, o.scade - t) / 1000)}` : '';
       }
       if (evento) { const a = ctx.stage.querySelector('.fu-acerchio'); a?.style.setProperty('--q', Math.max(0, (evento.scade - t) / evento.dur).toFixed(3)); }
     }
@@ -450,11 +471,13 @@ export default {
     root.innerHTML = `<div class="fup ${d.disturbo ? 'disturbo' : ''}" data-ordine="${o?.id || ''}" data-ev="${ev ? ev.tipo + ev.testo : ''}">
       <div class="fup-top"><span>${d.emoji} ${esc(d.nomeSettore)}</span><span class="${d.scafo <= 30 ? 'rosso' : ''}">🛡️ ${Math.max(0, d.scafo)}%</span></div>
       ${ev && ev.tipo === 'tv' ? `<div class="fup-tv ${ev.fatto ? 'ok' : ''}"><small>📺 ORDINE DALLA TV · per TUTTI</small><h3>${esc(ev.testo.replace(/^📺 /, ''))}</h3>${ev.fatto ? '<p>✅ Il tuo pannello è a posto!</p>' : '<p>Fallo sul TUO pannello qui sotto</p>'}</div>` : ''}
-      <div class="fup-ordine ${o ? '' : 'vuoto'}">${o ? `<small>📢 IL TUO ORDINE: urlalo se non è tuo!</small><h2>${esc(o.testo)}</h2><div class="fup-tempo"><div style="width:${o.resta / o.dur * 100}%; animation-duration:${o.resta}ms"></div></div>` : '<h2>In attesa di ordini…</h2>'}</div>
+      <div class="fup-ordine ${o ? '' : 'vuoto'} ${o && o.resta < 3500 ? 'urgente' : ''}">${o ? `<small>📢 IL TUO ORDINE: urlalo se non è tuo!</small><h2>${esc(o.testo)}</h2><div class="fup-tempo"><div style="width:${o.resta / o.dur * 100}%; animation-duration:${o.resta}ms"></div></div>` : '<h2>In attesa di ordini…</h2>'}</div>
       ${d.guasto ? `<div class="fup-guasto">🔧 GUASTO! Il pannello si è mescolato: <b>${esc(d.guasto)}</b></div>` : ''}
       <div class="fup-pannello">${d.controlli.map(ctrl).join('')}</div>
       ${ev && ev.tipo === 'scuoti' ? `<div class="fup-scuoti ${ev.fatto ? 'ok' : ''}"><div class="fup-sbox">${ev.fatto ? '<h2>✅ SCHIVATO!</h2><p>Aspettate gli altri…</p>' : `<h2>☄️ SCUOTI IL TELEFONO!</h2><div class="fup-sbar"><i style="width:0%"></i></div><p>…oppure TOCCA qui velocissimo</p>`}</div></div>` : ''}
     </div>`;
+    clearTimeout(window.__fuUrg);
+    if (o && o.resta > 3000) window.__fuUrg = setTimeout(() => { root.querySelector('.fup-ordine')?.classList.add('urgente'); api.vibrate([80, 60, 80, 60, 80]); }, o.resta - 3000);
     root.querySelectorAll('.fup-c.bot, .fup-c.int').forEach(b => b.onclick = () => { api.vibrate(20); b.classList.add('premuto'); api.send({ a: 'ctrl', id: b.dataset.id }); });
     root.querySelectorAll('.fup-seg button').forEach(b => b.onclick = () => { api.vibrate(20); api.send({ a: 'ctrl', id: b.dataset.id, v: Number(b.dataset.v) }); });
     if (ev && ev.tipo === 'scuoti' && !ev.fatto) {

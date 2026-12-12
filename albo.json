@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797111036977,
+ "aggiornato": 1797111060393,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "marco",
-    "skin": "maranza"
+    "pg": "ottini",
+    "skin": "bdsm"
    },
    "partite": 23,
    "vittorie": 11,
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 229,
+   "emoteTot": 232,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 3,
    "serieMax": 4,
-   "emoteTot": 665,
+   "emoteTot": 666,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -1948,7 +1948,7 @@
   {
    "id": "2026-12-12-hmtz",
    "inizio": 1797108687906,
-   "ultima": 1797111036976,
+   "ultima": 1797111063305,
    "partite": [
     {
      "id": "caso-chiuso",
@@ -2151,15 +2151,15 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 76,
-    "Pwzyuro3n": 208,
+    "Pf3v4oed8": 79,
+    "Pwzyuro3n": 209,
     "P8w9njxts": 338,
     "Pnhgtmkmu": 8,
     "Pb78xx7n1": 13
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 42,
+     "speciale": 45,
      "esulta": 3,
      "balla": 18,
      "scorreggia": 1,
@@ -2170,7 +2170,7 @@
      "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 34,
+     "speciale": 35,
      "balla": 87,
      "esulta": 43,
      "sorpreso": 32,

@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797080293161,
+ "aggiornato": 1797080314576,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "ottini",
-    "skin": "bdsm"
+    "pg": "luca",
+    "skin": "bollito"
    },
    "partite": 5,
    "vittorie": 1,
@@ -72,13 +72,13 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 8
+   "emoteTot": 9
   },
   "juj": {
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "loki"
+    "skin": "bobbemalle"
    },
    "partite": 4,
    "vittorie": 0,
@@ -98,7 +98,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 25
+   "emoteTot": 30
   },
   "tecnicocarne": {
    "nome": "tecnicocarne",
@@ -473,28 +473,29 @@
   {
    "id": "2026-12-12-usnc",
    "inizio": 1797080117891,
-   "ultima": 1797080288160,
+   "ultima": 1797080317788,
    "partite": [],
    "emote": {
-    "P8w9njxts": 25,
+    "P8w9njxts": 30,
     "Pwzyuro3n": 13,
-    "Pf3v4oed8": 8
+    "Pf3v4oed8": 9
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 7,
-     "balla": 5,
+     "speciale": 9,
+     "balla": 6,
      "arrabbiato": 5,
      "triste": 3,
      "scorreggia": 1,
-     "sorpreso": 3,
-     "esulta": 1
+     "sorpreso": 4,
+     "esulta": 1,
+     "applausi": 1
     },
     "Pwzyuro3n": {
      "speciale": 13
     },
     "Pf3v4oed8": {
-     "speciale": 5,
+     "speciale": 6,
      "scorreggia": 1,
      "balla": 2
     }

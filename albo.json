@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797088568465,
+ "aggiornato": 1797088575521,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -123,7 +123,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 70,
+   "emoteTot": 72,
    "vintePer": {
     "party": 1
    }
@@ -201,7 +201,7 @@
     "bomba": 1,
     "fuga": 2
    },
-   "emoteTot": 18
+   "emoteTot": 20
   },
   "chiara": {
    "nome": "chiara",
@@ -1156,7 +1156,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797088570521,
+   "ultima": 1797088579230,
    "partite": [
     {
      "id": "party",
@@ -1244,8 +1244,8 @@
    "emote": {
     "Pf3v4oed8": 10,
     "Pwzyuro3n": 5,
-    "P8w9njxts": 11,
-    "Pnhgtmkmu": 11
+    "P8w9njxts": 13,
+    "Pnhgtmkmu": 13
    },
    "emotePreferite": {
     "Pf3v4oed8": {
@@ -1261,10 +1261,11 @@
     "P8w9njxts": {
      "speciale": 8,
      "triste": 1,
-     "esulta": 2
+     "esulta": 3,
+     "balla": 1
     },
     "Pnhgtmkmu": {
-     "scorreggia": 3,
+     "scorreggia": 5,
      "fuoco": 3,
      "esulta": 1,
      "applausi": 2,

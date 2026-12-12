@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797105233338,
+ "aggiornato": 1797105263307,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "marco",
     "skin": "maranza"
    },
-   "partite": 18,
-   "vittorie": 7,
-   "podi": 18,
+   "partite": 19,
+   "vittorie": 8,
+   "podi": 19,
    "ultimi": 2,
-   "punti": 151,
+   "punti": 156,
    "medaglie": {
     "Primo al traguardo": 2,
     "Re dei minigiochi": 2,
@@ -21,9 +21,11 @@
     "Fiuto": 1,
     "Orecchio bionico": 2,
     "Juke-box umano": 2,
-    "Stonato": 2
+    "Stonato": 2,
+    "Re del Pavimento": 1,
+    "Spadaccino": 1
    },
-   "monete": 331,
+   "monete": 366,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -78,7 +80,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -90,7 +92,8 @@
     "party": 1,
     "bomba": 1,
     "fuga": 2,
-    "sarabanda": 2
+    "sarabanda": 2,
+    "pavimento": 1
    }
   },
   "juj": {
@@ -99,10 +102,10 @@
     "pg": "giulia",
     "skin": "2468"
    },
-   "partite": 9,
+   "partite": 10,
    "vittorie": 1,
-   "podi": 9,
-   "ultimi": 3,
+   "podi": 10,
+   "ultimi": 4,
    "punti": 184,
    "medaglie": {
     "Orecchio bionico": 1,
@@ -110,12 +113,13 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 4,
+   "monete": 17,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
     "t-cavaliere",
-    "n-oro"
+    "n-oro",
+    "t-veterano"
    ],
    "indossa": {
     "cornice": "f-pizza",
@@ -128,7 +132,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 372,
+   "emoteTot": 380,
    "vintePer": {
     "party": 1
    }
@@ -143,10 +147,10 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 14,
+   "partite": 15,
    "vittorie": 7,
-   "podi": 13,
-   "ultimi": 2,
+   "podi": 14,
+   "ultimi": 3,
    "punti": 222,
    "medaglie": {
     "Mani d'acciaio": 1,
@@ -160,7 +164,7 @@
     "Sangue freddo": 1,
     "Famiglia vincente": 1
    },
-   "monete": 358,
+   "monete": 371,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -169,7 +173,7 @@
     "t-medagliere"
    ],
    "indossa": {},
-   "serie": 1,
+   "serie": 0,
    "serieMax": 4,
    "emoteTot": 386,
    "vintePer": {
@@ -191,10 +195,10 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 14,
+   "partite": 15,
    "vittorie": 5,
-   "podi": 14,
-   "ultimi": 6,
+   "podi": 15,
+   "ultimi": 7,
    "punti": 203,
    "medaglie": {
     "Mani d'acciaio": 1,
@@ -202,7 +206,7 @@
     "Enciclopedia": 1,
     "Famiglia vincente": 1
    },
-   "monete": 294,
+   "monete": 307,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -210,7 +214,7 @@
     "t-veterano"
    ],
    "indossa": {},
-   "serie": 2,
+   "serie": 0,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
@@ -231,13 +235,15 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 5,
+   "partite": 6,
    "vittorie": 0,
-   "podi": 4,
+   "podi": 5,
    "ultimi": 3,
-   "punti": 133,
-   "medaglie": {},
-   "monete": 77,
+   "punti": 135,
+   "medaglie": {
+    "Spadaccino": 1
+   },
+   "monete": 99,
    "possiede": [],
    "indossa": {},
    "serie": 0,
@@ -1175,7 +1181,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797105228337,
+   "ultima": 1797105263306,
    "partite": [
     {
      "id": "party",
@@ -1568,12 +1574,99 @@
       "Pb78xx7n1": 13,
       "P8w9njxts": 13
      }
+    },
+    {
+     "id": "pavimento",
+     "nome": "Il Pavimento",
+     "icona": "🟦",
+     "quando": 1797105263306,
+     "classifica": [
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "maranza"
+       },
+       "punti": 5,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "base"
+       },
+       "punti": 2,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "fabio",
+        "skin": "banditomillanista"
+       },
+       "punti": 0,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "gaia",
+        "skin": "wanda"
+       },
+       "punti": 0,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "2468"
+       },
+       "punti": 0,
+       "pos": 3,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🟦",
+       "nome": "Re del Pavimento"
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "⚔️",
+       "nome": "Spadaccino"
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "⚔️",
+       "nome": "Spadaccino"
+      }
+     ],
+     "monete": {
+      "Pf3v4oed8": 35,
+      "Pb78xx7n1": 22,
+      "Pwzyuro3n": 13,
+      "Pnhgtmkmu": 13,
+      "P8w9njxts": 13
+     }
     }
    ],
    "emote": {
     "Pf3v4oed8": 45,
     "Pwzyuro3n": 345,
-    "P8w9njxts": 313,
+    "P8w9njxts": 321,
     "Pnhgtmkmu": 67,
     "Pb78xx7n1": 24
    },
@@ -1601,11 +1694,11 @@
      "speciale": 209,
      "triste": 4,
      "esulta": 11,
-     "balla": 2,
+     "balla": 9,
      "arrabbiato": 1,
      "sorpreso": 32,
      "scorreggia": 52,
-     "applausi": 2
+     "applausi": 3
     },
     "Pnhgtmkmu": {
      "scorreggia": 5,
@@ -1743,6 +1836,18 @@
    "gioco": "Family Feud",
    "icona": "👨‍👩‍👧‍👦",
    "quando": 1797091905688
+  },
+  "punti:pavimento": {
+   "valore": 5,
+   "pid": "Pf3v4oed8",
+   "nome": "bomber",
+   "avatar": {
+    "pg": "marco",
+    "skin": "maranza"
+   },
+   "gioco": "Il Pavimento",
+   "icona": "🟦",
+   "quando": 1797105263306
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797104711773,
+ "aggiornato": 1797104719381,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -110,15 +110,17 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 84,
+   "monete": 4,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
-    "t-cavaliere"
+    "t-cavaliere",
+    "n-oro"
    ],
    "indossa": {
     "cornice": "f-pizza",
-    "titolo": "t-cavaliere"
+    "titolo": "t-cavaliere",
+    "nome": "n-oro"
    },
    "serie": 0,
    "serieMax": 1,
@@ -126,7 +128,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 173,
+   "emoteTot": 174,
    "vintePer": {
     "party": 1
    }
@@ -134,8 +136,8 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "antoniomispiego",
-    "skin": "villaecartone"
+    "pg": "fabio",
+    "skin": "banditomillanista"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -169,7 +171,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 367,
+   "emoteTot": 368,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -1173,7 +1175,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797104706770,
+   "ultima": 1797104722883,
    "partite": [
     {
      "id": "party",
@@ -1570,8 +1572,8 @@
    ],
    "emote": {
     "Pf3v4oed8": 43,
-    "Pwzyuro3n": 326,
-    "P8w9njxts": 114,
+    "Pwzyuro3n": 327,
+    "P8w9njxts": 115,
     "Pnhgtmkmu": 59,
     "Pb78xx7n1": 12
    },
@@ -1589,14 +1591,14 @@
      "applausi": 19,
      "ride": 7,
      "sorpreso": 34,
-     "balla": 81,
+     "balla": 82,
      "triste": 2,
      "scorreggia": 5,
      "fuoco": 45,
      "arrabbiato": 4
     },
     "P8w9njxts": {
-     "speciale": 55,
+     "speciale": 56,
      "triste": 3,
      "esulta": 7,
      "balla": 2,

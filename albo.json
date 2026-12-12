@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797106847684,
+ "aggiornato": 1797107642453,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "marco",
     "skin": "pilota"
    },
-   "partite": 20,
+   "partite": 21,
    "vittorie": 9,
    "podi": 20,
    "ultimi": 2,
-   "punti": 211,
+   "punti": 218,
    "medaglie": {
     "Primo al traguardo": 3,
     "Re dei minigiochi": 3,
@@ -25,7 +25,7 @@
     "Re del Pavimento": 1,
     "Spadaccino": 1
    },
-   "monete": 401,
+   "monete": 406,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -82,7 +82,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 2,
+   "serie": 0,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -104,10 +104,10 @@
     "pg": "giulia",
     "skin": "bobbemalle"
    },
-   "partite": 11,
+   "partite": 12,
    "vittorie": 1,
    "podi": 11,
-   "ultimi": 4,
+   "ultimi": 5,
    "punti": 228,
    "medaglie": {
     "Orecchio bionico": 1,
@@ -115,7 +115,7 @@
     "Primo al traguardo": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 30,
+   "monete": 35,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -142,18 +142,18 @@
   "tecnicocarne": {
    "nome": "tecnicocarne",
    "avatar": {
-    "pg": "giulia",
-    "skin": "bobbemalle"
+    "pg": "ottini",
+    "skin": "marioroggiero"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 16,
-   "vittorie": 7,
-   "podi": 14,
+   "partite": 17,
+   "vittorie": 8,
+   "podi": 15,
    "ultimi": 3,
-   "punti": 260,
+   "punti": 274,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
@@ -166,7 +166,7 @@
     "Sangue freddo": 1,
     "Famiglia vincente": 1
    },
-   "monete": 376,
+   "monete": 401,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -175,7 +175,7 @@
     "t-medagliere"
    ],
    "indossa": {},
-   "serie": 0,
+   "serie": 1,
    "serieMax": 4,
    "emoteTot": 456,
    "vintePer": {
@@ -184,7 +184,8 @@
     "montagna": 1,
     "sarabanda": 1,
     "passaparola": 1,
-    "family-feud": 1
+    "family-feud": 1,
+    "prezzo": 1
    }
   },
   "luca": {
@@ -197,11 +198,11 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 16,
+   "partite": 17,
    "vittorie": 5,
-   "podi": 16,
+   "podi": 17,
    "ultimi": 7,
-   "punti": 253,
+   "punti": 262,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 1,
@@ -209,7 +210,7 @@
     "Famiglia vincente": 1,
     "Re dei minigiochi": 1
    },
-   "monete": 89,
+   "monete": 102,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -238,21 +239,21 @@
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "piastrifan"
+    "skin": "spidey"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 7,
+   "partite": 8,
    "vittorie": 0,
-   "podi": 5,
+   "podi": 6,
    "ultimi": 4,
-   "punti": 172,
+   "punti": 182,
    "medaglie": {
     "Spadaccino": 1
    },
-   "monete": 14,
+   "monete": 31,
    "possiede": [
     "n-astronauta"
    ],
@@ -1194,7 +1195,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797106842682,
+   "ultima": 1797107642450,
    "partite": [
     {
      "id": "party",
@@ -1761,6 +1762,77 @@
       "Pwzyuro3n": 5,
       "Pb78xx7n1": 5
      }
+    },
+    {
+     "id": "prezzo",
+     "nome": "Il Prezzo è Giusto",
+     "icona": "💸",
+     "quando": 1797107642450,
+     "classifica": [
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "ottini",
+        "skin": "marioroggiero"
+       },
+       "punti": 14,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "spidey"
+       },
+       "punti": 10,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "vampirobollito"
+       },
+       "punti": 9,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "marco",
+        "skin": "pilota"
+       },
+       "punti": 7,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbemalle"
+       },
+       "punti": 0,
+       "pos": 5,
+       "lab": false
+      }
+     ],
+     "medaglie": [],
+     "monete": {
+      "Pwzyuro3n": 25,
+      "Pb78xx7n1": 17,
+      "Pnhgtmkmu": 13,
+      "Pf3v4oed8": 5,
+      "P8w9njxts": 5
+     }
     }
    ],
    "emote": {
@@ -1954,6 +2026,18 @@
    "gioco": "Il Pavimento",
    "icona": "🟦",
    "quando": 1797105263306
+  },
+  "punti:prezzo": {
+   "valore": 14,
+   "pid": "Pwzyuro3n",
+   "nome": "tecnicocarne",
+   "avatar": {
+    "pg": "ottini",
+    "skin": "marioroggiero"
+   },
+   "gioco": "Il Prezzo è Giusto",
+   "icona": "💸",
+   "quando": 1797107642450
   }
  }
 }

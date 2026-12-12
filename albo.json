@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797104751149,
+ "aggiornato": 1797104888285,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -85,7 +85,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 74,
+   "emoteTot": 76,
    "vintePer": {
     "party": 1,
     "bomba": 1,
@@ -128,7 +128,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 176,
+   "emoteTot": 230,
    "vintePer": {
     "party": 1
    }
@@ -171,7 +171,7 @@
    "indossa": {},
    "serie": 1,
    "serieMax": 4,
-   "emoteTot": 370,
+   "emoteTot": 372,
    "vintePer": {
     "bomba": 1,
     "fuga": 2,
@@ -219,13 +219,13 @@
     "passaparola": 1,
     "family-feud": 1
    },
-   "emoteTot": 66
+   "emoteTot": 70
   },
   "chiara": {
    "nome": "chiara",
    "avatar": {
     "pg": "chiara",
-    "skin": "bucky"
+    "skin": "base"
    },
    "pid": "Pb78xx7n1",
    "telefoni": [
@@ -243,7 +243,7 @@
    "serie": 0,
    "serieMax": 0,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 12
+   "emoteTot": 24
   }
  },
  "serate": [
@@ -1175,7 +1175,7 @@
   {
    "id": "2026-12-12-4ok0",
    "inizio": 1797087068178,
-   "ultima": 1797104746147,
+   "ultima": 1797104890682,
    "partite": [
     {
      "id": "party",
@@ -1571,15 +1571,15 @@
     }
    ],
    "emote": {
-    "Pf3v4oed8": 43,
-    "Pwzyuro3n": 329,
-    "P8w9njxts": 117,
-    "Pnhgtmkmu": 59,
-    "Pb78xx7n1": 12
+    "Pf3v4oed8": 45,
+    "Pwzyuro3n": 331,
+    "P8w9njxts": 171,
+    "Pnhgtmkmu": 63,
+    "Pb78xx7n1": 24
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 16,
+     "speciale": 18,
      "scorreggia": 9,
      "balla": 6,
      "fuoco": 8,
@@ -1591,38 +1591,40 @@
      "applausi": 19,
      "ride": 7,
      "sorpreso": 34,
-     "balla": 83,
+     "balla": 85,
      "triste": 2,
      "scorreggia": 5,
      "fuoco": 45,
      "arrabbiato": 4
     },
     "P8w9njxts": {
-     "speciale": 58,
-     "triste": 3,
-     "esulta": 7,
+     "speciale": 68,
+     "triste": 4,
+     "esulta": 10,
      "balla": 2,
      "arrabbiato": 1,
      "sorpreso": 32,
-     "scorreggia": 13,
-     "applausi": 1
+     "scorreggia": 52,
+     "applausi": 2
     },
     "Pnhgtmkmu": {
      "scorreggia": 5,
      "fuoco": 28,
-     "esulta": 7,
+     "esulta": 8,
      "applausi": 2,
      "ride": 2,
      "triste": 2,
      "arrabbiato": 2,
-     "speciale": 5,
+     "speciale": 8,
      "balla": 5,
      "sorpreso": 1
     },
     "Pb78xx7n1": {
-     "speciale": 2,
-     "scorreggia": 9,
-     "triste": 1
+     "speciale": 4,
+     "scorreggia": 16,
+     "triste": 1,
+     "esulta": 1,
+     "balla": 2
     }
    },
    "fusioni": [

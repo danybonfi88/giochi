@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797163562844,
+ "aggiornato": 1797189328753,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 297,
+   "emoteTot": 298,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -2453,6 +2453,21 @@
      "esulta": 1,
      "ride": 2,
      "arrabbiato": 1
+    }
+   },
+   "fusioni": []
+  },
+  {
+   "id": "2026-12-13-so79",
+   "inizio": 1797189323749,
+   "ultima": 1797189323749,
+   "partite": [],
+   "emote": {
+    "Pf3v4oed8": 1
+   },
+   "emotePreferite": {
+    "Pf3v4oed8": {
+     "speciale": 1
     }
    },
    "fusioni": []

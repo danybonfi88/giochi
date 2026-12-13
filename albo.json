@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797157985248,
+ "aggiornato": 1797158011739,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "marco",
-    "skin": "marinabeach"
+    "skin": "tonystark"
    },
    "partite": 23,
    "vittorie": 11,
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 269,
+   "emoteTot": 271,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -106,8 +106,8 @@
   "juj": {
    "nome": "juj",
    "avatar": {
-    "pg": "marco",
-    "skin": "maranza"
+    "pg": "giulia",
+    "skin": "loki"
    },
    "partite": 14,
    "vittorie": 2,
@@ -142,7 +142,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 1111,
+   "emoteTot": 1123,
    "vintePer": {
     "party": 1,
     "caso-chiuso": 1
@@ -152,7 +152,7 @@
    "nome": "tecnicocarne",
    "avatar": {
     "pg": "giulia",
-    "skin": "2468"
+    "skin": "bobbemalle"
    },
    "pid": "Pwzyuro3n",
    "telefoni": [
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 3,
    "serieMax": 4,
-   "emoteTot": 698,
+   "emoteTot": 701,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -2209,18 +2209,18 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797157986607,
+   "ultima": 1797158014916,
    "partite": [],
    "emote": {
-    "P8w9njxts": 95,
-    "Pwzyuro3n": 29,
-    "Pf3v4oed8": 36,
+    "P8w9njxts": 107,
+    "Pwzyuro3n": 32,
+    "Pf3v4oed8": 38,
     "Pb78xx7n1": 19,
     "Pnhgtmkmu": 10
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 29,
+     "speciale": 41,
      "balla": 2,
      "esulta": 9,
      "sorpreso": 3,
@@ -2230,14 +2230,14 @@
      "scorreggia": 41
     },
     "Pwzyuro3n": {
-     "speciale": 5,
+     "speciale": 8,
      "sorpreso": 3,
      "esulta": 6,
      "balla": 13,
      "ride": 2
     },
     "Pf3v4oed8": {
-     "speciale": 29,
+     "speciale": 31,
      "balla": 1,
      "scorreggia": 3,
      "fuoco": 1,

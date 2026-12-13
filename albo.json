@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797158847922,
+ "aggiornato": 1797159414066,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 769,
+   "emoteTot": 770,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -2212,7 +2212,7 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797158842923,
+   "ultima": 1797159409065,
    "partite": [
     {
      "id": "pavimento",
@@ -2299,7 +2299,7 @@
    ],
    "emote": {
     "P8w9njxts": 189,
-    "Pwzyuro3n": 100,
+    "Pwzyuro3n": 101,
     "Pf3v4oed8": 47,
     "Pb78xx7n1": 20,
     "Pnhgtmkmu": 22
@@ -2317,7 +2317,7 @@
      "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 52,
+     "speciale": 53,
      "sorpreso": 8,
      "esulta": 12,
      "balla": 25,

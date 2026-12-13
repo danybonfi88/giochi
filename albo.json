@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797158747605,
+ "aggiornato": 1797158772777,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -142,7 +142,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 1198,
+   "emoteTot": 1205,
    "vintePer": {
     "party": 1,
     "caso-chiuso": 1
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 764,
+   "emoteTot": 768,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -287,7 +287,7 @@
    "serie": 1,
    "serieMax": 1,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
-   "emoteTot": 58,
+   "emoteTot": 59,
    "vintePer": {
     "caso-chiuso": 1,
     "pavimento": 1
@@ -2212,7 +2212,7 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797158742604,
+   "ultima": 1797158767775,
    "partite": [
     {
      "id": "pavimento",
@@ -2298,30 +2298,31 @@
     }
    ],
    "emote": {
-    "P8w9njxts": 182,
-    "Pwzyuro3n": 95,
+    "P8w9njxts": 189,
+    "Pwzyuro3n": 99,
     "Pf3v4oed8": 47,
-    "Pb78xx7n1": 19,
+    "Pb78xx7n1": 20,
     "Pnhgtmkmu": 22
    },
    "emotePreferite": {
     "P8w9njxts": {
      "speciale": 99,
      "balla": 2,
-     "esulta": 11,
+     "esulta": 12,
      "sorpreso": 5,
      "fuoco": 19,
      "applausi": 1,
-     "triste": 3,
-     "scorreggia": 41,
+     "triste": 4,
+     "scorreggia": 46,
      "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 50,
-     "sorpreso": 7,
+     "speciale": 51,
+     "sorpreso": 8,
      "esulta": 12,
-     "balla": 24,
-     "ride": 2
+     "balla": 25,
+     "ride": 2,
+     "scorreggia": 1
     },
     "Pf3v4oed8": {
      "speciale": 31,
@@ -2333,7 +2334,7 @@
     },
     "Pb78xx7n1": {
      "sorpreso": 4,
-     "esulta": 4,
+     "esulta": 5,
      "applausi": 2,
      "triste": 1,
      "scorreggia": 8

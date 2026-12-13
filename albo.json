@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797189328753,
+ "aggiornato": 1797195082912,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
     "pg": "giulia",
-    "skin": "bobbymalen"
+    "skin": "bobbemalle"
    },
    "partite": 25,
    "vittorie": 11,
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 298,
+   "emoteTot": 307,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -2460,14 +2460,19 @@
   {
    "id": "2026-12-13-so79",
    "inizio": 1797189323749,
-   "ultima": 1797189323749,
+   "ultima": 1797195077910,
    "partite": [],
    "emote": {
-    "Pf3v4oed8": 1
+    "Pf3v4oed8": 10
    },
    "emotePreferite": {
     "Pf3v4oed8": {
-     "speciale": 1
+     "speciale": 2,
+     "esulta": 1,
+     "balla": 2,
+     "scorreggia": 1,
+     "fuoco": 2,
+     "sorpreso": 2
     }
    },
    "fusioni": []

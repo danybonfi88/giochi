@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797163520799,
+ "aggiornato": 1797163555296,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "ottini",
-    "skin": "sbrr"
+    "pg": "giulia",
+    "skin": "bobbymalen"
    },
    "partite": 25,
    "vittorie": 11,
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 296,
+   "emoteTot": 297,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 776,
+   "emoteTot": 777,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -2216,7 +2216,7 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797163520797,
+   "ultima": 1797163557844,
    "partite": [
     {
      "id": "pavimento",
@@ -2405,8 +2405,8 @@
    ],
    "emote": {
     "P8w9njxts": 254,
-    "Pwzyuro3n": 107,
-    "Pf3v4oed8": 63,
+    "Pwzyuro3n": 108,
+    "Pf3v4oed8": 64,
     "Pb78xx7n1": 20,
     "Pnhgtmkmu": 25
    },
@@ -2423,7 +2423,7 @@
      "arrabbiato": 1
     },
     "Pwzyuro3n": {
-     "speciale": 58,
+     "speciale": 59,
      "sorpreso": 8,
      "esulta": 12,
      "balla": 26,
@@ -2431,7 +2431,7 @@
      "scorreggia": 1
     },
     "Pf3v4oed8": {
-     "speciale": 31,
+     "speciale": 32,
      "balla": 4,
      "scorreggia": 14,
      "fuoco": 12,

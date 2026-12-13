@@ -1,12 +1,12 @@
 {
  "v": 2,
- "aggiornato": 1797158011739,
+ "aggiornato": 1797158078571,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
    "avatar": {
-    "pg": "marco",
-    "skin": "tonystark"
+    "pg": "ottini",
+    "skin": "sbrr"
    },
    "partite": 23,
    "vittorie": 11,
@@ -93,7 +93,7 @@
     "Pf3v4oed8"
    ],
    "pid": "Pf3v4oed8",
-   "emoteTot": 271,
+   "emoteTot": 280,
    "vintePer": {
     "party": 2,
     "bomba": 1,
@@ -107,7 +107,7 @@
    "nome": "juj",
    "avatar": {
     "pg": "giulia",
-    "skin": "loki"
+    "skin": "bigbabol"
    },
    "partite": 14,
    "vittorie": 2,
@@ -142,7 +142,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 1123,
+   "emoteTot": 1175,
    "vintePer": {
     "party": 1,
     "caso-chiuso": 1
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 3,
    "serieMax": 4,
-   "emoteTot": 701,
+   "emoteTot": 739,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -253,7 +253,7 @@
     "family-feud": 1,
     "caso-chiuso": 1
    },
-   "emoteTot": 180
+   "emoteTot": 182
   },
   "chiara": {
    "nome": "chiara",
@@ -2209,20 +2209,20 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797158014916,
+   "ultima": 1797158073569,
    "partite": [],
    "emote": {
-    "P8w9njxts": 107,
-    "Pwzyuro3n": 32,
-    "Pf3v4oed8": 38,
+    "P8w9njxts": 159,
+    "Pwzyuro3n": 70,
+    "Pf3v4oed8": 47,
     "Pb78xx7n1": 19,
-    "Pnhgtmkmu": 10
+    "Pnhgtmkmu": 12
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 41,
+     "speciale": 92,
      "balla": 2,
-     "esulta": 9,
+     "esulta": 10,
      "sorpreso": 3,
      "fuoco": 9,
      "applausi": 1,
@@ -2230,16 +2230,16 @@
      "scorreggia": 41
     },
     "Pwzyuro3n": {
-     "speciale": 8,
-     "sorpreso": 3,
-     "esulta": 6,
-     "balla": 13,
+     "speciale": 29,
+     "sorpreso": 7,
+     "esulta": 11,
+     "balla": 21,
      "ride": 2
     },
     "Pf3v4oed8": {
      "speciale": 31,
-     "balla": 1,
-     "scorreggia": 3,
+     "balla": 2,
+     "scorreggia": 11,
      "fuoco": 1,
      "esulta": 1,
      "sorpreso": 1
@@ -2252,7 +2252,7 @@
      "scorreggia": 8
     },
     "Pnhgtmkmu": {
-     "speciale": 9,
+     "speciale": 11,
      "balla": 1
     }
    },

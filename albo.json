@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797162243891,
+ "aggiornato": 1797163520799,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "ottini",
     "skin": "sbrr"
    },
-   "partite": 24,
+   "partite": 25,
    "vittorie": 11,
-   "podi": 23,
+   "podi": 24,
    "ultimi": 2,
-   "punti": 231,
+   "punti": 260,
    "medaglie": {
     "Primo al traguardo": 3,
     "Re dei minigiochi": 3,
@@ -21,13 +21,13 @@
     "Fiuto": 1,
     "Orecchio bionico": 2,
     "Juke-box umano": 2,
-    "Stonato": 2,
+    "Stonato": 3,
     "Re del Pavimento": 1,
     "Spadaccino": 1,
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 483,
+   "monete": 505,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -109,11 +109,11 @@
     "pg": "giulia",
     "skin": "bigbabol"
    },
-   "partite": 15,
+   "partite": 16,
    "vittorie": 2,
    "podi": 12,
-   "ultimi": 7,
-   "punti": 232,
+   "ultimi": 8,
+   "punti": 236,
    "medaglie": {
     "Orecchio bionico": 1,
     "Panico totale": 2,
@@ -122,7 +122,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 50,
+   "monete": 55,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -158,16 +158,16 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 20,
+   "partite": 21,
    "vittorie": 10,
-   "podi": 17,
+   "podi": 18,
    "ultimi": 4,
-   "punti": 286,
+   "punti": 311,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Serpe in seno": 1,
-    "Stonato": 3,
-    "Orecchio bionico": 1,
+    "Stonato": 4,
+    "Orecchio bionico": 2,
     "Juke-box umano": 1,
     "Ruota perfetta": 1,
     "Enciclopedia": 1,
@@ -178,7 +178,7 @@
     "Archivista": 1,
     "Capitano": 1
    },
-   "monete": 471,
+   "monete": 494,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -213,11 +213,11 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 20,
+   "partite": 21,
    "vittorie": 7,
    "podi": 20,
    "ultimi": 7,
-   "punti": 275,
+   "punti": 281,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 2,
@@ -225,9 +225,10 @@
     "Famiglia vincente": 1,
     "Re dei minigiochi": 1,
     "Sherlock": 1,
-    "Archivista": 1
+    "Archivista": 1,
+    "Stonato": 1
    },
-   "monete": 104,
+   "monete": 114,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -266,17 +267,19 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 11,
-   "vittorie": 2,
-   "podi": 8,
+   "partite": 12,
+   "vittorie": 3,
+   "podi": 9,
    "ultimi": 5,
-   "punti": 191,
+   "punti": 229,
    "medaglie": {
     "Spadaccino": 2,
     "Archivista": 1,
-    "Re del Pavimento": 1
+    "Re del Pavimento": 1,
+    "Juke-box umano": 1,
+    "Stonato": 1
    },
-   "monete": 101,
+   "monete": 136,
    "possiede": [
     "n-astronauta",
     "t-veterano"
@@ -284,13 +287,14 @@
    "indossa": {
     "nome": "n-astronauta"
    },
-   "serie": 1,
-   "serieMax": 1,
+   "serie": 2,
+   "serieMax": 2,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
    "emoteTot": 59,
    "vintePer": {
     "caso-chiuso": 1,
-    "pavimento": 1
+    "pavimento": 1,
+    "sarabanda": 1
    }
   }
  },
@@ -2212,7 +2216,7 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797162238888,
+   "ultima": 1797163520797,
    "partite": [
     {
      "id": "pavimento",
@@ -2293,6 +2297,108 @@
       "Pf3v4oed8": 17,
       "Pnhgtmkmu": 17,
       "Pwzyuro3n": 5,
+      "P8w9njxts": 5
+     }
+    },
+    {
+     "id": "sarabanda",
+     "nome": "Sarabanda",
+     "icona": "🎵",
+     "quando": 1797163520797,
+     "classifica": [
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "demoni"
+       },
+       "punti": 38,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "ottini",
+        "skin": "sbrr"
+       },
+       "punti": 29,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbemalle"
+       },
+       "punti": 25,
+       "pos": 3,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "vampirobollito"
+       },
+       "punti": 6,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bigbabol"
+       },
+       "punti": 4,
+       "pos": 5,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "⚡",
+       "nome": "Orecchio bionico"
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "emoji": "🙉",
+       "nome": "Stonato"
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "🎧",
+       "nome": "Juke-box umano"
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "🙉",
+       "nome": "Stonato"
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "emoji": "🙉",
+       "nome": "Stonato"
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "emoji": "🙉",
+       "nome": "Stonato"
+      }
+     ],
+     "monete": {
+      "Pb78xx7n1": 35,
+      "Pf3v4oed8": 22,
+      "Pwzyuro3n": 23,
+      "Pnhgtmkmu": 10,
       "P8w9njxts": 5
      }
     }
@@ -2412,16 +2518,16 @@
    "quando": 1797082810203
   },
   "punti:sarabanda": {
-   "valore": 9,
-   "pid": "Pf3v4oed8",
-   "nome": "bomber",
+   "valore": 38,
+   "pid": "Pb78xx7n1",
+   "nome": "chiara",
    "avatar": {
-    "pg": "giulia",
-    "skin": "bobbymalen"
+    "pg": "chiara",
+    "skin": "demoni"
    },
    "gioco": "Sarabanda",
    "icona": "🎵",
-   "quando": 1797084481987
+   "quando": 1797163520798
   },
   "punti:passaparola": {
    "valore": 21,

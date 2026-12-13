@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797158479116,
+ "aggiornato": 1797158543709,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -191,7 +191,7 @@
    "indossa": {},
    "serie": 0,
    "serieMax": 4,
-   "emoteTot": 751,
+   "emoteTot": 760,
    "vintePer": {
     "bomba": 1,
     "fuga": 3,
@@ -254,7 +254,7 @@
     "family-feud": 1,
     "caso-chiuso": 1
    },
-   "emoteTot": 183
+   "emoteTot": 185
   },
   "chiara": {
    "nome": "chiara",
@@ -2212,7 +2212,7 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797158474116,
+   "ultima": 1797158545709,
    "partite": [
     {
      "id": "pavimento",
@@ -2299,10 +2299,10 @@
    ],
    "emote": {
     "P8w9njxts": 173,
-    "Pwzyuro3n": 82,
+    "Pwzyuro3n": 91,
     "Pf3v4oed8": 47,
     "Pb78xx7n1": 19,
-    "Pnhgtmkmu": 13
+    "Pnhgtmkmu": 15
    },
    "emotePreferite": {
     "P8w9njxts": {
@@ -2316,7 +2316,7 @@
      "scorreggia": 41
     },
     "Pwzyuro3n": {
-     "speciale": 38,
+     "speciale": 47,
      "sorpreso": 7,
      "esulta": 12,
      "balla": 23,
@@ -2338,7 +2338,7 @@
      "scorreggia": 8
     },
     "Pnhgtmkmu": {
-     "speciale": 12,
+     "speciale": 14,
      "balla": 1
     }
    },

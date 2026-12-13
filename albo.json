@@ -1,6 +1,6 @@
 {
  "v": 2,
- "aggiornato": 1797158457232,
+ "aggiornato": 1797158473883,
  "giocatori": {
   "bomber": {
    "nome": "bomber",
@@ -8,11 +8,11 @@
     "pg": "ottini",
     "skin": "sbrr"
    },
-   "partite": 23,
+   "partite": 24,
    "vittorie": 11,
-   "podi": 22,
+   "podi": 23,
    "ultimi": 2,
-   "punti": 230,
+   "punti": 231,
    "medaglie": {
     "Primo al traguardo": 3,
     "Re dei minigiochi": 3,
@@ -27,7 +27,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 466,
+   "monete": 483,
    "possiede": [
     "f-oro",
     "f-creatore",
@@ -86,7 +86,7 @@
     "tema": "h-olimpo",
     "titolo": "t-goat"
    },
-   "serie": 2,
+   "serie": 0,
    "serieMax": 4,
    "pin": "p1:1ba9fafecede9f4ced93fb8735d60c7a96a06c81f00010af655b40b1810137f6",
    "telefoni": [
@@ -109,10 +109,10 @@
     "pg": "giulia",
     "skin": "bigbabol"
    },
-   "partite": 14,
+   "partite": 15,
    "vittorie": 2,
    "podi": 12,
-   "ultimi": 6,
+   "ultimi": 7,
    "punti": 232,
    "medaglie": {
     "Orecchio bionico": 1,
@@ -122,7 +122,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 45,
+   "monete": 50,
    "possiede": [
     "f-pizza",
     "m-chiacchierone",
@@ -142,7 +142,7 @@
     "P8w9njxts"
    ],
    "pid": "P8w9njxts",
-   "emoteTot": 1188,
+   "emoteTot": 1189,
    "vintePer": {
     "party": 1,
     "caso-chiuso": 1
@@ -158,10 +158,10 @@
    "telefoni": [
     "Pwzyuro3n"
    ],
-   "partite": 19,
+   "partite": 20,
    "vittorie": 10,
    "podi": 17,
-   "ultimi": 3,
+   "ultimi": 4,
    "punti": 286,
    "medaglie": {
     "Mani d'acciaio": 1,
@@ -178,7 +178,7 @@
     "Archivista": 1,
     "Capitano": 1
    },
-   "monete": 466,
+   "monete": 471,
    "possiede": [
     "f-acciaio",
     "m-inarrestabile",
@@ -189,7 +189,7 @@
     "t-capitano"
    ],
    "indossa": {},
-   "serie": 3,
+   "serie": 0,
    "serieMax": 4,
    "emoteTot": 751,
    "vintePer": {
@@ -213,11 +213,11 @@
    "telefoni": [
     "Pnhgtmkmu"
    ],
-   "partite": 19,
+   "partite": 20,
    "vittorie": 7,
-   "podi": 19,
+   "podi": 20,
    "ultimi": 7,
-   "punti": 274,
+   "punti": 275,
    "medaglie": {
     "Mani d'acciaio": 1,
     "Capitano": 2,
@@ -227,7 +227,7 @@
     "Sherlock": 1,
     "Archivista": 1
    },
-   "monete": 87,
+   "monete": 104,
    "possiede": [
     "f-acciaio",
     "t-capitano",
@@ -236,14 +236,15 @@
     "h-arcobaleno",
     "h-polo",
     "m-chiacchierone",
-    "t-scienziato"
+    "t-scienziato",
+    "h-trofei"
    ],
    "indossa": {
     "tema": "h-arcobaleno",
     "mossa": "m-inarrestabile",
     "titolo": "t-scienziato"
    },
-   "serie": 2,
+   "serie": 0,
    "serieMax": 3,
    "pin": "p1:76af966364fe4c84aaf81015255359c774bec73911d3f3fbfcbb093792539bc7",
    "vintePer": {
@@ -265,16 +266,17 @@
    "telefoni": [
     "Pb78xx7n1"
    ],
-   "partite": 10,
-   "vittorie": 1,
-   "podi": 7,
+   "partite": 11,
+   "vittorie": 2,
+   "podi": 8,
    "ultimi": 5,
-   "punti": 186,
+   "punti": 191,
    "medaglie": {
-    "Spadaccino": 1,
-    "Archivista": 1
+    "Spadaccino": 2,
+    "Archivista": 1,
+    "Re del Pavimento": 1
    },
-   "monete": 66,
+   "monete": 101,
    "possiede": [
     "n-astronauta",
     "t-veterano"
@@ -282,12 +284,13 @@
    "indossa": {
     "nome": "n-astronauta"
    },
-   "serie": 0,
+   "serie": 1,
    "serieMax": 1,
    "pin": "p1:44a23d04fd4835455db6c491f2b9f3f28411fb445b1fd814aff99a2f4f9c3a38",
    "emoteTot": 58,
    "vintePer": {
-    "caso-chiuso": 1
+    "caso-chiuso": 1,
+    "pavimento": 1
    }
   }
  },
@@ -2209,10 +2212,93 @@
   {
    "id": "2026-12-13-mw6q",
    "inizio": 1797157904334,
-   "ultima": 1797158452230,
-   "partite": [],
+   "ultima": 1797158474116,
+   "partite": [
+    {
+     "id": "pavimento",
+     "nome": "Il Pavimento",
+     "icona": "🟦",
+     "quando": 1797158473883,
+     "classifica": [
+      {
+       "pid": "Pb78xx7n1",
+       "nome": "chiara",
+       "avatar": {
+        "pg": "chiara",
+        "skin": "demoni"
+       },
+       "punti": 5,
+       "pos": 1,
+       "lab": false
+      },
+      {
+       "pid": "Pf3v4oed8",
+       "nome": "bomber",
+       "avatar": {
+        "pg": "ottini",
+        "skin": "sbrr"
+       },
+       "punti": 1,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pnhgtmkmu",
+       "nome": "Luca",
+       "avatar": {
+        "pg": "luca",
+        "skin": "vampirobollito"
+       },
+       "punti": 1,
+       "pos": 2,
+       "lab": false
+      },
+      {
+       "pid": "Pwzyuro3n",
+       "nome": "tecnicocarne",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bobbemalle"
+       },
+       "punti": 0,
+       "pos": 4,
+       "lab": false
+      },
+      {
+       "pid": "P8w9njxts",
+       "nome": "juj",
+       "avatar": {
+        "pg": "giulia",
+        "skin": "bigbabol"
+       },
+       "punti": 0,
+       "pos": 4,
+       "lab": false
+      }
+     ],
+     "medaglie": [
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "🟦",
+       "nome": "Re del Pavimento"
+      },
+      {
+       "pid": "Pb78xx7n1",
+       "emoji": "⚔️",
+       "nome": "Spadaccino"
+      }
+     ],
+     "monete": {
+      "Pb78xx7n1": 35,
+      "Pf3v4oed8": 17,
+      "Pnhgtmkmu": 17,
+      "Pwzyuro3n": 5,
+      "P8w9njxts": 5
+     }
+    }
+   ],
    "emote": {
-    "P8w9njxts": 172,
+    "P8w9njxts": 173,
     "Pwzyuro3n": 82,
     "Pf3v4oed8": 47,
     "Pb78xx7n1": 19,
@@ -2220,7 +2306,7 @@
    },
    "emotePreferite": {
     "P8w9njxts": {
-     "speciale": 93,
+     "speciale": 94,
      "balla": 2,
      "esulta": 11,
      "sorpreso": 4,
